@@ -7,6 +7,26 @@ Claude Code como Director + agentes, manejando **Premiere** y **After Effects** 
 
 ---
 
+## 0. Resumen: qué hacer en el otro PC
+1. Instala **Claude** (app de escritorio), **Git** y **GitHub CLI** (§1). Inicia sesión en GitHub: `gh auth login`.
+2. Clona el repositorio (§2) y copia el material pesado, sobre todo `06_HERRAMIENTAS/GF-Animaciones-Windows/datos/` (§3).
+3. Abre Claude → pestaña **Code** → elige la carpeta del proyecto. Crea un chat y llámalo `00 · DIRECTOR · Reels Gabriel`.
+4. Pega este primer mensaje:
+
+```
+Eres el Director del sistema de reels de Gabriel (lee CLAUDE.md).
+Este es un PC nuevo: sigue 00_SISTEMA/INSTALACION_PC_NUEVO.md.
+1) Ejecuta 06_HERRAMIENTAS/setup/instalar_sistema.ps1 y dime qué falta.
+2) Cuando esté, guíame en los ajustes de After y Premiere (§5) y en el checklist de conectores (§7).
+3) Haz la prueba final (§8): verifica Premiere y After.
+4) Crea los chats de la cadena (01 a 06) según FLUJO_DE_TRABAJO.md.
+```
+5. Al terminar, **reinicia Claude** para que cargue los MCP nuevos.
+
+**Cada vez que cambies de PC:** antes de empezar, `git pull`. Al acabar, pídele al Director «sube los cambios a GitHub» (`git push`). Así los dos PC aprenden de las mismas correcciones.
+
+> La memoria personal de Claude (`~/.claude/projects/…/memory`) no viaja en el repositorio. Todo lo importante ya está en CLAUDE.md, CORRECCIONES y las guías.
+
 ## 1. Programas (instalar a mano)
 | # | Programa | Cómo | Para qué |
 |---|---|---|---|

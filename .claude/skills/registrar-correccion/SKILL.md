@@ -13,3 +13,10 @@ description: Guarda una corrección del editor como regla permanente (CORRECCION
    `00_SISTEMA/CONOCIMIENTO/ESTILO_GABRIEL.md`.
 4. Anótala en la ficha del reel (`00_SISTEMA/BITACORA/…`, sección Correcciones).
 5. Aplica el cambio en el reel y confirma al editor en una línea: "Guardado: <regla>".
+6. **Correcciones de texto en pantalla → caso de diagramación.** Si la corrección toca un subtítulo o un bloque de texto (cómo se parte la frase, tamaños, espacios, alineación, largo de las frases) y es un caso especial o una forma nueva de diagramar:
+   - añádelo en `00_SISTEMA/CONOCIMIENTO/REGLAS_DIAGRAMACION_CASOS.md` §3 como caso nuevo numerado: cuándo pasa, qué hacer y un ejemplo MAL / BIEN con la frase real;
+   - añádelo en la guía visual `00_SISTEMA/CONOCIMIENTO/ARTIFACT_DIAGRAMACION/index.html` (array `CASES`: `mal`, `bien`, `h`) y republícala con `publish_files` sobre el slug `93fbb009-ab78-4b99-9031-288cddbf2139`;
+   - si cambia una medida o el criterio de largo de las frases, actualiza también la chuleta §1 o el §2;
+   - avisa al chat 05 · REVISIÓN DE TEXTOS (SendMessage) de que hay un caso nuevo;
+   - si ya existe un caso parecido, amplíalo en vez de duplicarlo.
+7. Sube los cambios a GitHub: `git add -A; git commit -m "Regla: …"; git push`.

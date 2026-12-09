@@ -79,3 +79,4 @@ Ver el catálogo (V1–V15). Los más típicos: "algo que es / **normal**" (V3) 
 
 ## Antes de diagramar
 Leer `00_SISTEMA/CONOCIMIENTO/REGLAS_DIAGRAMACION_CASOS.md` (casos, cómo partir la frase y medidas de espacios). Es la versión en texto de la guía visual `ARTIFACT_DIAGRAMACION/index.html`. Error más común: bloques con aire. Entre líneas, de 0 a −20 px.
+Al hacer los subtítulos, decidir el largo de cada frase con el criterio del §2.1 de esa guía (frases cortas o no). Cada corrección del editor sobre un texto que deje un caso nuevo se añade a la guía (ver la skill `registrar-correccion`, paso 6).

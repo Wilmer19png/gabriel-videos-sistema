@@ -2,6 +2,7 @@
 
 Versión en texto de la **guía visual de diagramación** (artefacto «Diagramación así no / así sí»).
 La leen **04 · MOTION** antes de diagramar y **05 · REVISIÓN DE TEXTOS** antes de revisar.
+**Crece con cada corrección:** cada vez que el editor corrige un texto y sale un caso especial o una forma nueva de diagramar, se añade aquí como caso nuevo (§3) y en la guía visual (skill `registrar-correccion`, paso 6).
 Manda sobre esta guía `CORRECCIONES.md`. Las medidas vienen de 298 bloques de los editables, del 005, del 059 y de las correcciones del editor en el 056 (detalle en `GUIA_DIAGRAMACION_REFERENCIAS.md`).
 
 Medidas en px sobre un cuadro de **1080 × 1920**. Base = **Helvetica Neue Medium 90 px, tracking −55, blanco**.
@@ -49,6 +50,23 @@ Medidas en px sobre un cuadro de **1080 × 1920**. Base = **Helvetica Neue Mediu
 | ¿cuántas / **HORAS** / duermes al día? | V5 en diagonal |
 | yo **evito** / la cafeína a toda costa | grande dentro de la línea + complemento debajo, en caja |
 | ¿después / de las · **2**? | 2 líneas apiladas + cifra al lado, del alto de las dos |
+
+### 2.1 ¿Frases más cortas o no? (criterio al hacer los subtítulos)
+Por defecto: **2–4 palabras por bloque**, que cambia cada **0,5–0,8 s**. A partir de ahí se decide frase a frase:
+
+| Más CORTA (1–2 palabras) cuando… | Más LARGA (hasta 4–5 palabras o 2 líneas) cuando… |
+|---|---|
+| es el **gancho** (primeros 3 s) o un **remate** | es un enlace sin palabra clave («y lo que hago es») |
+| hay **cifra**, palabra clave o énfasis en la voz | partir rompería un grupo («a toda costa», «de la mañana») |
+| Gabriel habla **rápido** o hay muchos cortes (POV) | Gabriel habla **despacio** y el bloque se quedaría solo 1 palabra floja |
+| el B-roll está cargado y el texto tiene que leerse al vuelo | es una pregunta que se entiende entera («¿cuántas horas duermes al día?» → un bloque V5) |
+
+Reglas duras:
+- Ningún bloque dura **menos de 0,4 s** (no se lee) ni más de **~1,5 s** quieto: si dura más, se parte o entra la segunda línea.
+- Si al partir queda una línea con **solo relleno** («de», «y», «que»), se junta con la de al lado.
+- Si una línea pide **dos palabras grandes**, son dos bloques.
+- El texto sigue a la voz: se quitan las muletillas («eh», «o sea»), pero no se cambia el sentido.
+- Ante la duda, **más corto**: el editor siempre ha corregido hacia bloques más pegados y más cortos, nunca hacia párrafos.
 
 ## 3. Casos (qué hacer)
 **3.1 Línea simple.** Una línea de 90 px, centrada en el pecho. Sin palabra grande. Sin puntuación final.
@@ -107,4 +125,5 @@ Medidas en px sobre un cuadro de **1080 × 1920**. Base = **Helvetica Neue Mediu
 7. ☐ Ninguna línea termina en «de / la / que / a / y».
 8. ☐ ~70 % línea simple; los compuestos solo en las palabras clave.
 9. ☐ Todo entra y sale animado. Los bloques del mismo plano van a la misma altura.
-10. ☐ Gráficos en caja con el texto, en glass y sin datos repetidos.
+10. ☐ Largo de los bloques según §2.1: ninguno de menos de 0,4 s ni quieto más de ~1,5 s.
+11. ☐ Gráficos en caja con el texto, en glass y sin datos repetidos.

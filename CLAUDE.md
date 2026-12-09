@@ -61,6 +61,8 @@ Cada vez que el editor corrija, rechace o pida cambiar algo:
 2. Apuntarlo en `00_SISTEMA/CORRECCIONES.md` (fecha, reel, regla en una línea, por qué, a qué agente/skill afecta).
 3. Si es una regla general, subirla también al skill o agente que corresponda (`.claude/skills/…`, `.claude/agents/…`) y a ESTILO_GABRIEL.md.
 4. Confirmar al editor en una línea qué regla quedó guardada.
+5. **Si la corrección es de un texto en pantalla** (diagramación, partición de frases, espacios, largo de los subtítulos) y deja un **caso puntual** (un caso especial o una forma nueva de diagramar), añadirlo como caso nuevo, con su «así no / así sí» y su «qué hacer», en `REGLAS_DIAGRAMACION_CASOS.md` y en la guía visual (`ARTIFACT_DIAGRAMACION/index.html`, republicar el artefacto `93fbb009-ab78-4b99-9031-288cddbf2139`). Avisar al 05 · REVISIÓN DE TEXTOS.
+6. Subir los cambios: `git add -A; git commit; git push`.
 Nunca repetir un error que ya está en CORRECCIONES.md.
 
 ## Reglas fijas del editor

@@ -119,6 +119,14 @@ td.v{white-space:nowrap;font-weight:700}
   <div class="trio" id="trio"></div>
   <h3 style="margin-top:22px">Dónde no se corta</h3>
   <div class="nocut" id="nocut"></div>
+  <h3 style="margin-top:22px">¿Frases más cortas o no?</h3>
+  <p class="cap" style="font-size:14px">Por defecto, 2–4 palabras que cambian cada 0,5–0,8 s. Ningún bloque de menos de 0,4 s ni quieto más de ~1,5 s. Ante la duda, más corto.</p>
+  <table><thead><tr><th>Más corta (1–2 palabras)</th><th>Más larga (hasta 4–5 o 2 líneas)</th></tr></thead><tbody>
+   <tr><td>Gancho (primeros 3 s) o remate</td><td>Enlace sin palabra clave</td></tr>
+   <tr><td>Cifra, palabra clave o énfasis</td><td>Partir rompería un grupo («a toda costa»)</td></tr>
+   <tr><td>Habla rápido o muchos cortes</td><td>Habla despacio y quedaría 1 palabra floja</td></tr>
+   <tr><td>B-roll cargado</td><td>Pregunta que se entiende entera</td></tr>
+  </tbody></table>
  </div>
 </div>
 </div>
@@ -127,7 +135,7 @@ td.v{white-space:nowrap;font-weight:700}
 <section class="band" id="casos">
 <div class="wrap">
 <h2>Casos</h2>
-<p>Cada caso con la versión mal, la bien y qué hacer. Los ejemplos son frases reales de los reels de Gabriel.</p>
+<p>Cada caso con la versión mal, la bien y qué hacer. Los ejemplos son frases reales de los reels de Gabriel. La guía crece: cada corrección del editor que deja un caso nuevo se añade aquí.</p>
 <div id="cases"></div>
 </div>
 </section>
@@ -254,7 +262,7 @@ document.getElementById('cases').innerHTML=CASES.map(c=>`<article class="case">
  <div class="txt"><h3>${c.t}</h3><div class="when">${c.w}</div><b>Qué hacer</b><ul>${c.h.map(x=>`<li>${x}</li>`).join('')}</ul></div>
 </article>`).join('');
 
-const CHK=['Nada en la cara, nada bajo y = 1700 y ≥ 60 px a los lados.','Ningún bloque con aire: entre líneas, 0 a −20 px.','Cada bloque compuesto es un rectángulo: las líneas comparten borde.','Una sola palabra grande por bloque (×2–2,5) o cifra (×4,5–5,5).','Diagonal en el V5, nunca las tres centradas.','Puntuación pequeña y colgando; sin coma final; quitada si no aporta.','Ninguna línea termina en de / la / que / a / y.','~70 % línea simple; compuestos solo en palabras clave.','Todo entra y sale animado; mismo plano, misma altura.','Gráficos en caja con el texto, en glass, sin datos repetidos.'];
+const CHK=['Nada en la cara, nada bajo y = 1700 y ≥ 60 px a los lados.','Ningún bloque con aire: entre líneas, 0 a −20 px.','Cada bloque compuesto es un rectángulo: las líneas comparten borde.','Una sola palabra grande por bloque (×2–2,5) o cifra (×4,5–5,5).','Diagonal en el V5, nunca las tres centradas.','Puntuación pequeña y colgando; sin coma final; quitada si no aporta.','Ninguna línea termina en de / la / que / a / y.','~70 % línea simple; compuestos solo en palabras clave.','Todo entra y sale animado; mismo plano, misma altura.','Largo de los bloques: ninguno de menos de 0,4 s ni quieto más de ~1,5 s.','Gráficos en caja con el texto, en glass, sin datos repetidos.'];
 document.getElementById('chk').innerHTML=CHK.map(x=>`<li>${x}</li>`).join('');
 }
 </script>

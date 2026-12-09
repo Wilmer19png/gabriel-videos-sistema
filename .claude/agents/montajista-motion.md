@@ -56,3 +56,4 @@ Actualiza la ficha de BITACORA con lo hecho y las plantillas nuevas.
 - **Transiciones variadas:** base = flash normal (minimalista); el negativo solo como golpe puntual, nunca en todas. **Frases sin saltos:** un bloque diagramado no reaparece como subtítulo en otra posición. **Iconos:** emojis de Apple dentro de recuadros glass.
 - **Tramo con sentido:** dentro del clip, usar la parte que coincide con lo que se dice (056: «durmiendo bien» = quieto, sin la almohada).
 - **Quitar B-roll = recolocar sus textos:** lo que estaba diagramado para ese clip vuelve a la zona de subtítulos de siempre.
+- Antes de crear subtítulos, leer `00_SISTEMA/CONOCIMIENTO/REGLAS_DIAGRAMACION_CASOS.md` (casos, cómo partir la frase, largo de las frases §2.1, espacios). Si el editor corrige un texto y sale un caso nuevo, se añade a esa guía y a la guía visual.
