@@ -8,6 +8,24 @@ Claude Code como Director + agentes, manejando **Premiere** y **After Effects** 
 ---
 
 ## 0. Resumen: qué hacer en el otro PC
+**Atajo: que Claude haga los pasos 1 a 3.** Lo único manual es instalar la app de Claude (claude.com/download) e iniciar sesión en ella. Después:
+- abre la pestaña **Code** en cualquier carpeta (por ejemplo, Documentos);
+- pega este mensaje (cambia la ruta del material pesado):
+
+```
+Prepara este PC para el sistema de reels de Gabriel:
+1) Instala con winget lo que falte: Git, GitHub CLI, Node.js 24 o más, Python 3.12.
+2) Ejecuta "gh auth login" (web) y espérame mientras inicio sesión en el navegador.
+3) Clona Wilmer19png/gabriel-videos-sistema en "D:\BANCO DE PROYECTOS Studios Workstation\Gabriel Videos".
+   Si no hay acceso al repositorio, dímelo y copio la carpeta a mano.
+4) Copia el material pesado desde <RUTA DEL DISCO O DRIVE> a las mismas carpetas (§3 de 00_SISTEMA/INSTALACION_PC_NUEVO.md).
+5) Ejecuta 06_HERRAMIENTAS/setup/instalar_sistema.ps1 y dime qué falta.
+6) Cuando termines, dime que abra esa carpeta en Claude Code para seguir desde el paso 4 de esta guía.
+```
+Tú solo tienes que: aceptar los avisos de Windows (UAC) de cada instalación, iniciar sesión en GitHub en el navegador (Claude nunca escribe contraseñas) y decir dónde está el material pesado.
+
+**Paso a paso a mano:**
+
 1. Instala **Claude** (app de escritorio), **Git** y **GitHub CLI** (§1). Inicia sesión en GitHub: `gh auth login`.
 2. Clona el repositorio (§2) y copia el material pesado, sobre todo `06_HERRAMIENTAS/GF-Animaciones-Windows/datos/` (§3).
 3. Abre Claude → pestaña **Code** → elige la carpeta del proyecto. Crea un chat y llámalo `00 · DIRECTOR · Reels Gabriel`.
