@@ -19,4 +19,4 @@ description: Guarda una corrección del editor como regla permanente (CORRECCION
    - si cambia una medida o el criterio de largo de las frases, actualiza también la chuleta §1 o el §2;
    - avisa al chat 05 · REVISIÓN DE TEXTOS (SendMessage) de que hay un caso nuevo;
    - si ya existe un caso parecido, amplíalo en vez de duplicarlo.
-7. Sube los cambios a GitHub: `git add -A; git commit -m "Regla: …"; git push`.
+7. Sube los cambios a GitHub (`git add -A; git commit -m "Regla: …"; git push`) SOLO si `gh api user --jq .login` devuelve `Wilmer19png`. En cualquier otro PC, la regla se queda guardada en local y no se hace commit ni push.

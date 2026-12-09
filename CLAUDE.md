@@ -20,7 +20,7 @@ y **aprende de cada corrección del editor**. Responde siempre en español.
 | `06_HERRAMIENTAS/` | scripts (transcribir.py…), instalador del plugin GF Animaciones |
 | `Project/Gabriel Videos.prproj` | Proyecto maestro de Premiere |
 
-**Guías del sistema:** `00_SISTEMA/FLUJO_DE_TRABAJO.md` (cómo trabaja la cadena), `00_SISTEMA/INSTALACION_PC_NUEVO.md` (PC nuevo + checklist de conectores), `00_SISTEMA/CONOCIMIENTO/REGLAS_DIAGRAMACION_CASOS.md` + guía visual (`ARTIFACT_DIAGRAMACION/index.html`, artefacto «Diagramación así no / así sí»): la leen 04 y 05 antes de diagramar o revisar. Tras guardar reglas nuevas: `git add -A; git commit; git push`.
+**Guías del sistema:** `00_SISTEMA/FLUJO_DE_TRABAJO.md` (cómo trabaja la cadena), `00_SISTEMA/INSTALACION_PC_NUEVO.md` (PC nuevo + checklist de conectores), `00_SISTEMA/CONOCIMIENTO/REGLAS_DIAGRAMACION_CASOS.md` + guía visual (`ARTIFACT_DIAGRAMACION/index.html`, artefacto «Diagramación así no / así sí»): la leen 04 y 05 antes de diagramar o revisar. Tras guardar reglas nuevas: `git add -A; git commit; git push`, solo en el PC de Wilmer19png (ver Retroalimentación, paso 6).
 
 ## Flujo de un reel (y quién lo hace)
 1. **Ingesta** (Director): mover de `01_MATERIAL_ENTRANTE` a `02_PRODUCCION/NNN_TIPO_SLUG/01_BRUTOS`, crear la ficha en `00_SISTEMA/BITACORA/NNN_SLUG.md`.
@@ -62,7 +62,7 @@ Cada vez que el editor corrija, rechace o pida cambiar algo:
 3. Si es una regla general, subirla también al skill o agente que corresponda (`.claude/skills/…`, `.claude/agents/…`) y a ESTILO_GABRIEL.md.
 4. Confirmar al editor en una línea qué regla quedó guardada.
 5. **Si la corrección es de un texto en pantalla** (diagramación, partición de frases, espacios, largo de los subtítulos) y deja un **caso puntual** (un caso especial o una forma nueva de diagramar), añadirlo como caso nuevo, con su «así no / así sí» y su «qué hacer», en `REGLAS_DIAGRAMACION_CASOS.md` y en la guía visual (`ARTIFACT_DIAGRAMACION/index.html`, republicar el artefacto `93fbb009-ab78-4b99-9031-288cddbf2139`). Avisar al 05 · REVISIÓN DE TEXTOS.
-6. Subir los cambios: `git add -A; git commit; git push`.
+6. Subir los cambios: `git add -A; git commit; git push`. **Solo el PC con la cuenta de GitHub Wilmer19png sube cambios al repositorio.** Antes de cualquier commit o push, comprobar `gh api user --jq .login`: si no es `Wilmer19png` (o no hay sesión), no se hace commit ni push. Los cambios quedan solo en ese PC (trabajo individual).
 Nunca repetir un error que ya está en CORRECCIONES.md.
 
 ## Reglas fijas del editor

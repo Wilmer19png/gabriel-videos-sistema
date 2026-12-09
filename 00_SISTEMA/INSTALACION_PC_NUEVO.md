@@ -23,7 +23,7 @@ Este es un PC nuevo: sigue 00_SISTEMA/INSTALACION_PC_NUEVO.md.
 ```
 5. Al terminar, **reinicia Claude** para que cargue los MCP nuevos.
 
-**Cada vez que cambies de PC:** antes de empezar, `git pull`. Al acabar, pídele al Director «sube los cambios a GitHub» (`git push`). Así los dos PC aprenden de las mismas correcciones.
+**Quién sube cambios:** solo el PC con la cuenta de GitHub **Wilmer19png** hace commit y push al repositorio. Los demás PC trabajan en **individual**: pueden recibir el sistema (clonando, si tienen acceso de lectura, o copiando la carpeta) y hacer `git pull` para actualizarse. Lo que aprendan se queda en ese PC; nunca hacen commit ni push. El Director lo comprueba con `gh api user --jq .login`.
 
 > La memoria personal de Claude (`~/.claude/projects/…/memory`) no viaja en el repositorio. Todo lo importante ya está en CLAUDE.md, CORRECCIONES y las guías.
 
@@ -110,8 +110,8 @@ Marca cada uno en la app de Claude (Ajustes → Conectores) o en el terminal (`c
 5. Crea los chats de la cadena (ver `FLUJO_DE_TRABAJO.md` §2).
 
 ## 9. Mantener el repositorio al día
-Cuando el Director guarde reglas nuevas (CORRECCIONES, skills, agentes…), súbelas:
+**Solo en el PC de Wilmer19png.** Cuando el Director guarde reglas nuevas (CORRECCIONES, skills, agentes…), súbelas:
 ```powershell
 git add -A; git commit -m "Reglas nuevas del reel NNN"; git push
 ```
-En el otro PC: `git pull`.
+En los demás PC: solo `git pull` para recibir lo nuevo. Si no tienen acceso al repositorio, se les copia la carpeta actualizada.

@@ -7,6 +7,7 @@ Formato:
 `- AAAA-MM-DD · [reel o GENERAL] · [agente/skill] · REGLA en una línea — por qué.`
 
 ## Reglas
+- 2026-12-09 · GENERAL · Director, todos · Solo el PC con la cuenta de GitHub Wilmer19png hace commit y push al repositorio (se comprueba con `gh api user --jq .login`). Los demás PC trabajan en individual: sus cambios se quedan en local. Por qué: decisión del editor, para que haya una sola fuente de verdad.
 - 2026-12-09 · GENERAL · Director, montajista-motion, 05 revisión de textos · Toda corrección del editor sobre un texto en pantalla que deje un caso puntual (caso especial o forma nueva de diagramar, partición o largo de las frases) se añade como caso nuevo, con su así no / así sí, a `REGLAS_DIAGRAMACION_CASOS.md` y a la guía visual, y se avisa al 05, que la consulta siempre antes de corregir. Por qué: el editor quiere que la guía crezca con cada corrección y que el 05 tenga criterio propio.
 - 2026-12-09 · 056 · montajista-motion · Si un texto se recolocó para no tapar un B-roll y ese B-roll se quita, el texto vuelve a la zona de subtítulos (misma altura y alineación que las frases de alrededor), moviéndolo entero sin cambiar su diagramación. (Frame.io 056 v3)
 - 2026-12-09 · 056 · curador-broll/montajista-motion · El B-roll tiene que ser COHERENTE con la frase: en «¿durmiendo bien?» va un plano tranquilo, no la parte inquieta (tirar la almohada «se ve raro»). En clips de IA, elegir el tramo que encaja con el sentido de la frase, no el que tiene más acción. (Frame.io 056 v3)

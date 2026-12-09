@@ -102,7 +102,7 @@ El 05 **no edita**: mira lo que el editor corrige a mano y lo convierte en regla
 2. **Apuntarlo** en `00_SISTEMA/CORRECCIONES.md`: fecha · reel · regla en una línea · por qué · a qué agente o skill afecta.
 3. Si es general, **subirlo** al agente (`.claude/agents/`), a la skill (`.claude/skills/`) y a `ESTILO_GABRIEL.md`. Usar la skill `registrar-correccion`.
 4. **Confirmar** al editor en una línea qué regla quedó guardada.
-5. Subir los cambios al repositorio (`git push`) para que el otro PC también aprenda.
+5. Subir los cambios al repositorio (`git push`), **solo desde el PC con la cuenta de GitHub Wilmer19png**. En los demás PC, las reglas se quedan en local.
 
 Orden de autoridad cuando dos reglas chocan: **CORRECCIONES.md > guías de diagramación > ESTILO_GABRIEL.md > skills**.
 
