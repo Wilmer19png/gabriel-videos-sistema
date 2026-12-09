@@ -20,7 +20,7 @@ Claude Code como Director + agentes, manejando **Premiere** y **After Effects** 
 ## 2. Bajar el repositorio
 ```powershell
 gh auth login
-gh repo clone <usuario>/gabriel-videos-sistema "D:\BANCO DE PROYECTOS\21 Studios Workstation\Gabriel Videos"
+gh repo clone Wilmer19png/gabriel-videos-sistema "D:\BANCO DE PROYECTOS\21 Studios Workstation\Gabriel Videos"
 ```
 Se puede usar otra ruta. Si cambias la letra de unidad, busca y cambia `D:\BANCO DE PROYECTOS` en los `.md` (no afecta al funcionamiento, solo a las rutas que citan).
 

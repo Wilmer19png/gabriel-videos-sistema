@@ -143,7 +143,7 @@ Regla:
   - Las hojas lo muestran a mitad de entrada: palabras a distinta altura en `001_b002`, «tú crees»; palabras grises en `005_c001` y `005_c050`.
 - **La línea de arriba se queda y la de abajo se construye** palabra a palabra: «el día entero / me / me lo pasé / me lo pasé hidratado» (`059_c116`–`c119`), «sin» → «sin culpa» (`059_c110`–`c111`).
 - **Cifras con contador** al entrar: `005_c001`–`c004`.
-- **Salida:** corte seco al bloque siguiente (no hay animación de salida); el bloque siguiente entra en el mismo sitio.
+- **Salida:** en los editables antiguos se pasaba con corte seco al bloque siguiente. **Ya no vale:** el editor pidió que todo lleve una animación de salida suave (fundido con desplazamiento o escala), y que el texto sobre un B-roll acabe su salida dentro del B-roll (CORRECCIONES 2026-12-09). El bloque siguiente entra en el mismo sitio.
 - **Transición a B-roll:** «corte en negativo» (imagen invertida / glitch): `005_c055`–`c056`.
 - Todo **suave**: easy ease fuerte (influencia ≥ 70 %), sin rebotes ni saltos (CORRECCIONES 2026-12-07).
 
