@@ -1,0 +1,316 @@
+
+===== 001 · 02_REEL_TRES-CAFES-EDAD_BASE+MUSICA (2) · 83 bloques
+[0.10-2.30]  'si a los' Medium 55px x688-841 y1009-1050 B3D 7415 || '40 años' Medium 209px x200-878 y1029-1184 B3D 7415 || 'tú necesitas' Medium 80px x398-794 y1187-1249 B 7415
+[2.30-3.13]  'tres cafés para poder' Medium 80px x189-891 y972-1064 B 7415
+[3.13-3.83]  'llegar a la tarde' Medium 80px x295-787 y973-1047 B 7415
+[3.83-4.17]  'tú crees' Medium 80px x407-670 y971-1031 B 7415
+[4.17-4.97]  'que es la edad' Medium 80px x300-777 y972-1045 B 7415
+[4.97-6.27]  'tú te levantas' Medium 80px x321-757 y890-950 B 7415 || 'cansado' Medium 182px x258-907 y936-1069 B 7415
+[6.27-7.50]  'la barriga' Medium 181px x203-886 y920-1087 B 7415 || 'te sigue creciendo' Medium 80px x237-840 y1059-1133 B 7415
+[7.50-8.60]  'aunque comes saludable' Medium 80px x126-954 y974-1045 B 7415
+[8.60-9.90]  'lo más típico' Medium 80px x335-747 y971-1047 B 7415
+[9.90-10.63]  'es decir' Medium 80px x411-671 y980-1039 B 7415
+[10.63-10.83]  'bueno' Medium 80px x437-644 y988-1047 B 7415
+[10.83-11.67]  'es por la edad' Medium 80px x307-770 y974-1046 B 7415
+[11.87-13.37]  '45' Medium 393px x342-733 y959-1244 B 7415 || 'tengo' Medium 80px x206-397 y977-1047 B 7415 || 'años' Medium 80px x735-896 y1180-1240 B 7415
+[13.37-14.27]  'debe ser la edad' Medium 127px x108-972 y903-1006 N 7415
+[14.27-14.60]  'Todo el mundo' Medium 80px x292-785 y980-1050 B 7415
+[14.60-15.13]  'te dice lo mismo' Medium 80px x269-809 y976-1047 B 7415
+[15.13-15.50]  'come menos' Medium 80px x324-756 y993-1050 B 7415
+[15.50-16.47]  'entrena más' Medium 154px x148-932 y919-1035 B 7415
+[16.47-17.03]  'aguanta' Medium 261px x104-983 y380-609 BR 7415
+[17.03-17.73]  'sacrificate' Medium 235px x50-1031 y533-706 BR 7415
+[17.73-19.33]  'cuando en realidad' Medium 80px x226-852 y972-1031 B 7415 || 'todo eso' Medium 181px x207-867 y1041-1179 B 7415
+[19.33-20.43]  'lo único que hace' Medium 80px x252-830 y971-1045 B 7415
+[20.43-21.40]  'es que le sigas' Medium 80px x298-782 y975-1050 B 7415
+[21.40-22.47]  'dando a tu cuerpo' Medium 80px x238-841 y972-1046 B 7415
+[22.47-22.67]  'lo' Medium 161px x486-596 y872-990 N 7415
+[22.67-23.33]  'mismo' Medium 161px x317-765 y872-990 N 7415
+[23.33-23.43]  'que' Medium 161px x414-667 y887-1004 N 7415
+[23.43-23.53]  'te' Medium 161px x474-603 y877-989 N 7415
+[23.53-23.73]  'tiene' Medium 161px x377-701 y872-990 N 7415
+[23.73-24.13]  'así' Medium 161px x445-641 y870-991 N 7415
+[24.13-24.23]  'que' Medium 100px x462-618 y913-986 B 7415
+[24.23-24.33]  'te' Medium 137px x484-594 y888-983 B 7415
+[24.33-24.43]  'tiene' Medium 152px x386-691 y876-988 B 7415
+[24.43-24.90]  'estancado' Medium 165px x181-898 y873-994 B 7415
+[24.90-26.03]  'porque tu cuerpo' Medium 80px x258-823 y976-1045 B 7415
+[26.03-26.77]  'responde a' Medium 80px x356-727 y973-1079 B 7415
+[26.77-27.50]  'lo que le das' Medium 80px x335-747 y973-1046 B 7415
+[27.50-28.00]  'piensa en esto' Medium 80px x303-778 y975-1048 B 7415
+[28.00-31.77]  'si tú duermes' Medium 58px x462-785 y384-428 B 7415 || '5 horas' Medium 192px x247-832 y412-553 B 7415 || 'todos los días' Medium 86px x298-789 y565-629 B 7415 || 'tienes más / energía' Medium 80px x74-433 y971-1102 N 7414 || 'o menos  / energía' Medium 80px x678-966 y987-1114 B 7413 || 'al día siguiente' Medium 72px x240-675 y1279-1346 B 7415
+[31.77-32.43]  'menos energía' Medium 132px x138-942 y897-1021 N 7415
+[32.43-35.60]  'si tú vives' Medium 80px x417-735 y971-1031 B 7415 || 'estresado' Medium 169px x195-885 y1011-1135 B 7415 || ' por el trabajo' Medium 80px x296-723 y1151-1224 B 7413 || ' por la empresa' Medium 80px x296-786 y1151-1224 B 7413 || ' por tu negocio' Medium 80px x296-769 y1157-1231 B 7413
+[35.60-37.00]  'tu cuerpo 					fabrica' Medium 79px x178-900 y972-1044 B 7415 || 'más cortisol' Medium 145px x182-896 y1037-1150 B 7415
+[45.13-45.63]  'ahora' Medium 80px x446-635 y975-1034 B 7415
+[45.63-46.20]  'piensa' Medium 80px x433-650 y974-1047 B 7415
+[46.20-47.13]  'en lo que pasaría' Medium 80px x260-821 y974-1050 B 7415
+[47.13-47.53]  'o el impacto' Medium 80px x338-741 y980-1059 B 7415
+[47.53-47.87]  'que pudiera' Medium 80px x344-738 y985-1058 B 7415
+[47.87-48.50]  'tener en tu vida' Medium 80px x286-793 y977-1041 B 7415
+[48.50-49.03]  'si tú' Medium 80px x473-604 y975-1036 B 7415
+[49.03-50.07]  'realmente le das' Medium 80px x272-809 y972-1042 B 7415
+[50.07-51.37]  'a tu cuerpo' Medium 80px x354-725 y975-1045 B 7415 || 'lo que necesita' Medium 127px x149-937 y1034-1151 B 7415
+[51.37-54.13]  'mira mi cliente David' Medium 93px x148-931 y315-387 N 7415 || 'empresario 54 años' Medium 85px x197-883 y1556-1675 N 7415
+[54.13-55.93]  'unos horarios' Medium 134px x170-914 y249-347 N 7415 || 'descomunales' Medium 132px x140-941 y1557-1654 N 7415
+[57.03-58.30]  'pero su cuerpo' Medium 72px x180-624 y951-1003 B 7415 || 'muy disciplinado' Medium 120px x125-958 y1005-1115 B 7415 || 'no lo reflejaba' Medium 80px x450-905 y1108-1183 B 7415
+[58.30-58.80]  'se había dejado' Medium 80px x279-800 y975-1058 B 7415
+[58.80-59.57]  'de ir completamente' Medium 80px x201-879 y973-1047 B 7415
+[59.57-60.70]  'Lo ayudamos primeramente' Medium 80px x78-1005 y972-1048 B 7415
+[60.70-63.83]  'con una base que funcionara' Medium 66px x152-940 y975-1035 B 7413 || 'optimizamos su testosterona' Medium 66px x152-937 y1062-1122 B 7413
+[63.83-65.07]  'supervisión profesional' Medium 80px x162-914 y1010-1085 B 7415
+[66.30-68.70]  'de grasa' Medium 147px x278-806 y240-375 N 7415 || 'Perdió 25 libras' Medium 71px x318-764 y248-311 N 7415 || 'y tiene una energía' Medium 80px x230-849 y1549-1624 N 7415 || 'increíble' Medium 155px x280-806 y1629-1746 N 7415
+[68.70-69.33]  'Entonces' Medium 80px x387-695 y974-1032 B 7415
+[69.33-69.57]  'brother' Medium 80px x423-661 y985-1044 B 7415
+[69.57-70.33]  'yo quiero que tú' Medium 80px x273-802 y973-1049 B 7415
+[70.33-71.13]  'acabes' Medium 80px x419-660 y973-1031 B 7415
+[71.13-72.17]  'de entender' Medium 80px x342-740 y972-1035 B 7415
+[72.17-72.60]  'esto de una vez' Medium 80px x282-798 y980-1055 B 7415
+[72.60-73.13]  'y por todas' Medium 80px x352-725 y981-1049 B 7415
+[73.13-74.27]  'No es' Medium 140px x380-708 y950-1061 B 7415
+[74.27-74.80]  'tu edad' Medium 135px x327-748 y961-1060 B 7415
+[74.80-75.73]  'Todos' Medium 187px x235-840 y950-1090 B 7415 || 'vamos a envejecer' Medium 80px x230-850 y1098-1172 B 7415
+[75.73-79.30]  'pero tu metabolismo' Medium 80px x203-879 y230-303 BR 7415 || 'dicta' Medium 350px x190-901 y311-568 BR 7415 || 'cómo tú envejeces' Medium 80px x229-850 y583-661 BR 7415 || 'Este domingo' Medium 80px x314-768 y972-1046 BR 7415
+[79.30-79.70]  'a las 6' Medium 80px x436-643 y972-1031 B 7415
+[79.70-80.43]  'de la tarde voy' Medium 80px x301-781 y972-1045 B 7415
+[80.43-81.30]  'a hacer una masterclass' Medium 80px x141-939 y972-1031 B 7415
+[81.30-83.43]  'completamente' Medium 80px x281-799 y972-1045 B 7415 || 'gratis' Medium 196px x226-856 y1050-1197 B 7415 || 'para las primeras' Medium 80px x260-822 y1222-1299 B 7415
+[83.43-84.83]  '200' Medium 545px x128-946 y196-592 BR 7415 || 'personas' Medium 135px x286-798 y957-1055 B 7415 || 'que se registren' Medium 69px x316-762 y1052-1116 B 7415
+[84.83-85.13]  'Si quieres' Medium 80px x380-700 y982-1064 B 7415
+[85.13-85.50]  'que te envíe' Medium 80px x342-739 y986-1051 B 7415
+[85.50-86.20]  'el enlace' Medium 80px x395-685 y973-1032 B 7415
+[86.20-86.67]  'para que te puedas' Medium 80px x223-859 y986-1064 B 7415
+[86.67-87.57]  'registrar cuanto antes' Medium 80px x185-896 y972-1046 B 7415
+[88.97-89.40]  'y te la envío' Medium 80px x345-731 y981-1050 B 7415
+[89.40-89.93]  'por DM' Medium 80px x418-661 y978-1048 B 7415
+
+===== 001 · 01_REEL_BASE+MUSIC (35) · 89 bloques
+[0.07-1.53]  'Llevas meses' Bold 74px x369-796 y402-456 BR 7415 || 'entrenando' Bold 157px x156-923 y437-552 BR 7415
+[1.53-2.50]  'comiendo' Bold 110px x194-664 y472-553 BR 7415 || 'bien' Bold 304px x126-663 y517-740 BR 7415
+[2.50-3.63]  'eres' Bold 117px x615-829 y1343-1407 B 7415 || 'disciplinado' Bold 162px x136-960 y1388-1534 B 7415
+[3.63-4.07]  'la barriga' Bold 88px x368-713 y1131-1214 B 7415
+[4.07-4.87]  'no se mueve' Bold 88px x303-779 y1143-1194 B 7415
+[4.87-6.17]  'y tu solución es' Bold 88px x247-828 y1125-1206 B 7415
+[6.17-9.87]  'más cardio' Bold 88px x298-712 y1145-1211 B 7413 || 'menos comida' Bold 88px x298-855 y1227-1292 B 7413 || 'más dieta keto' Bold 88px x298-847 y1315-1382 B 7413 || 'más ayuno' Bold 88px x298-707 y1403-1487 Bop1 7413
+[9.87-10.27]  'Créeme' Bold 88px x390-691 y1130-1196 B 7415
+[10.27-11.00]  'que a un hombre' Bold 88px x223-857 y1139-1206 B 7415
+[11.00-11.80]  'como tú lo que' Bold 88px x261-820 y1126-1215 B 7415
+[11.80-12.37]  'menos' Bold 88px x413-669 y1145-1193 B 7415
+[12.37-13.17]  'le falta' Bold 88px x421-660 y1127-1192 B 7415
+[13.17-13.93]  'es disciplina' Bold 151px x147-933 y884-1021 N 7415
+[13.93-15.00]  'Otro entrenador' Bold 88px x241-842 y1125-1192 B 7415
+[15.13-16.37]  'otro nutricionista' Bold 88px x225-854 y1126-1191 B 7415
+[16.37-17.33]  'otro doctor' Bold 88px x331-752 y1127-1192 B 7415
+[17.33-17.93]  'no va' Bold 88px x441-640 y1144-1196 B 7415
+[17.93-18.87]  'a resolver el problema' Bold 88px x127-951 y1127-1213 B 7415
+[18.87-19.80]  'porque ninguno' Bold 88px x246-835 y1128-1208 B 7415
+[19.80-21.60]  'entiende la vida' Bold 88px x250-829 y1126-1192 B 7415 || 'que tú vives' Bold 167px x121-959 y1214-1366 B 7415
+[25.53-26.07]  'y nada' Bold 236px x204-875 y864-1073 N 7415
+[26.07-26.93]  'cero mejoras' Bold 148px x125-955 y895-1029 B 7415
+[26.93-28.43]  'Antonio es trader' Bold 88px x214-864 y1126-1206 B 7415
+[28.43-29.27]  'ok brother' Bold 88px x346-736 y1127-1200 B 7415
+[29.27-30.93]  'disciplina' Bold 194px x154-924 y1050-1225 B 7415 || 'le sobra' Bold 88px x605-900 y1208-1275 B 7415
+[30.93-32.23]  'Y lo que sucede' Bold 88px x238-838 y1126-1206 B 7415
+[32.23-34.07]  'cuando tú pones' Bold 88px x225-854 y254-339 B 7415 || 'un hombre / 	disciplinado' Bold 164px x122-958 y331-616 B 7415
+[34.07-35.30]  'con el sistema' Bold 88px x192-731 y398-463 B 7415 || 'correcto' Bold 219px x145-934 y453-605 B 7415
+[35.30-37.80]  'son resultados' Bold 88px x264-815 y1129-1194 B 7415 || 'fuera de control' Bold 133px x89-982 y1210-1313 B 7415
+[37.80-39.57]  'Es exactamente' Bold 87px x244-839 y240-303 N 7415 || 'lo que vimos' Bold 88px x306-776 y1521-1601 N 7415 || 'con Antonio' Bold 132px x200-879 y1605-1702 N 7415
+[39.57-40.10]  'y yo se lo' Bold 88px x364-711 y1126-1206 B 7415
+[40.10-40.67]  'que probablemente' Bold 88px x173-907 y1130-1210 B 7415
+[40.67-41.77]  'tú estás pensando es' Bold 88px x139-939 y1125-1206 B 7415
+[41.77-42.27]  'y bueno...' Bold 88px x358-716 y1134-1209 B 7415
+[42.27-42.63]  '¿qué hago?' Bold 88px x320-759 y1125-1207 B 7415
+[42.63-43.57]  '¿Qué suplemento me tomo?' Bold 88px x6-1073 y1125-1207 B 7415
+[43.57-44.13]  '¿Me pongo' Bold 88px x326-753 y1126-1207 B 7415
+[44.13-45.13]  'testosterona' Bold 88px x301-775 y1130-1191 B 7415
+[45.13-45.70]  'péptido?' Bold 88px x377-704 y1125-1206 B 7415
+[45.70-47.03]  'No necesariamente brother' Bold 76px x96-984 y932-987 N 7415
+[47.03-47.50]  'El problema' Bold 88px x319-763 y1130-1212 B 7415
+[47.50-48.13]  'no es cuánto' Bold 88px x300-781 y1132-1199 B 7415
+[48.13-48.53]  'haces' Bold 88px x429-653 y1132-1196 B 7415
+[48.53-49.47]  'es en el ciclo' Bold 88px x300-779 y1130-1200 B 7415
+[49.47-50.27]  'que tú estás ahora' Bold 88px x193-886 y1126-1206 B 7415
+[50.27-52.20]  'Tus altos' Bold 136px x198-880 y1043-1145 B 7415 || 'niveles de estrés' Bold 88px x230-851 y1152-1218 B 7415
+[52.20-53.30]  'el cortisol' Bold 88px x360-717 y1126-1191 B 7415
+[53.30-54.23]  'te baja la testosterona' Bold 88px x124-952 y1126-1206 B 7415
+[54.23-54.93]  'y con la testosterona' Bold 88px x147-928 y1126-1206 B 7415
+[54.93-55.53]  'baja te cuesta' Bold 88px x280-801 y1126-1206 B 7415
+[55.53-56.10]  'más trabajo' Bold 88px x319-762 y1125-1206 B 7415
+[56.10-57.00]  'ganar músculo' Bold 88px x260-819 y1125-1207 B 7415
+[57.00-57.77]  'guardas grasa' Bold 88px x271-808 y1127-1212 B 7415
+[57.77-58.83]  'mucho más fácil' Bold 88px x233-846 y1125-1196 B 7415
+[58.83-59.30]  'y la grasa' Bold 88px x358-717 y1132-1216 B 7415
+[59.30-60.33]  'te sube el estrógeno' Bold 88px x157-920 y1126-1208 B 7415
+[60.33-60.93]  'y ese ciclo' Bold 88px x343-743 y981-1060 B 7415
+[60.93-62.20]  'se retroalimenta' Bold 88px x237-841 y981-1045 B 7415
+[62.20-62.63]  'a sí mismo' Bold 88px x342-757 y979-1045 B 7415
+[62.63-63.53]  'y mientras ese ciclo' Bold 88px x167-919 y981-1060 B 7415
+[63.53-64.17]  'esté' Bold 88px x462-622 y979-1045 B 7415
+[64.17-64.70]  'activo' Bold 88px x430-654 y981-1045 B 7415
+[64.70-65.47]  'tu cuerpo' Bold 88px x358-718 y1131-1208 B 7415
+[65.50-66.63]  'está constantemente' Bold 88px x143-937 y1125-1191 B 7415
+[66.63-68.13]  'peleando en tu contra' Bold 88px x133-947 y1126-1206 B 7415
+[68.13-69.03]  'sin importar' Bold 88px x315-766 y1127-1206 B 7415
+[69.03-71.03]  'cuál sea el atajo' Bold 88px x265-862 y1125-1209 B 7415 || 'que tú elijas' Bold 157px x144-936 y1184-1332 B 7415
+[77.90-78.63]  'Él mismo' Bold 88px x369-713 y1109-1193 B 7415
+[78.63-79.50]  'en una entrevista' Bold 88px x221-858 y1134-1198 B 7415
+[79.50-80.13]  'que tuvimos con él' Bold 88px x188-889 y1129-1222 B 7415
+[80.13-80.60]  'nos dijo' Bold 88px x395-686 y1135-1215 B 7415
+[80.97-85.57]  'wow' Medium 222px x155-604 y499-622 B 7415 || 'de ver eso no' Medium 123px x260-941 y590-684 B 7415 || 'no sé' Medium 111px x168-413 y1273-1356 B 7415 || 'no podía creer que' Medium 102px x148-935 y1353-1455 B 7415 || 'ese era mi cuerpo' Medium 66px x315-801 y1437-1500 B 7415
+[85.57-86.60]  'no te falta disciplina' Bold 88px x173-907 y1180-1260 B 7415
+[86.60-87.63]  'te falta salir' Bold 88px x326-754 y1180-1245 B 7415 || 'del ciclo' Bold 182px x222-857 y1318-1451 B 7415
+[87.63-88.30]  'este domingo' Bold 88px x282-797 y1180-1261 B 7415
+[88.30-89.70]  'regístrate' Bold 182px x178-907 y1167-1336 B 7415 || 'para mi masterclass' Bold 56px x425-909 y1233-1284 B 7415
+[89.70-90.60]  'es totalmente' Bold 88px x284-796 y1180-1245 B 7415 || 'gratis' Bold 185px x235-848 y1326-1464 B 7415
+[90.60-91.13]  'simplemente tienes' Bold 88px x174-906 y1180-1260 B 7415
+[91.13-91.30]  'que ser' Bold 88px x400-682 y1196-1260 B 7415
+[91.30-91.87]  'de las primeras' Bold 88px x253-827 y1180-1260 B 7415
+[91.87-93.20]  '200' Bold 606px x77-1001 y198-635 BR 7415 || 'que se registran' Bold 88px x240-838 y1180-1261 B 7415 || '200 personas' Bold 88px x287-791 y1181-1260 B 7415
+[93.20-93.80]  'y ahí te voy' Bold 88px x330-749 y1179-1260 B 7415
+[93.80-94.27]  'a enseñar como' Bold 88px x236-842 y1180-1245 B 7415
+[94.27-100.47]  'no sabotear tus hormonas' Bold 72px x123-931 y1192-1245 B 7413 || 'reprogramar tu metabolismo' Bold 72px x124-1003 y1276-1341 B 7413 || 'transformación más fácil' Bold 72px x120-879 y1306-1413 B 7413
+[100.47-101.53]  'dentro de tu agenda' Bold 88px x163-916 y1126-1207 B 7415
+[103.00-103.23]  'y te voy' Bold 88px x395-684 y1184-1260 B 7415
+[103.23-103.50]  'a enviar' Bold 88px x394-688 y1180-1245 B 7415
+[103.50-104.27]  'un enlace por DM' Bold 88px x210-868 y1180-1260 B 7415
+[104.27-105.37]  'para que te registres' Bold 88px x158-923 y1180-1261 B 7415
+
+===== 003 · 03_REEL_ANALISIS-NORMALES_CORTES+MUSICA (2) · 65 bloques
+[0.00-1.63]  'Si tu / médico / te dijo' Medium 148px x123-585 y516-900 BR 7413 || 'que tus análisis' Medium 80px x139-641 y895-967 BR 7415
+[1.63-2.47]  'están' Medium 80px x477-655 y1162-1222 B 7415 || 'normales' Medium 183px x197-888 y1197-1332 B 7415
+[2.47-5.33]  'pero tú te sientes' Medium 80px x261-821 y882-956 B 7415 || 'cansado' Medium 170px x236-844 y929-1054 B 7415 || 'todo' Medium 80px x256-410 y1066-1125 B 7415 || 'el día' Medium 80px x652-825 y1070-1132 B 7415
+[5.33-5.93]  'es porque te falta' Medium 80px x257-825 y1143-1206 B 7415
+[5.93-7.73]  'prestar atención' Medium 80px x277-803 y1103-1178 B 7415 || 'a estos datos' Medium 109px x239-841 y1180-1263 B 7415
+[7.73-8.37]  'La testosterona' Medium 80px x288-796 y1462-1522 B 7415
+[8.37-8.97]  'libre es la' Medium 80px x390-693 y1461-1566 B 7415
+[8.97-9.73]  'que tu cuerpo realmente' Medium 80px x139-941 y1464-1534 B 7415
+[9.73-10.53]  'está utilizando' Medium 80px x305-774 y1458-1520 B 7415
+[10.53-11.73]  'La SHBG' Medium 80px x389-692 y1458-1518 B 7415
+[11.73-13.07]  'es la que secuestra' Medium 80px x223-858 y1460-1532 B 7415
+[13.07-14.13]  'la testosterona' Medium 80px x301-783 y1460-1519 B 7415
+[14.13-15.50]  'El estradiol te dice' Medium 80px x245-838 y1459-1541 B 7415
+[15.50-16.43]  'si tu testosterona' Medium 80px x259-822 y1459-1519 B 7415
+[16.43-17.17]  'se está' Medium 80px x423-658 y1460-1520 B 7415
+[17.17-18.00]  'volviendo' Medium 80px x380-697 y1460-1519 B 7415
+[18.00-18.47]  'estrógeno' Medium 80px x374-705 y1462-1537 B 7415
+[18.47-19.03]  'estás convirtiendo' Medium 80px x239-840 y1460-1525 B 7415
+[19.03-19.67]  'demasiado testosterona' Medium 80px x141-940 y1461-1525 B 7415
+[19.67-20.33]  'en estrógeno' Medium 80px x324-755 y1460-1535 B 7415
+[20.33-20.77]  'La LH' Medium 80px x446-633 y1464-1528 B 7415
+[20.77-21.37]  'la FSH' Medium 80px x434-645 y1461-1523 B 7415
+[21.37-21.93]  'dice si tu cuerpo' Medium 80px x270-810 y1462-1548 B 7415
+[21.93-22.83]  'todavía está fabricando' Medium 80px x153-924 y1458-1522 B 7415
+[22.83-23.43]  'testosterona' Medium 80px x332-747 y1465-1520 B 7415
+[23.43-24.20]  'naturalmente' Medium 80px x326-756 y1460-1519 B 7415
+[24.20-24.77]  'Y la insulina' Medium 80px x345-733 y1462-1523 B 7415
+[24.77-25.53]  'la glucosa y los' Medium 80px x292-790 y1460-1544 B 7415
+[25.53-26.57]  'lípidos' Medium 80px x436-646 y1458-1532 B 7415
+[26.57-26.90]  'te dicen' Medium 80px x407-668 y1471-1531 B 7415
+[26.90-27.73]  'cómo está tu metabolismo' Medium 80px x101-978 y1458-1522 B 7415
+[27.73-28.53]  'Porque si tu metabolismo' Medium 80px x124-959 y1460-1533 B 7415
+[28.53-29.40]  'no está bien' Medium 80px x342-738 y1459-1522 B 7415
+[29.40-29.83]  'nada' Medium 80px x459-624 y1464-1523 B 7415
+[29.83-30.47]  'de lo demás' Medium 80px x338-742 y1461-1523 B 7415
+[30.47-31.50]  '			 funciona / adecuadamente' Medium 80px x149-878 y1072-1194 BR 7413
+[31.50-33.17]  'Entonces con estos datos' Medium 80px x115-968 y1132-1199 B 7415
+[33.17-33.87]  'y no antes' Medium 148px x223-852 y1097-1221 B 7415
+[33.87-34.60]  'decides' Medium 80px x410-670 y1133-1192 B 7415
+[34.60-35.50]  'con un profesional' Medium 80px x237-839 y1133-1206 B 7415
+[35.50-36.67]  'por dónde' Medium 80px x371-711 y1131-1205 B 7415 || 'empezar' Medium 135px x314-807 y1202-1300 B 7415
+[38.60-40.20]  'todas las personas tienen' Medium 80px x118-957 y804-877 B 7415 || 'un contexto' Medium 180px x105-979 y864-988 B 7415
+[41.20-42.43]  'Y el tuyo' Medium 67px x296-535 y786-848 B 7415 || 'un estilo de vida' Medium 80px x277-806 y804-864 B 7415 || 'tiene que salir' Medium 105px x241-839 y831-932 B 7415 || 'diferente' Medium 170px x220-828 y849-975 B 7415
+[42.43-44.03]  'de tus propios' Medium 80px x305-775 y785-858 B 7415 || 'análisis' Medium 199px x241-839 y831-980 B 7415
+[44.03-45.43]  'y tu propio' Medium 80px x363-714 y785-859 B 7415 || 'contexto' Medium 158px x253-826 y845-955 B 7415
+[45.43-48.37]  'El domingo' Medium 80px x324-694 y871-945 B 7415 || '6PM' Medium 253px x258-738 y953-1138 B 7415 || 'hora de Miami' Medium 80px x275-739 y1153-1213 B 7415
+[48.37-48.57]  'te voy' Medium 80px x407-608 y874-944 B 7415
+[48.57-49.70]  'a dar una masterclass' Medium 80px x147-868 y871-930 B 7415
+[49.70-50.07]  'en vivo totalmente' Medium 80px x207-808 y871-930 B 7415
+[50.07-50.60]  'totalmente' Medium 148px x212-866 y884-993 B 7415
+[50.60-52.83]  '$$$' MediumItalic 535px x112-957 y729-1210 noneop23 7415 || 'gratis' Medium 243px x266-814 y827-1051 N 7415 || 'para las primeras' Medium 80px x227-790 y871-944 B 7415 || '200' Medium 376px x223-788 y961-1234 B 7415 || 'personas' Medium 107px x305-713 y1071-1149 B 7415 || 'que se registren' Medium 80px x247-766 y1266-1340 B 7415
+[52.83-54.37]  '3' Medium 850px x148-568 y652-1270 N 7413 || '2' Medium 850px x-688--278 y652-1257 N 7413 || '1' Medium 850px x-1285--1032 y654-1257 N 7413 || 'que te voy' Medium 80px x574-918 y874-944 N 7413 || 'a enseñar ahí' Medium 80px x577-1040 y943-1003 N 7413
+[54.37-68.23]  'optimizar su testosterona' Medium 65px x182-857 y882-984 B 7413 || 'reprogramar tu metabolismo' Medium 65px x183-943 y970-1027 B 7413 || 'maximizarla' Medium 65px x184-502 y1052-1099 B 7413
+[72.30-72.97]  'Y al final' Medium 80px x369-639 y872-933 B 7415
+[72.97-73.50]  'te voy a compartir' Medium 80px x210-805 y877-953 B 7415
+[73.50-74.97]  'información' Medium 80px x189-573 y875-935 B 7415 || 'muy valiosa' Medium 143px x163-859 y922-1053 B 7415
+[74.97-75.50]  'solo para los que' Medium 80px x227-788 y874-975 B 7415
+[75.50-76.20]  'estén ahí' Medium 80px x360-661 y870-934 B 7415
+[76.20-76.87]  'en vivo' Medium 80px x392-623 y873-932 B 7415
+[76.87-78.33]  'Comenta la palabra' Medium 80px x186-831 y870-944 B 7415
+[78.33-79.17]  'y te envío' Medium 80px x349-663 y871-945 B 7415
+[79.17-79.67]  'un mensaje' Medium 80px x320-697 y871-944 B 7415
+[79.67-80.40]  'directo' Medium 80px x394-620 y871-930 B 7415
+[80.40-80.80]  'por DM' Medium 80px x385-628 y871-944 B 7415
+[80.80-81.87]  'para que te registres' Medium 80px x175-842 y871-945 B 7415
+
+===== 003 · MOTION · Collage · 1 (536) · 1 bloques
+[0.00-4.50]  'Este es el método' Medium 90px x228-889 y253-321 N 7415 || 'que ya aplicamos' Medium 85px x248-861 y359-437 N 7415 || 'con más de' Medium 82px x353-751 y447-509 N 7415 || '1,300' Medium 242px x283-807 y1536-1747 N 7415 || 'hombres' Medium 80px x468-760 y1600-1659 N 7415 || 'dentro de mi programa' Medium 56px x308-834 y1651-1702 N 7415
+
+===== 003 · SUB · dos protocolos iguales 2 · comp (795) · 2 bloques
+[0.00-0.77]  'Porque no hay' Medium 117px x191-888 y959-1066 N 7415
+[0.97-1.93]  'protocolos iguales' Medium 80px x241-841 y976-1050 B 7415 || '2' Medium 1071px x266-783 y1302-2064 Bop40 7415
+
+===== 004 · GABRIEL_REELS-TESTO_CORTES_1 Comp. vinculada 06 (1) · 61 bloques
+[0.00-0.43]  'Lo que pasa' Medium 90px x314-771 y1130-1220 B 7415
+[0.43-0.97]  'con muchos' Medium 90px x309-771 y1129-1195 B 7415 || 'hombres' Medium 161px x249-835 y1203-1321 B 7415
+[0.97-3.03]  'de más de' Medium 90px x345-735 y1035-1103 B 7415 || '40' Medium 477px x299-776 y1132-1478 B 7415 || ' años' Medium 90px x653-834 y1270-1336 B 7415 || 'con los que hablo' Medium 66px x299-781 y1498-1559 B 7415
+[3.03-4.27]  'es que el médico' Medium 90px x225-854 y1125-1207 B 7415
+[4.27-4.83]  'les dice que' Medium 90px x322-761 y1127-1223 B 7415
+[4.83-6.37]  '“están bien”' Medium 148px x171-908 y1021-1134 B 7415 || 'para su edad' Medium 90px x300-780 y1142-1218 B 7415
+[6.37-6.57]  'Y esto' Medium 90px x420-656 y1141-1215 B 7415
+[6.57-7.30]  'es más común' Medium 90px x266-811 y1125-1196 B 7415
+[7.30-8.07]  'de						 lo 					que' Medium 54px x455-788 y886-936 N 7415 || 'tú crees' Medium 158px x279-798 y917-1039 N 7415
+[8.07-8.70]  'hace poco' Medium 90px x346-736 y1128-1214 B 7415
+[8.70-9.93]  'Yo tuve una llamada' Medium 90px x165-913 y1125-1191 B 7415
+[12.50-12.73]  'Me dijo' Medium 90px x408-675 y1138-1227 B 7415
+[12.73-13.53]  'que para mi edad' Medium 90px x216-861 y1128-1208 B 7415
+[13.53-13.73]  'todo' Medium 150px x391-680 y920-1030 B 7415
+[13.73-14.07]  'estaba' Medium 150px x324-746 y912-1022 B 7415
+[14.07-14.43]  'bien' Medium 150px x408-663 y910-1021 B 7415
+[14.43-15.13]  'Y yo le pregunto' Medium 90px x237-844 y1090-1173 B 7415
+[15.13-15.47]  'Juan' Medium 178px x359-714 y1062-1193 B 7415
+[15.47-16.97]  '¿tú te sientes' Medium 90px x297-784 y1123-1208 B 7415 || 'bien para tu edad?' Medium 90px x196-884 y1200-1283 B 7415
+[16.97-18.13]  '¿Y qué crees que me respondió?' Medium 57px x154-925 y933-987 N 7415
+[18.13-18.67]  'Este es uno' Medium 90px x328-755 y1130-1210 B 7415
+[18.67-19.13]  'de los problemas' Medium 90px x222-858 y1129-1214 B 7415
+[19.13-19.73]  'más grandes que yo' Medium 90px x164-917 y1125-1238 B 7415
+[19.73-20.50]  'veo y es' Medium 90px x386-692 y1142-1210 B 7415
+[20.50-21.13]  'muy común' Medium 168px x132-948 y1074-1226 B 7415
+[21.13-26.03]  'El médico' Medium 134px x269-810 y344-445 B3D 7415 || 'te compara' Medium 134px x220-859 y431-548 B3Dop21 7415 || 'con los niveles promedio' Medium 91px x78-1002 y574-658 B3D 7415 || 'de todos / los hombres' Medium 206px x23-1064 y711-1029 B3D 7415 || 'Pero tú no eres' Medium 90px x266-819 y925-994 N 7415 || 'un hombre promedio' Medium 90px x152-928 y991-1076 N 7415
+[26.03-30.07]  '¿Duermes bien?' Medium 54px x178-541 y1125-1175 B 7413 || '¿Amaneces con energía?' Medium 54px x178-742 y1195-1245 B 7413 || '¿Tienes el mismo deseo de antes?' Medium 54px x178-958 y1265-1315 B 7413 || '¿La misma motivación?' Medium 54px x178-706 y1335-1385 B 7413
+[30.07-30.17]  'si' Medium 80px x515-564 y949-1007 N 7415
+[30.17-30.27]  'la' Medium 86px x511-569 y947-1010 N 7415
+[30.27-30.67]  'respuesta' Medium 120px x295-783 y927-1031 N 7415
+[30.67-30.77]  'es' Medium 130px x477-602 y948-1019 N 7415
+[30.77-31.37]  'NO' Medium 413px x268-814 y806-1116 B 7415
+[31.37-31.53]  'a ti' Medium 90px x487-590 y1125-1191 B 7415
+[31.53-33.10]  'no te sirve estar' Medium 90px x252-833 y1125-1192 B 7415 || 'normal' Medium 258px x180-899 y1171-1360 B 7415
+[33.10-33.63]  'o estar' Medium 90px x414-668 y1133-1196 B 7415
+[33.63-34.23]  'en el rango' Medium 90px x336-744 y1128-1219 B 7415
+[34.23-35.07]  'normal para tu edad' Medium 90px x169-910 y1125-1210 B 7415
+[35.13-38.00]  'La meta no es' Medium 90px x282-801 y247-314 BR 7415 || 'estar normal' Medium 160px x130-944 y300-417 BR 7415 || 'La meta es estar' Medium 90px x238-848 y460-527 BR 7415 || 'óptimo' Medium 267px x154-926 y495-743 BR 7415
+[38.00-38.43]  '¿Por qué tú vas' Medium 90px x253-828 y1130-1222 B 7415
+[38.43-38.97]  'a aceptar' Medium 90px x366-716 y1133-1211 B 7415
+[38.97-41.30]  'algo que es' Medium 90px x326-753 y1125-1208 B 7415 || 'normal' Medium 207px x251-828 y1175-1327 B 7415 || 'para tu edad?' Medium 90px x286-795 y1331-1412 B 7415
+[41.30-43.90]  'Si tú te puedes sentir' Medium 64px x265-818 y845-905 B 7415 || '15' Medium 434px x361-700 y919-1232 B 7415 || 'años ' Medium 103px x578-786 y1073-1149 B 7415 || 'más joven' Medium 90px x356-733 y1248-1333 B 7415
+[43.90-44.43]  'Por eso' Medium 90px x401-682 y1125-1191 B 7415
+[44.43-47.57]  'este domingo' Medium 58px x288-613 y1100-1153 B 7415 || '6PM' Medium 275px x274-796 y1157-1358 B 7415 || 'hora de la Florida' Medium 54px x425-808 y1370-1410 B 7415
+[47.57-47.90]  'voy a dar' Medium 90px x368-712 y1144-1215 B 7415
+[47.90-48.37]  'una clase' Medium 90px x366-716 y1134-1200 B 7415
+[48.37-48.67]  'en vivo' Medium 90px x410-669 y1136-1202 B 7415
+[48.67-49.50]  'totalmente' Medium 90px x340-738 y1125-1191 B 7415 || 'gratis' Medium 218px x295-786 y1185-1386 B 7415
+[49.50-49.93]  'Ahí te voy' Medium 90px x356-722 y1123-1207 B 7415
+[49.93-50.30]  'a explicar' Medium 90px x363-719 y1125-1207 B 7415
+[50.30-51.00]  'cómo un hombre' Medium 90px x222-859 y1123-1191 B 7415
+[51.00-52.93]  'de más de' Medium 90px x345-735 y1071-1141 B 7415 || '0' Medium 407px x336-742 y1153-1449 B 7415 || 'años' Medium 84px x622-792 y1271-1334 B 7415
+[52.93-54.10]  'puede optimizar su' Medium 77px x238-841 y1079-1150 B 7415 || 'metabolismo' Medium 163px x83-953 y1129-1249 B 7415
+[54.10-55.40]  'y aumentar su' Medium 90px x275-799 y1129-1207 B 7415 || 'testosterona' Medium 148px x156-923 y1191-1293 B 7415
+[55.40-56.27]  'para que' Medium 90px x378-704 y1141-1209 B 7415
+[56.27-57.10]  'eliminar grasa' Medium 90px x283-799 y1125-1212 B 7415
+[57.10-57.83]  'aumentar músculo' Medium 90px x194-885 y1129-1199 B 7415
+[57.83-59.43]  'y tener' Medium 68px x584-778 y1088-1147 B 7415 || 'más energía' Medium 133px x209-877 y1117-1242 B 7415 || 'y motivación' Medium 85px x231-674 y1221-1300 B 7415
+[59.43-60.63]  'se sienta' Medium 90px x376-705 y1125-1191 B 7415 || 'fácil' Medium 258px x325-741 y1177-1371 B 7415
+[62.33-62.70]  'y te la envío' Medium 90px x321-755 y1136-1214 B 7415
+[62.70-63.50]  'por DM' Medium 90px x402-676 y1126-1207 Bop0 7415
+
+===== 004 · Null · control · comp (1228) · 1 bloques
+[0.00-3.27]  'con un cliente' Medium 82px x559-1028 y584-644 N 7415 || 'Gabriel yo fui al médico y...' SFProText-Regular 36px x561-957 y961-995 B 7413 || '57 años' Medium 87px x651-933 y1388-1453 N 7415

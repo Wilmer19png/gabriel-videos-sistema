@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagramación así no / así sí</title>
+<meta name="claude:search" content="Guía visual de diagramación de subtítulos para reels verticales. Muestra cada caso dibujado en pantallas de móvil, la versión mal y la bien, con qué hacer, cómo partir una frase en bloques y las medidas de tamaños y espacios entre líneas. Es una chuleta tipográfica, como una hoja de pruebas de imprenta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: chuleta de taller para un motion designer, seca y exacta
+   IDEA hoja de pruebas de imprenta: cada caso es una prueba en pantalla de móvil, tachada en rojo o aprobada
+   PICTURE la anatomía de un bloque bien diagramado sobre la silueta de Gabriel, con sus zonas y medidas
+   COLOUR blanco papel, tinta negra, amarillo franja #FDD400 para medidas, rojo #e8251a para errores; pantallas oscuras
+   TYPE Helvetica Neue (la del reel) con Inter de respaldo
+   LAYOUT anatomía + chuleta en dos columnas; casos en filas mal/bien/qué hacer; en móvil todo apilado */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#141414,#ececea);--mut:light-dark(#5d5d5a,#a3a3a0);--rule:light-dark(#e2e2de,#2c2d2f);--panel:light-dark(#f4f4f1,#1b1c1e);--y:#FDD400;--red:#e8251a;--ok:light-dark(#127a3d,#46c07a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Helvetica Neue",Helvetica,Inter,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance;font-weight:700}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;letter-spacing:-.02em;margin:0 0 6px;font-weight:700}
+h3{font-size:19px;margin:0 0 4px;line-height:1.25}
+p{margin:0 0 12px;max-width:68ch}
+.lead{font-size:18px;color:var(--mut);max-width:60ch}
+.nav{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:15px}
+.nav a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--y)}
+.top{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start;margin-top:28px}
+.alt{background:var(--panel)}
+/* pantalla de móvil: 1 px de diseño = --u */
+.ph{container-type:inline-size;position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#5d6878 0%,#3a4250 45%,#20242b 100%)}
+.ph svg.sil{position:absolute;inset:0;width:100%;height:100%}
+.ph .in{position:absolute;inset:0;--u:calc(100cqw/1080)}
+.blk{position:absolute;left:calc(var(--x,540)*var(--u));top:calc(var(--y)*var(--u));transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;color:#fff;font-family:"Helvetica Neue",Helvetica,Inter,Arial,sans-serif;font-weight:500;letter-spacing:-.045em;white-space:nowrap;text-shadow:0 0 calc(18*var(--u)) rgba(0,0,0,.35)}
+.blk.L{align-items:flex-start}.blk.R{align-items:flex-end}
+.l{position:relative;font-size:calc(var(--s,90)*var(--u));line-height:.78;margin-top:calc(var(--m,0)*var(--u))}
+.l.al{align-self:flex-start}.l.ar{align-self:flex-end}.l.ac{align-self:center}
+.l b{font-weight:500;font-size:calc(var(--k)*var(--u))}
+.hl{position:absolute;right:100%}.hr{position:absolute;left:100%}
+.num{display:flex;align-items:flex-end;gap:calc(14*var(--u))}
+.num .st{display:flex;flex-direction:column;align-items:flex-end}
+.num .n{font-size:calc(var(--ns)*var(--u));line-height:.72;letter-spacing:-.06em}
+.num .q{font-size:calc(90*var(--u));line-height:.8;margin-left:calc(-12*var(--u))}
+.tag{position:absolute;left:8px;top:8px;font:700 12px/1 Inter,Arial,sans-serif;padding:5px 7px;border-radius:5px;color:#fff}
+.tag.mal{background:var(--red)}.tag.bien{background:var(--ok)}
+.ph.mal{outline:3px solid var(--red);outline-offset:-3px}
+.zone{position:absolute;left:0;right:0;font:600 11px/1.2 Inter,Arial,sans-serif;padding:3px 6px}
+/* chuleta de medidas */
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+td.v{white-space:nowrap;font-weight:700}
+.hi{background:color-mix(in srgb,var(--y) 28%,transparent)}
+.note{border-left:4px solid var(--y);padding:10px 14px;background:var(--panel);margin:16px 0;max-width:68ch}
+/* partir la frase */
+.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 40px;margin-top:20px}
+.steps ol{margin:0;padding-left:22px}.steps li{margin-bottom:10px}
+.para{font-size:20px;line-height:1.6;padding:14px 16px;background:var(--bg);border:1px solid var(--rule);border-radius:10px}
+.para span{border-radius:4px;padding:1px 3px}
+.c1{background:color-mix(in srgb,var(--y) 45%,transparent)}.c2{background:color-mix(in srgb,#59a7ff 35%,transparent)}.c3{background:color-mix(in srgb,#ff7a59 35%,transparent)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+.cap{font-size:13px;color:var(--mut);margin-top:6px;line-height:1.35}
+.nocut{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+/* casos */
+.case{display:grid;grid-template-columns:minmax(0,220px) minmax(0,220px) minmax(0,1fr);gap:20px 28px;padding:26px 0;border-top:1px solid var(--rule);align-items:start}
+.case:first-of-type{border-top:0}
+.case .when{color:var(--mut);font-size:15px;margin-bottom:8px}
+.case ul{margin:6px 0 0;padding-left:18px}.case li{margin-bottom:5px}
+.case .bad{color:var(--red);font-weight:600}
+.chk{columns:2 300px;column-gap:40px;padding:0;list-style:none;margin:16px 0 0}
+.chk li{break-inside:avoid;padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--rule)}
+.chk li::before{content:"";position:absolute;left:0;top:11px;width:16px;height:16px;border:2px solid var(--ink);border-radius:3px}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}.top .ph{max-width:300px}.steps{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.case{grid-template-columns:repeat(2,minmax(0,1fr))}.case .txt{grid-column:1/-1}table{font-size:14px}}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="wrap">
+<h1>Diagramación de subtítulos: así no, así sí</h1>
+<p class="lead">Un bloque bien diagramado es un rectángulo pegado. Las líneas se tocan y comparten borde, solo una palabra crece y todo va en el pecho de Gabriel. Aquí están los casos, qué hacer en cada uno, cómo partir la frase y cuánto espacio dejar.</p>
+<nav class="nav" aria-label="Secciones"><a href="#medidas">Medidas</a><a href="#partir">Cómo partir la frase</a><a href="#casos">Casos</a><a href="#comprobar">Antes de entregar</a></nav>
+<div class="top" id="medidas">
+ <div>
+  <div class="ph" id="hero"></div>
+  <p class="cap">Zonas del cuadro 1080 × 1920: la cara queda libre, el texto va en el pecho y nada baja de y = 1700.</p>
+ </div>
+ <div>
+  <h2>Las medidas</h2>
+  <p>Base: Helvetica Neue Medium, 90 px, tracking −55, blanco. Medidas en px del cuadro de 1080 × 1920.</p>
+  <div class="scroll"><table>
+   <thead><tr><th>Qué</th><th>Medida</th></tr></thead>
+   <tbody id="med"></tbody>
+  </table></div>
+  <div class="note"><b>El error más común es el aire.</b> Si se ve fondo entre dos líneas del bloque, está mal: agranda la palabra grande y acerca las pequeñas hasta casi tocarla.</div>
+ </div>
+</div>
+</div>
+</header>
+
+<section class="band alt" id="partir">
+<div class="wrap">
+<h2>Cómo partir la frase</h2>
+<p>Se parte por la respiración y por el sentido, nunca por el largo de la línea. Primero se corta y después se elige la forma de cada bloque.</p>
+<div class="steps">
+ <ol>
+  <li><b>Corta por respiración:</b> cada bloque es lo que se dice en 0,5–0,8 s, de 2 a 4 palabras.</li>
+  <li><b>No rompas los grupos:</b> «de la mañana», «a toda costa», «bajo control», «al día». Una línea nunca termina en <i>de, la, que, a, en, y, tu, el</i>.</li>
+  <li><b>Busca la palabra que lleva el sentido</b> (sustantivo, cifra o verbo clave). Solo esa crece, una por bloque.</li>
+  <li><b>Elige la forma por dónde cae esa palabra:</b> al final, pequeña arriba y grande abajo; al principio, grande arriba; en medio, en diagonal. Si hay cifra, bloque de cifra; si no hay palabra clave, línea simple (~70 % del reel).</li>
+  <li><b>Si el segundo bloque remata la idea</b>, no son dos bloques: la de arriba se queda y el remate entra debajo, más grande y al mismo ancho.</li>
+  <li><b>Cierra el rectángulo:</b> las líneas comparten borde. Ajusta la grande para que su ancho iguale el de la línea pequeña más larga.</li>
+  <li><b>Puntuación:</b> sin coma final; la que no aporta se quita; los ¿ ? van pequeños y cuelgan fuera de la caja.</li>
+ </ol>
+ <div>
+  <div class="para"><span class="c1">¿Cuántas horas duermes al día?</span> <span class="c2">Yo evito la cafeína a toda costa</span> <span class="c3">después de las 2.</span></div>
+  <div class="trio" id="trio"></div>
+  <h3 style="margin-top:22px">Dónde no se corta</h3>
+  <div class="nocut" id="nocut"></div>
+ </div>
+</div>
+</div>
+</section>
+
+<section class="band" id="casos">
+<div class="wrap">
+<h2>Casos</h2>
+<p>Cada caso con la versión mal, la bien y qué hacer. Los ejemplos son frases reales de los reels de Gabriel.</p>
+<div id="cases"></div>
+</div>
+</section>
+
+<section class="band alt" id="comprobar">
+<div class="wrap">
+<h2>Antes de entregar</h2>
+<p>Revisar con frames de control cada bloque compuesto y uno de cada cinco simples.</p>
+<ul class="chk" id="chk"></ul>
+</div>
+</section>
+
+<script>
+{
+const SIL='<svg class="sil" viewBox="0 0 1080 1920" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="540" cy="640" rx="150" ry="190" fill="rgba(255,255,255,.13)"/><rect x="480" y="800" width="120" height="120" fill="rgba(255,255,255,.11)"/><path d="M150 1920 C170 1150 300 960 540 930 C780 960 910 1150 930 1920 Z" fill="rgba(255,255,255,.09)"/></svg>';
+const H=s=>s; // contenido fijo escrito aquí, no viene de fuera
+function line(o){
+ const st=`--s:${o.s||90};--m:${o.m||0}`+(o.k?`;--k:${o.k}`:'');
+ const cls='l'+(o.a?' a'+o.a:'');
+ const pre=o.hl?`<span class="hl" style="font-size:calc(${o.hs||o.s||90}*var(--u))">${o.hl}</span>`:'';
+ const post=o.hr?`<span class="hr" style="font-size:calc(${o.hs||90}*var(--u))">${o.hr}</span>`:'';
+ return `<div class="${cls}" style="${st}">${pre}${H(o.t)}${post}</div>`;
+}
+function block(b){
+ const al=b.al?' '+b.al:'';
+ const pos=`--y:${b.y};--x:${b.x||540}`;
+ if(b.num){
+  return `<div class="blk" style="${pos}"><div class="num" style="--ns:${b.ns}"><div class="st">${b.left.map(line).join('')}</div><div class="n">${b.num}</div>${b.q?`<div class="q">${b.q}</div>`:''}</div>${(b.under||[]).map(line).join('')}</div>`;
+ }
+ return `<div class="blk${al}" style="${pos}">${b.lines.map(line).join('')}</div>`;
+}
+function phone(b,tag,extra){
+ const t=tag?`<span class="tag ${tag}">${tag==='mal'?'Así no':'Así sí'}</span>`:'';
+ return `<div class="ph ${tag||''}">${SIL}<div class="in">${extra||''}${[].concat(b).map(block).join('')}</div>${t}</div>`;
+}
+
+/* ---------- anatomía ---------- */
+const zones=`<div class="zone" style="top:calc(450*var(--u));height:calc(400*var(--u));background:rgba(232,37,26,.22);color:#fff">Cara: sin texto</div>
+<div class="zone" style="top:calc(980*var(--u));height:calc(280*var(--u));background:rgba(253,212,0,.18);color:#FDD400">Pecho · y 1000–1200</div>
+<div class="zone" style="top:calc(1700*var(--u));border-top:2px dashed #e8251a;color:#ffb3ad">y = 1700 · límite de Instagram</div>`;
+document.getElementById('hero').innerHTML=phone({y:1120,al:'',lines:[{t:'¿cuántas',s:85,a:'l',hl:''},{t:'HORAS',s:216,m:6},{t:'duermes al día',s:85,a:'r',m:2,hr:'?'}]},'',zones);
+
+const MED=[
+ ['Línea normal','90 px · 2 palabras (máx. 4)'],
+ ['Palabra grande del bloque','×2–2,5 → 180–220 px'],
+ ['Remate apilado','×1,6 → ≈148 px, mismo ancho'],
+ ['Cifra sola','×4,5–5,5 → 400–500 px'],
+ ['Cifra al lado de 2 líneas','alto de las 2 líneas → ≈330 px'],
+ ['Puntuación ¿ ? . ,','al tamaño de la línea pequeña'],
+ ['Hueco entre líneas del bloque','0 a −20 px (sin aire)',1],
+ ['Dos líneas del mismo tamaño','base a base ≈ 0,75 × tamaño (≈68 px)',1],
+ ['Pequeña encima de la grande','su base 8–14 px sobre las mayúsculas',1],
+ ['Pequeña debajo de la grande','sus ascendentes ≈8 px bajo la base',1],
+ ['Tarjeta o icono del bloque','mismo ancho, 25–30 px debajo',1],
+ ['Márgenes','≥ 60 px a los lados · ancho máx. ≈980'],
+ ['Texto detrás del roto','y 200–700 · 230–600 px · 1–4 por reel']
+];
+document.getElementById('med').innerHTML=MED.map(r=>`<tr${r[2]?' class="hi"':''}><td>${r[0]}</td><td class="v">${r[1]}</td></tr>`).join('');
+
+/* ---------- partir ---------- */
+const TRIO=[
+ [{y:1100,lines:[{t:'¿cuántas',s:85,a:'l'},{t:'HORAS',s:216,m:6},{t:'duermes al día',s:85,a:'r',m:2,hr:'?'}]},'Clave en medio → diagonal'],
+ [{y:1100,al:'R',lines:[{t:'yo <b style="--k:200">evito</b>',s:90},{t:'la cafeína a toda costa',s:80,m:4}]},'Verbo clave grande dentro de la línea'],
+ [{y:1100,num:'2',ns:330,q:'?',left:[{t:'¿después'},{t:'de las',m:-2}]},'Frase + cifra al lado']
+];
+document.getElementById('trio').innerHTML=TRIO.map(([b,c])=>`<div>${phone(b)}<div class="cap">${c}</div></div>`).join('');
+document.getElementById('nocut').innerHTML=
+ `<div>${phone({y:1100,lines:[{t:'entre las 8 de'},{t:'la mañana',m:-2}]},'mal')}<div class="cap">La línea acaba en «de» y rompe «de la mañana».</div></div>`+
+ `<div>${phone({y:1100,lines:[{t:'entre las 8'},{t:'de la mañana',m:-2}]},'bien')}<div class="cap">El grupo «de la mañana» queda entero.</div></div>`;
+
+/* ---------- casos ---------- */
+const CASES=[
+ {t:'Bloque con aire',w:'El error que más se repite: las líneas separadas.',
+  mal:{y:1080,lines:[{t:'¿Cuántos',s:85},{t:'CAFÉS',s:170,m:120},{t:'tomas al día?',s:85,m:120}]},
+  bien:{y:1100,lines:[{t:'¿Cuántos',s:85,a:'l'},{t:'CAFÉS',s:230,m:4},{t:'tomas al día',s:85,a:'r',m:2,hr:'?'}]},
+  h:['Hueco entre líneas: de 0 a −20 px. Nunca se ve fondo entre ellas.','Agranda la palabra grande hasta que su ancho cierre el bloque.','Pequeñas contra los bordes de la grande, casi tocándola.']},
+ {t:'Línea simple',w:'Cuando no hay palabra clave. Es el ~70 % del reel.',
+  mal:{y:1100,lines:[{t:'tres cafés para poder',s:70},{t:'trabajar entrenar y',s:70,m:-2}]},
+  bien:{y:1100,lines:[{t:'tres cafés para poder'}]},
+  h:['Una línea de 90 px, de 2 a 4 palabras, centrada en el pecho.','No metas una palabra grande en cada bloque.','Sin puntuación final.']},
+ {t:'Pequeña arriba, grande abajo',w:'La palabra clave va al final de la frase.',
+  mal:{y:1100,lines:[{t:'totalmente completamente',s:90},{t:'gratis',s:150,m:100}]},
+  bien:{y:1100,al:'L',lines:[{t:'totalmente',s:90,m:0},{t:'gratis',s:230,m:2}]},
+  h:['La pequeña dentro del ancho de la grande, alineada a su borde izquierdo (o centrada).','Su base, a 8–14 px de las mayúsculas de la grande.','La grande ×2–2,5 la base.']},
+ {t:'Grande arriba, pequeña abajo',w:'La palabra clave va al principio.',
+  mal:{y:1100,lines:[{t:'la barriga',s:170},{t:'te sigue creciendo',s:90,m:110}]},
+  bien:{y:1100,al:'R',lines:[{t:'la barriga',s:190},{t:'te sigue creciendo',s:85,m:4}]},
+  h:['La pequeña metida bajo las letras de la grande (≈8 px).','Alineada a uno de sus bordes, no flotando.']},
+ {t:'Diagonal: pequeña / GRANDE / pequeña',w:'Hay enlace antes y después de la palabra clave.',
+  mal:{y:1100,lines:[{t:'¿cuántas',s:85},{t:'HORAS',s:216,m:20},{t:'duermes al día?',s:85,m:20}]},
+  bien:{y:1100,lines:[{t:'¿cuántas',s:85,a:'l'},{t:'HORAS',s:216,m:6},{t:'duermes al día',s:85,a:'r',m:2,hr:'?'}]},
+  h:['Pequeñas contra bordes opuestos: arriba-izquierda y abajo-derecha (o al revés).','La letra toca el borde; el ¿ y el ? cuelgan fuera.','Medida del editor: 85 % / 240 % / 85 %. Nunca las tres centradas.']},
+ {t:'Remate apilado',w:'La frase se parte y la segunda parte remata la idea.',
+  mal:{y:1100,lines:[{t:'mantener tu cortisol',s:90},{t:'bajo control.',s:90,m:120}]},
+  bien:{y:1100,lines:[{t:'mantener tu cortisol',s:90},{t:'bajo control',s:150,m:2}]},
+  h:['La de arriba se alarga hasta el final del remate.','Remate debajo a ≈148 px (tope 200), al mismo ancho, tocándose.','Opcional: degradado en la línea de arriba (máscara Sumar hasta ≈7 px sobre su base, calado 18).']},
+ {t:'Frase + cifra al lado',w:'Frase larga con una cifra u hora.',
+  mal:{y:1050,lines:[{t:'¿después de las',s:90},{t:'2?',s:420,m:30}]},
+  bien:{y:1100,num:'2',ns:330,q:'?',left:[{t:'¿después'},{t:'de las',m:-2}]},
+  h:['La frase en 2 líneas de 90 px apiladas, pegadas y alineadas contra la cifra.','La cifra al lado, con el alto de las dos líneas (≈330 px); su base coincide con la de abajo.','El ? pequeño, pegado a la cifra. Nunca del tamaño del número.']},
+ {t:'Cifra sola',w:'La cifra es el dato del bloque.',
+  mal:{y:1100,lines:[{t:'tengo 45 años,',s:110}]},
+  bien:{y:1100,num:'45',ns:440,left:[{t:'tengo',s:80}],under:[{t:'años',s:85,a:'r',m:-30}]},
+  h:['La cifra a 400–500 px, en su propio bloque.','La unidad pequeña, pegada o metida abajo a la derecha.','Cuenta al entrar (contador). Sin coma.']},
+ {t:'Verbo grande dentro de la línea',w:'Sujeto + verbo clave + complemento.',
+  mal:{y:1080,lines:[{t:'yo evito',s:90},{t:'la cafeína a toda costa.',s:90,m:120}]},
+  bien:{y:1100,al:'R',lines:[{t:'yo <b style="--k:200">evito</b>',s:90},{t:'la cafeína a toda costa',s:80,m:4}]},
+  h:['Una sola capa con tamaños mixtos: «yo» 90 y «evito» ≈200.','El complemento debajo, a 80–90 px, con los bordes derechos coincidiendo.','En caja con la tarjeta si la hay (mismo ancho, 25–30 px debajo).']},
+ {t:'Puntuación gigante o que sobra',w:'Signos que crecen con la palabra o no aportan nada.',
+  mal:{y:1100,lines:[{t:'buena',s:90},{t:'RECUPERACIÓN?',s:150,m:2}]},
+  bien:{y:1100,al:'L',lines:[{t:'buena',s:90},{t:'RECUPERACIÓN',s:150,m:2}]},
+  h:['La puntuación que no aporta se quita: la voz ya pregunta.','Si hace falta, al tamaño de la línea pequeña.','Nunca coma final; punto final casi nunca.']},
+ {t:'Texto en la cara',w:'El bloque sube y tapa a Gabriel.',
+  mal:{y:640,lines:[{t:'de mucho',s:90},{t:'ESTRÉS',s:220,m:2}]},
+  bien:{y:1110,lines:[{t:'de mucho',s:85,a:'l'},{t:'ESTRÉS',s:220,m:4},{t:'prolongado',s:85,a:'r',m:2}]},
+  h:['El texto va en el pecho: borde de arriba una cabeza bajo la barbilla.','Los bloques del mismo plano, a la misma altura.','La zona alta solo para el texto detrás del roto, y el roto se usa de verdad.']},
+ {t:'Bloque que quedó arriba tras quitar el B-roll',w:'Se movió para no tapar un clip y el clip ya no está.',
+  mal:{y:470,x:300,num:'2',ns:250,q:'?',left:[{t:'¿después',s:80},{t:'de las',s:80,m:-2}]},
+  bien:{y:1100,num:'2',ns:330,q:'?',left:[{t:'¿después'},{t:'de las',m:-2}]},
+  h:['Si se quita el B-roll, el texto vuelve a la zona de subtítulos.','Se mueve el bloque entero, sin cambiar su diagramación.','La frase no se repite debajo como subtítulo normal.']}
+];
+document.getElementById('cases').innerHTML=CASES.map(c=>`<article class="case">
+ <div>${phone(c.mal,'mal')}</div><div>${phone(c.bien,'bien')}</div>
+ <div class="txt"><h3>${c.t}</h3><div class="when">${c.w}</div><b>Qué hacer</b><ul>${c.h.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+</article>`).join('');
+
+const CHK=['Nada en la cara, nada bajo y = 1700 y ≥ 60 px a los lados.','Ningún bloque con aire: entre líneas, 0 a −20 px.','Cada bloque compuesto es un rectángulo: las líneas comparten borde.','Una sola palabra grande por bloque (×2–2,5) o cifra (×4,5–5,5).','Diagonal en el V5, nunca las tres centradas.','Puntuación pequeña y colgando; sin coma final; quitada si no aporta.','Ninguna línea termina en de / la / que / a / y.','~70 % línea simple; compuestos solo en palabras clave.','Todo entra y sale animado; mismo plano, misma altura.','Gráficos en caja con el texto, en glass, sin datos repetidos.'];
+document.getElementById('chk').innerHTML=CHK.map(x=>`<li>${x}</li>`).join('');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+# ─────────────────────────────────────────────────────────────
+#  Repositorio del SISTEMA de edición (no del material).
+#  Entra: instrucciones, agentes, skills, conocimiento, bitácora,
+#  scripts e instaladores ligeros.
+#  No entra: vídeo, audio, proyectos de Adobe ni el instalador
+#  pesado del plugin GF (2,9 GB). Eso se copia aparte (ver
+#  00_SISTEMA/INSTALACION_PC_NUEVO.md, paso 6).
+# ─────────────────────────────────────────────────────────────
+
+# 1) Por defecto se ignora todo…
+/*
+
+# 2) …y se abre solo lo que es sistema
+!/.gitignore
+!/README.md
+!/CLAUDE.md
+!/.claude/
+!/00_SISTEMA/
+!/06_HERRAMIENTAS/
+
+# Plantillas: solo el índice y los gráficos glass (ligeros)
+!/04_PLANTILLAS/
+/04_PLANTILLAS/*
+!/04_PLANTILLAS/INDICE.md
+!/04_PLANTILLAS/GRAFICOS_GLASS/
+!/04_PLANTILLAS/ICONOS/
+
+# Carpetas de trabajo: solo su estructura (.gitkeep)
+!/01_MATERIAL_ENTRANTE/
+/01_MATERIAL_ENTRANTE/*
+!/01_MATERIAL_ENTRANTE/.gitkeep
+!/02_PRODUCCION/
+/02_PRODUCCION/*
+!/02_PRODUCCION/.gitkeep
+!/03_RECURSOS_GABRIEL/
+/03_RECURSOS_GABRIEL/*
+!/03_RECURSOS_GABRIEL/.gitkeep
+!/05_REFERENCIAS/
+/05_REFERENCIAS/*
+!/05_REFERENCIAS/.gitkeep
+
+# 3) Dentro de lo abierto, fuera lo pesado
+/06_HERRAMIENTAS/GF-Animaciones-Windows/datos/
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.m4v
+*.wav
+*.aac
+*.mp3
+*.aep
+*.aepx
+*.prproj
+*.psd
+*.zip
+
+# Ajustes locales de Claude (llevan rutas y permisos de este PC)
+/.claude/settings.local.json
+
+# Basura del sistema
+Thumbs.db
+desktop.ini
+._*
+.DS_Store
+__pycache__/

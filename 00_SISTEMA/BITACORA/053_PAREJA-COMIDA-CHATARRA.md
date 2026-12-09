@@ -1,0 +1,73 @@
+# 053 · PAREJA-COMIDA-CHATARRA
+
+- Tipo: POV (confirmado por el editor 2026-12-07)
+- Semana:
+- Material: `02_PRODUCCION/053_POV_PAREJA-COMIDA-CHATARRA/01_BRUTOS/`
+  - 053_REEL_PAREJA-COMIDA-CHATARRA_TOMA-1.MOV
+  - 053_REEL_PAREJA-COMIDA-CHATARRA_TOMA-2.MOV
+- Estado: ingesta ☑ · transcripción ☑ · corte ☑ · b-roll ☑ (plan) · montaje ☑ (v1, sin exportar) · revisión ☐ · export ☐
+
+## Transcripción
+- Archivos: `02_PRODUCCION/053_POV_PAREJA-COMIDA-CHATARRA/02_TRANSCRIPCION/TOMA-1/` y `TOMA-2/` (txt, json, SRT palabra/bloques, texto_subtitulos.txt) + `02_TRANSCRIPCION/notas_transcripcion.md`.
+- Tema: POV, el seguidor dice que su pareja come chatarra y no lo deja seguir la dieta; Gabriel: "la culpa es tuya", lidera tú, y con el abdomen marcado "la pareja está dispareja".
+- Recomendada: **TOMA-2 completa** (≈ 40 s, ≈ 34–35 s sin silencios; diálogo POV, remate limpio). TOMA-1 (≈ 27 s) termina con una frase rota; descartar.
+- Corrección: T2 "arreglarla de ella" → "arreglar la de ella" (sin tocar tiempos). No hay CTA hablado.
+- ADN: "de aquí a tres meses… abdomen marcado" roza "no prometer plazos": no destacar "3 meses" en pantalla.
+## Corte
+_Agente cortador · 2026-12-07 · TOMA-2 · POV = corte mínimo._
+- Premiere: bin `01_REELS/053_PAREJA-COMIDA-CHATARRA/{01_BRUTOS,02_SECUENCIAS,03_AUDIO,04_BROLL}` (solo la TOMA-2 importada). Secuencia `053_PAREJA-COMIDA-CHATARRA_CORTES` (id 7e129ed5-d363-4cc6-83ee-21412a7989a7): 1080×1920, **30 fps exactos**, V1/A1, escala 100.
+- **Un solo tramo, sin cortes intermedios:** origen 0,700 s (0:00:21) → 40,967 s (0:40:29, exclusivo). **Duración final 1208 f = 40,267 s (0:40:08).** Secuencia = origen − 0,700 s.
+  - Inicio: 3 fotogramas antes de «Oye» (voz desde 0:00:24; valle −52 dB).
+  - Final: 4 fotogramas tras «razón.» (voz hasta 0:40:24).
+- **Equivocaciones revisadas (ninguna cortada):**
+  - «yo… intento» (1,57–2,3 s): voz continua del interlocutor, sin silencio ni reinicio → titubeo natural, no error.
+  - «Ahí hay [pausa 0,65 s] una pequeña pelea» (≈16,1–17,6 s): la pausa es de pensamiento, la frase sigue con la misma idea; no hay palabra rota. Ojo: Whisper desalinea «hay» (suena en 16,47–16,8), por eso parecía arranque en falso.
+  - Palabras de confianza baja revisadas por energía: voz real, bien dicha.
+- Volumen: fotogramas clave de Volumen › Nivel en el clip de A1 (rampa de 2 fotogramas en el valle entre frases). Ganancia = −4,5 dB − pico **estéreo** de la frase (se mide por canal: `volumen_frases.txt` mide en mono `-ac 1` y se queda corto; por eso algunas cifras difieren de la columna «ganancia»). **Compensación 0 dB** (el +3 dB del 055 no aparece en secuencias nuevas, comprobado por render).
+- Limitador: **Limitador forzado** en la pista A1, Amplitud máxima −3 dB (valor interno 0,97; la escala es dB = 100·(n−1)), Amplificación de entrada 0 dB.
+- Ganancias (desde origen → dB): 0 → −2,5 · 5,333 → +11,0 · 6,5 → −3,0 · 10,7 → +6,9 · 11,433 → −0,9 · 13,167 → +7,8 · 16,133 → +4,5 · 16,9 → +2,4 · 19,7 → +0,2 · 24,2 → +2,9 · 27,6 → +7,1 · 31,133 → −1,5 · 38,367 → +1,6. 25 claves.
+  - Correcciones manuales: «Ahí hay» +4,5 (el script daba +12,6 por la desalineación de «hay»); frontera de 27,6 en el valle suave (−34,9 dB, sin silencio pleno); «Tú arreglas…» +7,1.
+- **Verificado en render:** todas las frases (incluido el tramo completo de «Ahí hay») con pico en −4,5 dB.
+- **Marcadores (14):** CORTE 1 · mi pareja no me deja · comida chatarra · la culpa es tuya · liderar mejor · más consistente · pequeña pelea · tienes que ganar tú · arreglas la tuya y la lideras · **CIFRA «de aquí a tres meses» (ADN: no destacar el plazo)** · abdomen marcado · la pareja está dispareja · la vas a inspirar · CORTE 2.
+- Frame de control: encuadre vertical correcto.
+## B-roll
+- 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/053_POV_PAREJA-COMIDA-CHATARRA/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-2).
+- 12 gráficos encima, sin sólidos: baldosa comida chatarra → check-list "liderar mejor / más consistente" → barra versus TÚ ⟷ ELLA (gana TÚ) → nodos TÚ → ELLA → tarjeta tachada "esperar a que ella cambie" → lista "1 arreglas la tuya / 2 la lideras" → balanza que se inclina en «dispareja» y se equilibra en «inspirar».
+- B-roll: 1 ventana glass con Gabriel sin camiseta en la parrilla (`03_BROLLS/NUTRICION-Y-COMIDAS/PREPARANDO-COMIDA/IMG_3947.MOV`) en "abdomen marcado". La toma no se corta.
+- Subtítulos especiales: V5 "MI PAREJA", V12 "TUYA" (detrás de Gabriel), V3 "ABDOMEN MARCADO", V3 "DISPAREJA". **"De aquí a tres meses" en V1 normal, sin cifra ni contador.**
+- Icono que falta: hamburguesa/comida chatarra. Sin CTA (no inventar). SFX: «tuya», «ganar tú», «dispareja».
+## Montaje y motion
+- 2026-12-07 · montajista-motion · **v1** en `04_PROYECTOS/AE/053_PAREJA-COMIDA-CHATARRA_v1.aep`, comp `053_MAIN` (1080×1920, 30 fps, 40,27 s). TOMA-2, un tramo: origen 0,700–40,967 → comp 0 (comp = origen − 0,7). Sin render ni export.
+- Scripts en `04_PROYECTOS/AE/scripts/`: `subs_053.py` (→ `subs_053.json`), `graficos_053.jsx`, `montar_053.jsx` (en After: `NUEVO_053 = true` crea el proyecto, `false` rehace SUB/GFX/SFX/CAM). Librerías comunes en `04_PLANTILLAS/AE/scripts/`.
+- Subtítulos: 38 bloques GF «Subida larga» (V1 34 · V5 1 · V12 1 · V3 2), línea en Y = 1000 (pecho; cara y≈600–860 libre).
+  - V5 «pero es que / MI PAREJA / no me deja»; V12 «pero la culpa es / **TUYA**» detrás de Gabriel con roto (mate RVM `ROTO/TOMA-2_B_660-735_mate.mov`, fotogramas 660–735 de la toma, ya con `-fps_mode passthrough`).
+  - V3 «cuando tengas un / ABDOMEN MARCADO» (96 %, dentro de los 90 px) y V3 «que la pareja / está DISPAREJA» (104 %).
+  - «de aquí a tres meses» va en V1 normal, en letra, **sin resaltar ni cifra** (Director).
+- Gráficos glass encima de la toma, abajo-izq. sobre la piscina (centro 300, 1300; x 80–520), sin sólidos:
+  1. baldosa «comida chatarra» 8,42 → **ICONO PENDIENTE: hamburguesa / comida chatarra** (hueco + marcador);
+  2. check-list «Liderar mejor» 13,95 / «Ser más consistente» 15,31;
+  3. barra versus TÚ ⟷ ELLA 17,51–21,17: forcejea en «pelea» y se llena a TÚ en «ganar» 20,43;
+  4. nodos TÚ → ELLA 22,05–24,65, la flecha se dibuja en «es mejor para ella»;
+  5. tarjeta «Esperar a que ella cambie» tachada con X roja (PL_TACHAR) en «arreglar» 27,19;
+  6. lista numerada «1 Arreglas la tuya» 27,85 / «2 La lideras a ella» 28,99;
+  7. ventana glass con B-roll propio (`PREPARANDO-COMIDA/IMG_3947.MOV`, 1,0–4,1 s del clip) a su derecha junto a la cabeza (x 744–980, y 268–668) en «abdomen marcado» 34,34;
+  8. balanza TÚ / ELLA: se inclina en «dispareja» 37,56 y se equilibra en «inspirar» 39,76 (hasta el final).
+- SFX clave (−15 dB): «tuya» 11,19 · «ganar tú» 20,43 · «dispareja» 37,56 (origen).
+- Cámara: null + cámara 35 mm, solo Z, easing; golpes suaves en MI PAREJA, TUYA, «ganar», ABDOMEN y DISPAREJA. Motion blur apagado (va al final).
+- Sin CTA (no lo dice).
+- Control: `control_v1/053_v1_control_sheet.png` (3,3 · 8,2 · 10,8 · 15 · 19,5 · 23 · 26,7 · 29 · 34,3 · 38,3 s de comp).
+  - Revisado: cara libre, márgenes de IG, sin sólidos, gráfico y subtítulo sin solaparse.
+  - Corregido en la revisión: ABDOMEN MARCADO se salía del margen (112 → 96 %); las etiquetas de la balanza pisaban el brazo y se bajaron bajo los platillos.
+- 2026-12-07 · Director: hoja de control de la v1 **aprobada**. La ventana glass de B-roll (parrilla, 0:34 de origen) queda como **propuesta pendiente del visto bueno del editor**.
+## Correcciones del editor
+## Export
+
+## Decisiones del Director · 2026-12-07 (mandan sobre lo de arriba)
+- POV: **corte mínimo**. No se quitan silencios ni muletillas naturales; solo errores/arranques en falso y aire antes de la primera palabra y después de la última. Cortes al fotograma con `02_TRANSCRIPCION/TOMA-N/mapa_calor.txt` (valle de energía).
+- Volumen: picos de voz entre −6 y −3 dB, dos voces igualadas → ganancia por frase en `02_TRANSCRIPCION/TOMA-N/volumen_frases.txt` (columna "ganancia"), limitador a −3 dB.
+- Gráficos: formato `CONOCIMIENTO/FORMATO_POV_GRAFICOS_ENCIMA.md` (pequeños, encima de la toma, sin sólidos). No rotular nombres de programas que no dice.
+- **TOMA-2.** Volumen: Gabriel necesita +2 a +11 dB por frase (0:05,4 es la más baja).
+
+## Correcciones
+- 2026-12-07 · Dynamic Link: la v1 se hizo en un .aep suelto (reconstruye el corte en After). Regla nueva: pasar la comp FINAL a Premiere por Dynamic Link (`NNN_SLUG_v1`). Pendiente de convertir.
+- 2026-12-07 · Aplicada la regla «alargar la de arriba y apilar el remate» en las ★ que caben (ver `02_PRODUCCION/CANDIDATAS_APILAR_052-056.md`).
