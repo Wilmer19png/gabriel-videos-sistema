@@ -145,3 +145,13 @@ _Agente cortador · 2026-12-07 · **solo TOMA-2** (sin mezcla con la T1) · POV 
     - Ahora es V3 en la zona normal: «cuando tu testosterona está» encima de «OPTIMIZADA» (140), SIN roto. Las capas de roto se borran.
   - Rehechos subtítulos, diagramación, franjas, gráficos, CTA y salidas. Comprobado con frames (29,2 · 30,9 · 47,3 · 57,0).
 - **Estado: LISTO PARA EXPORTAR CUANDO LLEGUE B1** (`03_RECURSOS/BROLL/01_esposa-dice-no_IA-HIGGSFIELD.mp4`, que sustituye al sólido magenta de 12,07–13,63).
+- **2026-12-10 · B1 colocado y EXPORTADO:**
+  - **B1:** `03_RECURSOS/BROLL/01_esposa-dice-no_PINTEREST.mp4`, elegido por el editor en Pinterest. Es en blanco y negro: ella le riñe con el dedo en la calle.
+    - Tramo de 8,5 a 10,06 s del clip, en 12,07–13,63, escala 150, solo vídeo, con los flashes de 4 f.
+    - Sustituye al sólido; se borran el sólido, el rótulo y el marcador FALTA.
+    - Comprobado con frames (12,15 · 12,8 · 13,5): se ven los dos.
+  - **Export:** `05_EXPORTS/054_GABRIEL-FERNANDEZ_REEL_SEMANA-03_ESPOSA-NO-ME-DEJA-TESTO_v1.mp4`.
+    - 67,9 s, 1080×1920, 30 fps, 42,0 Mb/s, AAC a 320k.
+    - **−14,1 LUFS**, LRA 3,4 y pico −1,4 dBTP. El render bruto daba −15,5, así que se subió +1,4 dB y se pasó por el limitador.
+  - Frames del mp4 comprobados en 12,8, 30,9, 57,2 y 67,2.
+  - La semana 03 está pendiente de que la confirme el editor.

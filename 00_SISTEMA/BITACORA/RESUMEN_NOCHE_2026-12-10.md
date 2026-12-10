@@ -8,7 +8,7 @@
 | 053 | `053_POV_PAREJA-COMIDA-CHATARRA/05_EXPORTS/053_GABRIEL-FERNANDEZ_REEL_SEMANA-03_PAREJA-COMIDA-CHATARRA_v1.mp4` | 40,3 s | −14,1 LUFS | −1,3 dBTP |
 | 055 | `055_POV_CUANTO-GASTAS-EN-TU-CUERPO/05_EXPORTS/055_GABRIEL-FERNANDEZ_REEL_SEMANA-03_CUANTO-GASTAS-EN-TU-CUERPO_v1.mp4` | 54,8 s | −14,2 LUFS | −1,4 dBTP |
 
-## No exportado: 054
+## 054 exportado (después, con el B1 de Pinterest que eligió el editor)
 - **Falta el B-roll B1**, de 12,08 a 13,64 s en la secuencia (1,5 s), sobre la frase «tu esposa te dijo que no». Hace falta una película (o una toma con IA) en la que **la mujer le dice que no y él reacciona resignado**. Ahora mismo hay un sólido magenta con el marcador.
 - ClipCafe no tiene nada. Higgsfield pide iniciar sesión.
 - Todo lo demás está montado y revisado: queda listo para exportar en cuanto se ponga el clip.
