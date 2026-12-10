@@ -1,7 +1,7 @@
 # 052 · MENTIRA-MAS-GRANDE-FITNESS
 
 - Tipo: POV (confirmado por el editor 2026-12-07)
-- Semana: 03 (supuesta, como el 056; export v1)
+- Semana: 03 (export v1, como el 056 · PENDIENTE de que la confirme el editor)
 - Material: `02_PRODUCCION/052_POV_MENTIRA-MAS-GRANDE-FITNESS/01_BRUTOS/`
   - 052_REEL_MENTIRA-MAS-GRANDE-FITNESS_TOMA-1.MOV
 - Estado: ingesta ☑ · transcripción ☑ · corte ☑ (voz limpia + B-roll v2 en Premiere) · b-roll ☑ (v2) · montaje ☑ (v2 en After, sin exportar) · revisión ☑ · export ☑ (v1)

@@ -1,7 +1,7 @@
 # 054 · ESPOSA-NO-ME-DEJA-TESTO
 
 - Tipo: POV (confirmado por el editor 2026-12-07)
-- Semana:
+- Semana: 03 (export v1, como el 056 · PENDIENTE de que la confirme el editor)
 - Material: `02_PRODUCCION/054_POV_ESPOSA-NO-ME-DEJA-TESTO/01_BRUTOS/`
   - 054_REEL_ESPOSA-NO-ME-DEJA-TESTO_TOMA-1.MOV
   - 054_REEL_ESPOSA-NO-ME-DEJA-TESTO_TOMA-2.MOV
@@ -105,3 +105,43 @@ _Agente cortador · 2026-12-07 · **solo TOMA-2** (sin mezcla con la T1) · POV 
 ## Correcciones
 - 2026-12-07 · Dynamic Link: la v1 se hizo en un .aep suelto (reconstruye el corte en After). Regla nueva: pasar la comp FINAL a Premiere por Dynamic Link (`NNN_SLUG_v1`). Pendiente de convertir.
 - 2026-12-07 · Aplicada la regla «alargar la de arriba y apilar el remate» en las ★ que caben (ver `02_PRODUCCION/CANDIDATAS_APILAR_052-056.md`).
+
+## v2 · Montaje con las reglas del 2026-12-10 (04 · MOTION) — SIN EXPORTAR (falta B1)
+- **Proyecto:** `04_PROYECTOS/AE/054_ESPOSA-NO-ME-DEJA-TESTO_v2.aep`, hecho con «Guardar como» desde la v1, que queda intacta. Comp `054_MAIN`, 67,9 s; comp = origen − 1,167. Los gráficos y SFX de la v1 quedan apagados, sin borrar.
+- **Voz y B-roll** (`scripts/audio_broll_054.jsx`):
+  - Voz: `054_VOZ_LIMPIA_TOMA-2_SINC.wav` con las 17 ganancias del corte con voz limpia y el compresor de la casa. El audio de la toma queda apagado.
+  - B1 12,07–13,63: **SÓLIDO magenta** con el marcador y el rótulo «FALTA B1 · esposa le dice que no (1,5 s)». El 06 todavía no ha dejado `01_esposa-dice-no_IA-HIGGSFIELD.mp4`.
+  - B2 27,17–28,30: C3408 (2,0 s), escala 50, con brillo +18 porque el clip es oscuro.
+  - B3 41,20–43,43: Spider-Man 2 (15,0 s), escala 150.
+  - B4 57,67–59,23: Wolf of Wall Street (13,0 s), escala 177,8, x 800.
+  - Los cuatro llevan empuje 100 → 104 %, flash de 4 f en cada corte y un solo negativo, en la entrada de B4.
+- **Subtítulos** (`subs_054.py` v2; la v1 se guarda como `subs_054_v1.*`): 51 bloques.
+  - Sin comas ni puntos.
+  - Se unen los bloques de menos de 0,4 s: «tienes la testosterona baja», «Ve a este análisis de sangre», «Si tienes la testosterona baja», «tú tomas mejores decisiones» y «el doble de la testo entonces».
+  - Sin palabras sueltas: «Al final es una / decisión opcional» va en dos líneas.
+  - Diagramación (`diagramar_054.jsx`): V5 «me quiero poner / TESTO / pero mi pareja no me deja»; V3 «es la / PRINCIPAL RAZÓN»; V3 «y luego puedes usarla como / AMPLIFICADOR»; V5 «tu esposa no te va a estar / CUESTIONANDO / las decisiones» (CUESTIONANDO a 125 para que no se salga del margen). OPTIMIZADA (V12 con roto) queda como en la v1.
+  - Franjas ajustadas (`franja_054.jsx`): TESTO 654×160, AMPLIFICADOR 910×102, CUESTIONANDO 857×92.
+  - Salidas de 0,25 s (`salidas_054.jsx`).
+- **Gráficos** (`graficos_v2_054.jsx`): uno a la vez, en POSICIÓN FIJA (borde de arriba en y 1030, porque la tinta más baja de los subtítulos está en 998) y en glass.
+  - G1 chat «Mi esposa no me deja ponerme testo / ¿qué hago?».
+  - G2 medidor que cae a BAJA en 17,96, con SFX.
+  - G3 ANTES → DESPUÉS: ⚡ «Ponerte testo y ya», tachado en 21,69 con SFX; luego 🩸 «Análisis de sangre» ✓ y 🏋 «Arreglar tu base» ✓.
+  - G4 baldosa con el icono de testo y «opcional» (31,61).
+  - G5 baldosa médica con «Diagnóstico».
+  - G6 gráfica «Testo y confianza» en tarjeta glass.
+  - G7 «escribiendo…»: los puntos aparecen en 46,73 y se borran en 47,97.
+  - G8 «Testo baja» → «Inseguro» → «Indeciso», con SFX en la última flecha.
+  - G9 el medidor sube a ÓPTIMA en 56,04, con SFX.
+  - G10 baldosa 🏃 «Arriesgado».
+  - Iconos de la casa (testo, tubo, mancuerna, terapias, rayo, nube, cerebro; los negros pasados a blanco). Sin jeringas ni dosis.
+- **CTA:** la tarjeta Seguir del 052 sale UNA vez, de 65,9 al final, con clic en 66,9 (`cta_054.jsx`).
+- **Música:** 03 Ethereal (Sped Up) a −19 dB. Viene a −15 LUFS, así que queda en unos −34, unos 19 dB bajo la voz. Fades de 0,5 s y 0,9 s.
+- **Hoja:** `control_v2/054_v2_control_sheet_full.png`. Sin export: falta B1.
+- **2026-12-10 · Correcciones del Director sobre la hoja v2:**
+  - **G4 (testo):** la baldosa de 110 px lleva su palabra, «Testo opcional», desde que entra. Así el icono no va nunca suelto.
+  - **G7 «escribiendo…»:** QUITADO. Los «•••» iban sueltos y no aportaban.
+  - **OPTIMIZADA:**
+    - Antes era V12, arriba (y 470) y detrás del roto, y se leía «OP…ZADA».
+    - Ahora es V3 en la zona normal: «cuando tu testosterona está» encima de «OPTIMIZADA» (140), SIN roto. Las capas de roto se borran.
+  - Rehechos subtítulos, diagramación, franjas, gráficos, CTA y salidas. Comprobado con frames (29,2 · 30,9 · 47,3 · 57,0).
+- **Estado: LISTO PARA EXPORTAR CUANDO LLEGUE B1** (`03_RECURSOS/BROLL/01_esposa-dice-no_IA-HIGGSFIELD.mp4`, que sustituye al sólido magenta de 12,07–13,63).

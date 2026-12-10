@@ -1,11 +1,11 @@
 # 053 · PAREJA-COMIDA-CHATARRA
 
 - Tipo: POV (confirmado por el editor 2026-12-07)
-- Semana:
+- Semana: 03 (export v1, como el 056 · PENDIENTE de que la confirme el editor)
 - Material: `02_PRODUCCION/053_POV_PAREJA-COMIDA-CHATARRA/01_BRUTOS/`
   - 053_REEL_PAREJA-COMIDA-CHATARRA_TOMA-1.MOV
   - 053_REEL_PAREJA-COMIDA-CHATARRA_TOMA-2.MOV
-- Estado: ingesta ☑ · transcripción ☑ · corte ☑ · b-roll ☑ (plan) · montaje ☑ (v1, sin exportar) · revisión ☐ · export ☐
+- Estado: ingesta ☑ · transcripción ☑ · corte ☑ · b-roll ☑ · montaje ☑ (v2) · revisión ☑ (Director) · export ☑ (v1, 2026-12-10)
 
 ## Transcripción
 - Archivos: `02_PRODUCCION/053_POV_PAREJA-COMIDA-CHATARRA/02_TRANSCRIPCION/TOMA-1/` y `TOMA-2/` (txt, json, SRT palabra/bloques, texto_subtitulos.txt) + `02_TRANSCRIPCION/notas_transcripcion.md`.
@@ -108,3 +108,59 @@ _Agente cortador · 2026-12-07 · TOMA-2 · POV = corte mínimo._
 - 2026-12-07 · Dynamic Link: la v1 se hizo en un .aep suelto (reconstruye el corte en After). Regla nueva: pasar la comp FINAL a Premiere por Dynamic Link (`NNN_SLUG_v1`). Pendiente de convertir.
 - 2026-12-07 · Aplicada la regla «alargar la de arriba y apilar el remate» en las ★ que caben (ver `02_PRODUCCION/CANDIDATAS_APILAR_052-056.md`).
 - 2026-12-10 · curador-broll · **B1 y B2 descargados** con el OK del editor: Pulp Fiction (24,1–25,5 s) y Rocky II (9,4–11,0 s), en `03_RECURSOS/BROLL/`. Ya no FALTA nada de B-roll en el 053.
+
+## v2 · Montaje con las reglas del 2026-12-10 (04 · MOTION) — SIN EXPORTAR
+- **Proyecto:** `04_PROYECTOS/AE/053_PAREJA-COMIDA-CHATARRA_v2.aep` (Guardar como desde el v1, que queda intacto). Comp `053_MAIN`, 40,27 s. Se monta en After con los TC de Premiere, igual que el 052: el Dynamic Link no se puede lanzar por script.
+- **Voz y B-roll** (`scripts/audio_broll_053.jsx`):
+  - Voz: `053_VOZ_LIMPIA_TOMA-2_SINC.wav` en −0,7 s con las 25 claves de ganancia de Premiere, más el compresor de la casa (−16 dB, 3:1, makeup +7,5, límite −1). El audio de la toma queda apagado.
+  - B1 Pulp Fiction 7,73–9,13 (clip 24,1 s, escala 235,3, x 1411).
+  - B2 Rocky II 19,73–21,30 (clip 9,33 s, escala 184,6, x 1168).
+  - B3 Gabriel en la parrilla 33,63–34,80 (clip 1,0 s).
+  - Los tres van a pantalla completa, con empuje 100 → 104 %.
+  - Transiciones: flash de 4 f en cada corte; un solo negativo (3 f), en la entrada de B2.
+  - La ventana glass de la v1 queda apagada.
+- **Subtítulos** (`subs_053.py` v2; la v1 se guarda como `subs_053_v1.py/json`): 33 bloques.
+  - Sin comas ni puntos.
+  - Uniones: «Ah» va con «pero la culpa es», «Y ahí» con «te aseguro que», «comiendo comida chatarra» es un bloque y «que de aquí a tres meses» es otro.
+  - Remates apilados: «tienes que ser más / consistente» y «es mejor para ella / que para ti».
+  - Sin palabras sueltas en la segunda línea.
+  - «GF · Movimiento» a 0,3 s y 24 px. Se cambió en la librería común `gf_subs_lib.jsx`, porque es regla general.
+  - Salidas de 0,25 s (`salidas_053.jsx`).
+- **Diagramación** (`diagramar_053.jsx`, medida sobre la tinta):
+  - V5 en diagonal: «pero es que / MI PAREJA / no me deja».
+  - La línea pequeña encima de la grande va alineada a su borde izquierdo, con la línea base a 4 px de las mayúsculas. Si tiene descendentes, manda su tinta.
+  - Las líneas junto a una franja quedan a 3 px de su borde.
+- **Franjas #FDD400** (`franja_053.jsx`, ajustadas a la frase y en 2D):
+  - MI PAREJA 851×134;
+  - TUYA 752×224, detrás de Gabriel con su roto;
+  - DISPAREJA 841×128.
+- **Gráficos** (`graficos_v2_053.jsx`): uno a la vez, en POSICIÓN FIJA (borde de arriba en y 1135, centrados), glass medio de unos 720 de ancho.
+  - G1 👑 13,25–14,5: corona vectorial; no hay emoji de corona en casa.
+  - G2 «Todos los días» 14,61–16,7: los 7 días se encienden con ✓ y suena un SFX en el último.
+  - G3 medidor 💪 / 🍔 16,81–19,7: forcejea y gana 💪 en «ganar» (18,69).
+  - G4 barras «Para ella» / «Para ti» 21,53–23,9: crecen en «mejor».
+  - G5 ANTES → DESPUÉS 24,35–30,3: ⏰ «Esperar a que ella cambie», tachado en 26,95 con SFX; luego 🏋️ «Arreglas la tuya» ✓ y 💪 «La lideras» ✓.
+  - G6–G7 balanza TÚ 💪 / ELLA 🍔 34,84–40,2: se inclina en «dispareja» y se equilibra en «inspirar»; 🍔 pasa a 🍽, porque no hay 🥗 en casa.
+  - Iconos que faltan para el 06 (Higgsfield): corona y ensalada.
+- **Música:** 02 SLAY! a −28 dB fijos (la canción va a unos −5 LUFS a corto plazo, así que queda en unos −33). Fade de 0 a 0,5 s y de 39,5 al final.
+- **SFX (−15 dB):** TUYA (de la v1), B2 «ganar tú», último ✓ de G2, tachado de G5 y «dispareja».
+- **Hoja:** `control_v2/053_v2_control_sheet_full.png` (16 frames + zoom de franjas y gráficos). Sin export ni commit.
+- **Ajustes del Director (2026-12-10), antes del export:**
+  - G1: la corona va en una baldosa glass de 110 px con «Liderar» debajo (borde de arriba en y 1135).
+  - Arreglado un desplazamiento de −50 px en todos los gráficos G1–G7: el ancla del null de control estaba en [50, 50] y ahora va en [0, 0]. Quedan centrados en x 540.
+  - CTA «Seguir»: no había ninguno. Se pone UNA vez, la tarjeta de perfil del 052 (`scripts/cta_053.jsx`, `G.ctaIG`), de 38,2 al final, bajo la balanza (y ≈ 1495–1645). El clic pasa a «Siguiendo» en 39,3, con SFX de clic a −15 dB.
+  - Control: `control_v2/fix2_sheet.png` y `fixz.png`.
+
+## Export
+- 2026-12-10 · `05_EXPORTS/053_GABRIEL-FERNANDEZ_REEL_SEMANA-03_PAREJA-COMIDA-CHATARRA_v1.mp4` (aerender «Best Settings» + H.264 a 40 Mbps, comp 053_MAIN 0–40,27).
+  - Audio: volumen +0,3 dB y alimiter 0,85 (sobremuestreo a 192 kHz), AAC a 320k, `+faststart`.
+  - ffprobe: 40,27 s · 1080×1920 · 30 fps · H.264 a 42,4 Mb/s · AAC 48 kHz a 320k.
+  - ebur128: **−14,1 LUFS** · LRA 3,4 · **true peak −1,3 dBTP**. En bruto daba −14,4 LUFS con pico 0,0.
+  - Semana 03 pendiente de que la confirme el editor.
+- **2026-12-10 · CTA solo (orden del Director: un gráfico a la vez):**
+  - La balanza G6–G7 ahora sale en **38,1**, con su salida de 0,25 s. Antes llegaba a 40,2, así que su equilibrio en «inspirar» (39,06) ya no se ve.
+  - La tarjeta Seguir entra **sola** en 38,13 y llega hasta el final, con el clic en 39,1. Va en la posición fija de los gráficos (cy 1210, borde de arriba ≈ y 1135); antes estaba en cy 1570.
+  - El export v1 se rehace encima del archivo anterior.
+- **PENDIENTE para mañana (Director, 2026-12-10):**
+  - En «TUYA» (V12, detrás del roto), Gabriel tapa la U entera. Si es fácil, hay que mover o escalar TUYA para que tape como mucho una letra.
+  - El v1 ya está exportado: NO se re-exporta hasta que el Director lo pida.

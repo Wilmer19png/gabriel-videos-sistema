@@ -1,7 +1,7 @@
 # 055 · CUANTO-GASTAS-EN-TU-CUERPO
 
 - Tipo: POV (confirmado por el editor 2026-12-07)
-- Semana:
+- Semana: 03 (export v1, como el 056 · PENDIENTE de que la confirme el editor)
 - Material: `02_PRODUCCION/055_POV_CUANTO-GASTAS-EN-TU-CUERPO/01_BRUTOS/`
   - 055_REEL_CUANTO-GASTAS-EN-TU-CUERPO_TOMA-1.MOV
   - 055_REEL_CUANTO-GASTAS-EN-TU-CUERPO_TOMA-2.MOV
@@ -145,3 +145,41 @@ _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de c
 - 2026-12-07 · Dynamic Link: la v1 se hizo en un .aep suelto (reconstruye el corte en After). Regla nueva: pasar la comp FINAL a Premiere por Dynamic Link (`NNN_SLUG_v1`). Pendiente de convertir.
 - 2026-12-07 · Aplicada la regla «alargar la de arriba y apilar el remate» en las ★ que caben (ver `02_PRODUCCION/CANDIDATAS_APILAR_052-056.md`).
 - 2026-12-10 · curador-broll · **B2 resuelto:** Doctor Strange (2016), Cumberbatch en el quirófano (`03_RECURSOS/BROLL/02_cirugia_DOCTOR-STRANGE-2016_…_CLIPCAFE.mp4`, 0,50–2,07 s). *Face/Off* descartada. Ya no FALTA nada de B-roll en el 055.
+
+## v2 · Montaje con las reglas del 2026-12-10 (04 · MOTION)
+- **Proyecto:** `04_PROYECTOS/AE/055_CUANTO-GASTAS-EN-TU-CUERPO_v2.aep`, hecho con «Guardar como» desde la v1, que queda intacta.
+  - Comp `055_MAIN`, 54,83 s, en dos tramos: comp = origen − 0,833 hasta 37,70, y comp = origen − 2,667 desde 39,533.
+  - Los 82 gráficos y SFX de la v1 quedan apagados, sin borrar.
+- **Voz** (`scripts/audio_broll_055.jsx`): `055_VOZ_LIMPIA_TOMA-2_SINC.wav` en los dos tramos, con las ganancias de la ficha (25 + 3 claves) y el compresor de la casa. El audio de la toma queda apagado.
+- **B-roll** (`audio_broll_055.jsx`): montado directamente en After con el plan del 03, porque Premiere se colgó y V2 sigue sin sincronizar.
+  - B1 10,10–11,37: C3408, 2,0 s, escala 50, con brillo.
+  - B2 27,10–28,67: Doctor Strange de **0,50 a 2,07 s**, escala 238,8, x 253, centrado en la cara.
+  - B3 42,17–43,83: IMG_6553, 4,8 s, escala 50.
+  - Flash de 4 f en cada corte y un solo negativo, en la entrada de B2.
+- **Subtítulos** (`subs_055.py` v2, ahora con la librería común `gf_subs`; la v1 queda en `subs_055_v1.*`): 36 bloques (27 V1, 9 V3).
+  - Sin comas ni puntos.
+  - Partidos en dos los bloques que se salían del margen o pasaban de 1,5 s: «mentoría / terapias», «Se gastan 10,000 / 15,000 dólares» y «chequear mi / balance hormonal».
+  - Los V3 llevan la pequeña ENCIMA de la grande, alineada a su borde izquierdo (`diagramar_055.jsx`).
+  - Franjas ajustadas (`franja_055.jsx`): CUERPO 704×121, MEJORA TU SALUD 898×84 y PRECIO 631×121.
+  - Sin roto: NADA y TU SALUD de la v1 pasan a la franja MEJORA TU SALUD.
+- **Gráficos** (`graficos_v2_055.jsx`): uno a la vez, en posición fija (borde de arriba en y 1140, porque la tinta más baja de los subtítulos está en 1108) y en glass.
+  - G1 contador «$2,000 /mes»: cuenta desde 3,44, da un pulso en 4,42 y lleva SFX.
+  - G2 fila de 4 baldosas con palabra (Análisis, Gimnasio, Mentoría, Terapias), que entran una a una. Se queda encima de B1.
+  - G3 gastos (Mounjaro $5,000–6,000 / 3 meses, Cirugía $10,000–15,000): sale para B2, vuelve en 28,66 y se tacha en rojo en 29,89, con SFX. Sin jeringas.
+  - G4 método ✓ (Metabolismo, Hormonas, Envejecer bien, La base), con SFX en el último ✓.
+  - G5 notificaciones (Reunión, Vuelo, Llamada): máximo 2 visibles, la de abajo caduca.
+  - **G6 🏷️? no se monta:** los últimos 2 s son de la tarjeta Seguir, y PRECIO ya lleva franja.
+- **CTA:** la tarjeta Seguir del 052 sale UNA vez, de 52,83 al final, con clic en 53,8 (`cta_055.jsx`).
+- **Música:** 04 A Good Man With A Broken Heart (LoVibe) a −25 dB. Viene a −8,9 LUFS, así que queda unos 19 dB bajo la voz. Fades de 0,5 s y 0,9 s.
+- **Salidas:** 0,25 s (`salidas_055.jsx`).
+- **Hoja:** `control_v2/055_v2_control_sheet.png`.
+- **Pendiente:** sincronizar V2 en Premiere, cuando se pueda (lo hace el 02). Sin export hasta que el Director lo pida.
+- **2026-12-10 · APROBADO por el Director y EXPORTADO:**
+  - G6 se queda fuera y el CTA va al final.
+  - La música sube a **−23 dB**, porque la mezcla daba −16,5 LUFS.
+  - Export: `05_EXPORTS/055_GABRIEL-FERNANDEZ_REEL_SEMANA-03_CUANTO-GASTAS-EN-TU-CUERPO_v1.mp4`.
+    - 54,83 s, 1080×1920, 30 fps, H.264 a 42,1 Mb/s, AAC 48 kHz a 320k.
+    - **−14,2 LUFS**, LRA 4,0 y pico −1,4 dBTP. El render bruto daba −16,5, así que se subió +2,4 dB y se pasó por el limitador de la casa.
+  - El primer aerender falló al empezar («unexpected error», Error Code 1). Se borró ese archivo y el segundo intento salió bien.
+  - Frames del mp4 comprobados en 4,7, 27,8, 30,4 y 54,0.
+  - La semana 03 está PENDIENTE de que la confirme el editor.
