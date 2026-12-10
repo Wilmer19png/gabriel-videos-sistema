@@ -55,12 +55,33 @@ _Agente cortador · 2026-12-07 · TOMA-2 · POV = corte mínimo (no se tocaron s
 - **Marcadores de secuencia** (rojo = corte, amarillo = cifra): 0:00:00 CORTE 1 · 0:03:13 CIFRA 2,000 $ al mes · 0:04:13 CIFRA ¿2,000 dólares? · 0:21:20 CIFRA 5,000–6,000 $ cada tres meses · 0:23:25 CIFRA Mounjaro · 0:25:13 CIFRA 10,000–15,000 $ en cirugía · 0:36:26 CORTE 2 · 0:54:14 CORTE 3 · final.
 - Proyecto guardado. Frame de control a 0:02:00: encuadre vertical correcto.
 - Dudas para el Director/editor: (1) fps 30 exacto con origen a 59,94: Premiere repite un fotograma cada ~33 s; si el editor prefiere 29,97, cambiar la secuencia antes del motion. (2) ~~Gracias~~ resuelto. (3) +3 dB: localizado en la secuencia del 055, después del limitador (arriba).
+- **2026-12-10 · Voz limpia y fin del +3 dB (cortador):**
+  - **Voz limpia:** `055_VOZ_LIMPIA_TOMA-2.wav` (ffmpeg) llegaba 25 ms tarde, así que se usa la copia alineada `055_VOZ_LIMPIA_TOMA-2_SINC.wav`.
+  - **Pistas:** A1 lleva la voz limpia de los mismos dos tramos (0,833→37,700 y 39,533→57,500 de origen; secuencia 0–1106 y 1106–1645). A2 lleva el audio original, en una pista silenciada y sin borrar. V1 no cambia y V2 está vacía.
+  - **Comprobado en render:** sincronía de 0,00 ms en los dos tramos.
+  - **El corte no cambia:** 54,833 s, solo TOMA-2.
+    - Con la voz limpia, los dos puntos del corte de «reprogramar mi tema…» caen en silencio: −52 dB en 37,70 y −58 dB en 39,53.
+    - El «Gracias.» de Whisper no existe en el audio.
+  - **+3 dB resuelto:**
+    - Con los clips de voz limpia, el render salió exactamente 3 dB **por debajo** con la compensación de −3 (frases a −7,5 dB). El +3 venía del **clip de audio original de la toma**, probablemente de su ganancia o mapeo de canales, no de la secuencia.
+    - Se quitó la compensación (0 dB) y el limitador pasó de 0,94 (−6 dB) a **0,97 (−3 dB)**, igual que en los demás reels.
+  - **Ganancias recalculadas sobre la voz limpia.** Desde origen → dB: 0 → −2,0 · 3,8 → +0,1 · 3,967 → +2,4 · 4,9 → −1,5 · 6,267 → −2,2 · 8,467 → −1,9 · 10,833 → −3,0 · 12,967 → −1,2 · 14,533 → −2,2 · 17,333 → −3,0 · 20,467 → +1,0 · 21,0 → −3,0 · 37,1 → +2,5 («Brother,») · 39,533 → −3,0 · 55,7 → −0,7. Son 25 + 3 claves.
+    - El chasquido de arranque de «Como unos 2,000» (3,87–3,93, pico −4,6) va aparte con +0,1 para que no pegue en el limitador.
+  - **Render de control:** las 20 frases a −4,5 dB, salvo «en cirugía» a −5,1; pico global −4,1, −18,6 LUFS.
+  - **Tiempos de la secuencia:** `02_TRANSCRIPCION/055_TIEMPOS_SECUENCIA.md`.
+  - Proyecto guardado. Nada exportado. B-roll pendiente del plan del 03.
 ## B-roll
 - 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/055_POV_CUANTO-GASTAS-EN-TU-CUERPO/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-2 y, desde 0:39,53, también tras quitar 0:37,78–0:39,53).
 - 12 gráficos encima, sobre la piscina a la derecha de Gabriel: contador $2,000/mes → 4 baldosas (análisis, gimnasio, mentoría, terapias) → barras comparativas Tú $2,000/mes · Mounjaro $5,000–6,000 cada 3 meses · Cirugía $10,000–15,000 → X en «nada» → check-list del método (metabolismo reprogramado, balance hormonal, envejecer con calidad, la base: entrenamiento + alimentación) → maletín "vida caótica de empresario" → etiqueta de precio con "?".
 - B-roll: ninguno por defecto (opcional caminadora `03_BROLLS/ENTRENAMIENTO/CARDIO/CAMINADORA/C3413 (2).mov` en "cuidar mi base").
 - Subtítulos especiales: V5 "GASTAS", V7 "2,000", V7 "15,000", V5 "TU SALUD" (o V12 "PRECIO").
 - Iconos que faltan: tubo de sangre, mancuerna, mentoría, terapias, pluma inyectora, bisturí, plato, maletín, etiqueta de precio. Sin CTA. SFX: $2,000, $15,000, X, precio.
+- 2026-12-10 · curador-broll (03) · **Plan v2** con las reglas del 10-12, en `03_RECURSOS/PLAN_GRAFICOS_BROLL.md` § «v2». Tiempos de la TOMA-2: comp = origen − 0,833 hasta 37,70, y − 2,667 desde 39,533.
+  - **B-roll:** B1 propio, Gabriel en su gimnasio (10,94 «mi gimnasio», `C3408.mp4`), B2 FALTA (27,93 «cirugía») y B3 propio, peso muerto (44,83 «envejeciendo con calidad», `IMG_6553.MOV`).
+  - **Gráficos:** G1–G6: contador $2,000/mes, fila 🩸🏋️‍♂️🧠🧘‍♂️, gastos tachados (Mounjaro y cirugía) → método con ✓, notificaciones «vida caótica», 🏷️?.
+  - **Franjas:** CUERPO / MEJORA TU SALUD / PRECIO.
+  - **Música:** 04 A good man with a broken heart.
+- **B-roll que FALTA (este reel no se exporta sin él):** B2, a los 27,93 de la toma (1,6 s): quirófano o cirugía con un actor reconocido. Candidata *Face/Off* en ClipCafe, sin comprobar ni descargar: espera el OK del editor. Alternativa: IA. Mientras tanto, el 04 pone un sólido con un marcador.
 ## Montaje y motion
 _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de control; nada en la cola de render)._
 - Proyecto: `02_PRODUCCION/055_POV_CUANTO-GASTAS-EN-TU-CUERPO/04_PROYECTOS/AE/055_CUANTO-GASTAS-EN-TU-CUERPO_v1.aep` (AE 2026). Carpetas `00_COMP_FINAL · 01_COMPS · 02_PRECOMPS · 03_PLANTILLAS · 04_FOOTAGE/{A-ROLL,B-ROLL,ROTO} · 05_GRAFICOS · 06_AUDIO/{SFX,MUSICA} · 99_SOLIDOS` (en 99 solo están las fuentes de los null; no hay ningún sólido en la comp).

@@ -130,6 +130,11 @@ Reglas duras:
 - BIEN: la palabra clave en grande y las demás en diagonal V5: «¿Y qué debería / **HACER** / entonces?» (pequeña arriba-izquierda, grande, pequeña abajo-derecha, sin aire).
 - Regla: si al partir queda una palabra sola en una línea, se rediagrama (V5, remate apilado o dos bloques), nunca se deja colgando.
 
+**3.19 Palabra grande que se hunde (máscara con calado) — diagramación del editor, 052.** «personas que están / **viajando**».
+- MAL: «viajando» entera, con la cola de la j completa y aire con la línea de arriba.
+- BIEN: la pequeña pegada encima (3–6 px de la x-height de la grande, alineada a su borde izquierdo) y la grande con una **máscara de recorte en la parte de abajo con calado** (≈20–30 px): la base y las descendentes se desvanecen, como si la palabra se hundiera en el plano.
+- Recurso para palabras grandes que cierran bloque (sobre todo si llevan descendentes: j, g, p, y).
+
 **3.15 Una frase no se repite ni salta de sitio.** Si va como bloque diagramado, no aparece después como subtítulo normal en otra posición.
 
 ## 4. Comprobar antes de entregar

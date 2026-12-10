@@ -7,6 +7,8 @@ Formato:
 `- AAAA-MM-DD · [reel o GENERAL] · [agente/skill] · REGLA en una línea — por qué.`
 
 ## Reglas
+- 2026-12-10 · 052 · montajista-motion, gabriel-subtitulos · Recurso del editor: palabra grande que cierra bloque («personas que están / viajando») con MÁSCARA DE RECORTE en la parte de abajo y CALADO (≈20–30 px). La base y las descendentes se desvanecen. La pequeña va pegada encima. Caso 3.19.
+- 2026-12-10 · 052 · montajista-motion · En una fila de iconos o emojis no se repite ninguno: cada palabra lleva su icono distinto (en el 052 salían dos maletines). Si faltan, se generan en Higgsfield (06).
 - 2026-12-10 · 052 · montajista-motion · Notificaciones o listas que se acumulan: máximo 2 visibles. La de arriba «caduca» (se desvanece y sube) cuando entra la nueva, dentro de una zona fija, para no llenar la pantalla. Corrección del editor.
 - 2026-12-10 · 052 · montajista-motion, gabriel-subtitulos · Nunca una palabra sola colgando en la segunda línea («¿Y qué debería hacer / entonces?»): se rediagrama en V5 con la palabra clave grande («¿Y qué debería / HACER / entonces?»), en remate apilado o en dos bloques. Caso 3.18. Corrección del editor.
 - 2026-12-10 · 052 · montajista-motion, gabriel-subtitulos · FRANJA AJUSTADA A LA FRASE: se ajusta la franja, nunca se mueven las letras blancas para hacerle sitio. Ancho = frase + ≈20 px por lado; alto = mayúsculas + ≈6 px arriba y abajo. Las líneas blancas conservan su diagramación (3–6 px) y quedan a ≈2–4 px del borde, sin tocarlo. Anula el «separar 10–25 px las líneas vecinas» del 056 y el «subir la pequeña» del caso 3.17. Corrección del editor («en la mejor / CONDICIÓN FÍSICA»).

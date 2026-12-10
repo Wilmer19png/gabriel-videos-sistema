@@ -30,6 +30,16 @@ _Agente cortador · 2026-12-07 · **solo TOMA-2** (sin mezcla con la T1) · POV 
 - **Verificado en render:** frases entre −4,5 y −4,7 dB de pico; pico global −3,0 dB.
 - **Marcadores (19):** CORTE 1 · mi pareja no me deja · CIFRA el doble de la testo (humor, no rotular como consejo) · vengas a preguntarme · la principal razón · testosterona baja · no te estoy diciendo: ponte testosterona · análisis de sangre · arreglar tu base · amplificador · decisión opcional · hipogonadismo confirmado · tu confianza baja · te sientes más inseguro · un hombre inseguro · testosterona optimizada · mejores decisiones… · así que… ahí está (pausa) · CORTE 2.
 - Frame de control: encuadre vertical correcto.
+- **2026-12-10 · Corte con voz limpia (cortador):**
+  - **Voz limpia:** `054_VOZ_LIMPIA_TOMA-2.wav` (ffmpeg) llegaba 25 ms tarde, así que se usa la copia alineada `054_VOZ_LIMPIA_TOMA-2_SINC.wav`.
+  - **Pistas:** A1 lleva la voz limpia del tramo 1,167 → 69,067 s (f35–2072). A2 lleva el audio original de la TOMA-2, en una pista silenciada y sin borrar. V1 no cambia y V2 está vacía.
+  - **Comprobado en render:** sincronía de 0,00 ms.
+  - **El corte no cambia:** 2037 f = 67,9 s, solo TOMA-2, sin mezcla, por CORRECCIONES y la decisión del Director. Con la voz limpia no aparecen errores nuevos. La pausa de 2,1 s del cierre («Así que… ahí está») se queda, por la regla POV.
+  - **Ganancias recalculadas** (pico estéreo por región a −4,5 dB). Desde origen → dB: 0 → −2,2 · 4,967 → +1,7 · 6,5 → +0,2 · 8,733 → −0,9 · 17,033 → +0,2 · 19,367 → −0,4 · 21,0 → +1,2 · 23,4 → −1,2 · 33,233 → −3,0 · 38,6 → −1,7 · 39,767 → −1,3 · 41,267 → +0,7 · 43,733 → −2,4 · 55,3 → −0,2 · 57,833 → −1,7 · 65,9 → −2,3 · 66,733 → −3,0. 33 claves.
+    - Entre 41,6 y 44,8 s queda un fondo continuo de ≈ −29 dB y no hay silencio. «Tu confianza baja» y «Te sientes más inseguro» comparten región: sus picos son −5,2 y −5,6, que quedan en −4,5 y −4,9.
+  - **Render de control:** todas las regiones a −4,5 dB, pico global −4,5, −18,4 LUFS. Limitador a −3 dB, compensación 0.
+  - **Tiempos de la secuencia:** `02_TRANSCRIPCION/054_TIEMPOS_SECUENCIA.md`.
+  - Proyecto guardado. Nada exportado. B-roll pendiente del 03.
 ## B-roll
 - 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/054_POV_ESPOSA-NO-ME-DEJA-TESTO/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-2).
 - 15 filas, plano cercano → gráficos sobre el pecho/vientre (camiseta negra) y laterales: burbuja de chat con la pregunta → medidor glass de testo que cae a BAJA → tarjeta tachada "Ponte testosterona" (sin jeringa) → lista 1 análisis de sangre / 2 arreglar tu base / 3 amplificador (opcional, salvo hipogonadismo confirmado) → gráfica testo y confianza cayendo → burbuja "escribiendo…" que se borra ("no te lo dice") → nodos inseguridad ⟵ testo baja → medidor sube a ÓPTIMA → check-list decisiones / confianza / arriesgado.
