@@ -145,6 +145,7 @@ Los subtítulos NO son una línea plana: cada bloque es una pequeña composició
   **apagar el SFX automático** y dejar solo los de momentos clave.
 - Voz mejorada con Adobe Podcast (Enhance Speech / Sound Lift) antes de montar.
 - Música de fondo puesta en Premiere ("BASE+MUSICA") y audio de voz mejorado ("AUDIO_MEJORADO").
+- **Música de fondo (2026-12-10):** biblioteca propia en `03_RECURSOS_GABRIEL/05_AUDIO/MUSICA/`, que se va intercalando reel a reel (`MUSICA_BIBLIOTECA.md`).
 
 ## 9. Tipos de video
 | Tipo | Qué es | Claves |

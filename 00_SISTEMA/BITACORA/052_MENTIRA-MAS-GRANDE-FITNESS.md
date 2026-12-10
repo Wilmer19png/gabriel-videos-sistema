@@ -163,3 +163,9 @@ _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de c
 - **Lista ANTES/DESPUÉS:** 30 capas viejas apagadas (tachar 01 + checklist 02). Nueva tarjeta glass única `GFX · 01 lista antes-despues` (960×360, 15 capas, `scripts/lista_antes_despues_052.jsx`): sigue al subtítulo a 28 px por debajo; ⏰ «Comer cada 3 h» (4,0) y 🏃 «Cardio todos los días» (6,3); tachado rojo 8,37 / 8,49 con el SFX negativo; los ítems salen a 10,65 y la misma tarjeta pasa a 🍽️ «2–3 comidas al día» ✓ (10,93 / check 10,97 con su SFX) y 🏃 «Cardio largo · 1×/semana» ✓ (13,23 / 13,53). Sale a 15,4.
   - Nota: «mentira» solo se dice en el gancho (1,6 s), así que el tachado va al terminar la frase de los mitos («en forma», 8,37).
 - Hoja: `04_PROYECTOS/AE/control_v2/052_v2d_control_sheet.png`.
+
+### v2d · Lista según GUIA_GRAFICOS.md + caso 3.16 (2026-12-10) — SIN EXPORTAR
+- Lista ANTES/DESPUÉS (`scripts/lista_guia_graficos_052.jsx`, 8 capas «extra»): glass **oscuro** (relleno 0,05/0,06/0,09 al 42 %, borde 30 %), mancha azul difusa dentro (mate de la tarjeta), barrido de luz al entrar (3,95–4,7), cada emoji dentro de un **círculo glass de 136 px** que sigue su entrada y salida, y pulso de la misma tarjeta al transformarse (10,65–10,99).
+- Caso 3.16 en los V3: «Sigue mi página» y «en la mejor» con la línea base a 5 px de la altura de mayúsculas de la grande (antes 8 px entre cajas de letra).
+- Hoja: `04_PROYECTOS/AE/control_v2/052_v2e_control_sheet.png`. Sin commit (lo lleva el Director).
+- Pendiente según la guía (no pedido aún): gráfica insulina/cortisol todavía con recuadro y línea de cortisol ámbar en zigzag (la guía pide curva blanca con picos ámbar sin recuadro); ✈️ en baldosa de 119 px (pide 120–160).
