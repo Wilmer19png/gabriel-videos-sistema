@@ -7,6 +7,7 @@ Formato:
 `- AAAA-MM-DD · [reel o GENERAL] · [agente/skill] · REGLA en una línea — por qué.`
 
 ## Reglas
+- 2026-12-10 · 052 · curador-broll, cortador · EXCEPCIÓN POV a «nunca manos de otras personas»: en un reel POV vale la mano de quien habla con Gabriel (la cámara subjetiva), como el brindis del 052, donde otra mano choca la copa. Fuera de ese papel, la regla de no usar manos ni cuerpos ajenos sigue igual.
 - 2026-12-10 · 052 · montajista-motion, gabriel-subtitulos · La pequeña ENCIMA de una grande («¿Cuál es la / MENTIRA MÁS GRANDE») va más pegada y más abajo: su base a 3–6 px de las mayúsculas de la grande, alineada a su borde izquierdo y con el ¿ colgando. Antes quedaba a 8–14 px. Caso 3.16 de la guía.
 - 2026-12-10 · 052 · curador-broll, montajista-motion · NUNCA imágenes estáticas como B-roll (el fotograma de Gatsby con zoom se rechazó): siempre video. Si no hay película en video, se usa B-roll real de Gabriel o IA; no siempre tienen que ser películas. FilmGrab sale del banco. El editor va a crear un banco grande de películas.
 - 2026-12-10 · 052 · montajista-motion · La tarjeta de seguir o el CTA aparece UNA sola vez: en el 052 salía dos veces al principio.

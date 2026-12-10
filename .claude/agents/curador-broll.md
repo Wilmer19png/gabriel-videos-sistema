@@ -50,3 +50,4 @@ Copia (no muevas) los clips elegidos a `03_RECURSOS/BROLL/`. Actualiza la ficha 
 - «Dormir/durmiendo»: B-roll de IA de alguien durmiendo (056, Frame.io).
 - **Tramo con sentido:** dentro del clip, usar la parte que coincide con lo que se dice (056: «durmiendo bien» = quieto, sin la almohada).
 - Al planear gráficos, elegir la forma según `00_SISTEMA/CONOCIMIENTO/GUIA_GRAFICOS.md` (cuando dice… → gráfico): esquemas antes/después, medidores, barras, contador, línea de tiempo, causa y efecto, emojis en el hueco. Nada de chips que repitan el subtítulo.
+- **Excepción POV (052):** en los POV vale la mano de quien habla con Gabriel (la cámara subjetiva: brinda, le da la mano, le pasa algo). Cualquier otra mano o cuerpo ajeno sigue prohibido.

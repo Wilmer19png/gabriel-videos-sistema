@@ -49,6 +49,13 @@ _Agente cortador · 2026-12-07 · TOMA-1 (única) · POV = corte mínimo._
   - Fotogramas de control a 0:06,9 y 0:27,5: llenan el cuadro, sin bordes.
   - Corrección interna: al volver a poner el audio original en A2 se había colado también su vídeo en V2 (duplicado de la toma). Ya está quitado; A2 sigue completo y silenciado.
   - **Listo para pasar a After** («Reemplazar con composición de After Effects»). Nada exportado desde Premiere.
+- **2026-12-10 · B-ROLL 2 cambiado (cortador, orden del Director):** el editor rechaza las imágenes estáticas como B-roll, así que se quitó de V2 el fotograma de Gatsby. En su lugar, en el mismo hueco 0:26,90–0:28,20 (f807–846, 39 f), va el subclip `B2_GABRIEL_brindando_0.2-1.5s`:
+  - **Fuente:** `03_RECURSOS_GABRIEL/03_BROLLS/LIFESTYLE/BRINDANDO/ed9c0e4aa51547af8434873f4ac0ccd0.MOV`, tramo 0,2–1,5 s (Gabriel acerca la copa y brinda). Es 1080×1920 a 20 fps, Rec.709 y sin audio.
+  - **Colocación:** solo vídeo, escala 100. Etiqueta verde. Importado en `04_BROLL`.
+  - **Marcador:** «B-ROLL 2 · Gabriel brindando · alcohol», con el archivo y el tramo.
+  - **A1 y A2 intactos.** Proyecto guardado. No se exportó nada.
+  - **Sin fotograma de control desde Premiere:** se quedó colgado después de guardar (el MCP dice «Premiere has not finished an ExtendScript call»). El tramo se comprobó en la fuente con ffmpeg.
+  - ⚠️ **Choca con CORRECCIONES 2026-12-07** («B-roll propio: nunca manos ni cuerpos de otras personas»). En primer plano, a la izquierda, sale la mano de otra persona brindando, con pulsera y reloj, durante todo el tramo. Queda puesto por orden del Director; pendiente de que lo confirme.
 ## B-roll
 - 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/052_POV_MENTIRA-MAS-GRANDE-FITNESS/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-1).
 - 14 gráficos encima, sin sólidos: lista tachada "comer cada 3 h / cardio diario" (X en «forma») → check-list "2–3 comidas / cardio largo 1×/semana" → gráfica de línea insulina + picos de cortisol → chips "empresarios · ejecutivos · profesionales" → tarjeta de perfil IG → **CTA "Seguir @gabrielfernandezreal" encima del índice levantado (0:41:18–0:43:15, clic en 0:41:23; botón en x≈30 %, y≈23 %, sin tapar la cara)**.
