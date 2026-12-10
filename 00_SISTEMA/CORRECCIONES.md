@@ -7,6 +7,7 @@ Formato:
 `- AAAA-MM-DD · [reel o GENERAL] · [agente/skill] · REGLA en una línea — por qué.`
 
 ## Reglas
+- 2026-12-10 · 052 · montajista-motion · Los gráficos no se agrandan de más: la lista de 2 ítems mide ≈720×270 px (no 960×360), con círculos de emoji de ≈100 px y texto de 44–48 px. El glass no es tan oscuro: relleno negro al 25–30 % con desenfoque y borde de luz. Captura de referencia del editor. Actualizado en GUIA_GRAFICOS y en su guía visual.
 - 2026-12-10 · GENERAL · montajista-motion · Música de fondo: sale de la biblioteca `03_RECURSOS_GABRIEL/05_AUDIO/MUSICA/` y se va intercalando, una canción distinta en cada reel, según la rotación de `00_SISTEMA/CONOCIMIENTO/MUSICA_BIBLIOTECA.md` (ahí se apunta qué lleva cada reel). La ganancia se calcula con cada canción porque vienen a niveles muy distintos (SLAY! −5 LUFS, Stargazing −15). Lo pidió el editor.
 - 2026-12-10 · 052 · curador-broll, cortador · EXCEPCIÓN POV a «nunca manos de otras personas»: en un reel POV vale la mano de quien habla con Gabriel (la cámara subjetiva), como el brindis del 052, donde otra mano choca la copa. Fuera de ese papel, la regla de no usar manos ni cuerpos ajenos sigue igual.
 - 2026-12-10 · 052 · montajista-motion, gabriel-subtitulos · La pequeña ENCIMA de una grande («¿Cuál es la / MENTIRA MÁS GRANDE») va más pegada y más abajo: su base a 3–6 px de las mayúsculas de la grande, alineada a su borde izquierdo y con el ¿ colgando. Antes quedaba a 8–14 px. Caso 3.16 de la guía.

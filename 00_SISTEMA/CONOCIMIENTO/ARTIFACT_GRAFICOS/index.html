@@ -33,7 +33,7 @@ p{margin:0 0 12px;max-width:68ch}.lead{font-size:18px;color:var(--mut);max-width
 .in{position:absolute;inset:0;--u:calc(100cqw/1080);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;letter-spacing:-.04em}
 .a{position:absolute}
 .t{position:absolute;transform:translateX(-50%);white-space:nowrap;font-weight:500;line-height:.8;text-shadow:0 0 calc(16*var(--u)) rgba(0,0,0,.35);text-align:center}
-.g{position:absolute;border-radius:calc(44*var(--u));background:rgba(18,20,24,.48);border:calc(2*var(--u)) solid rgba(255,255,255,.28);box-shadow:inset 0 calc(2*var(--u)) 0 rgba(255,255,255,.35),0 calc(20*var(--u)) calc(60*var(--u)) rgba(0,0,0,.35);backdrop-filter:blur(8px);overflow:hidden}
+.g{position:absolute;border-radius:calc(44*var(--u));background:rgba(18,20,24,.28);border:calc(2*var(--u)) solid rgba(255,255,255,.28);box-shadow:inset 0 calc(2*var(--u)) 0 rgba(255,255,255,.35),0 calc(20*var(--u)) calc(60*var(--u)) rgba(0,0,0,.35);backdrop-filter:blur(8px);overflow:hidden}
 .g::after{content:"";position:absolute;width:60%;height:70%;left:-15%;top:-30%;background:radial-gradient(closest-side,var(--glow,rgba(255,140,60,.35)),transparent);pointer-events:none}
 .tile{position:absolute;display:grid;place-items:center;border-radius:calc(32*var(--u));background:rgba(255,255,255,.12);border:calc(2*var(--u)) solid rgba(255,255,255,.4)}
 .row{position:absolute;display:flex;white-space:nowrap;align-items:center;gap:calc(26*var(--u));font-weight:500}
@@ -53,10 +53,10 @@ p{margin:0 0 12px;max-width:68ch}.lead{font-size:18px;color:var(--mut);max-width
 <li><b>En caja con el texto:</b> mismo ancho que el bloque y a 25–30 px debajo, o en el hueco de la línea corta. Nunca suelto ni en recuadros pequeños a un lado.</li>
 <li><b>Un gráfico a la vez.</b> Entra con la palabra, se transforma si la idea sigue y sale animado.</li>
 <li><b>Suma, no repite:</b> icono, número, barra o flecha. Nada de chips con la misma palabra del subtítulo.</li>
-<li><b>Glass del editor:</b> tarjeta oscura translúcida, borde fino de luz, mancha de color y barrido de luz al entrar.</li>
+<li><b>Glass del editor:</b> translúcido, no muy oscuro (negro al 25–30 % con desenfoque), borde fino de luz, mancha de color y barrido de luz al entrar.</li>
 <li><b>Emojis de Apple</b> a ≥120 px en baldosa o círculo glass. Sin fondo, nunca como silueta.</li>
 <li><b>Color solo en el dato:</b> azul para lo bueno, ámbar para alerta y rojo solo en tachados y X.</li>
-<li><b>Texto dentro:</b> títulos de 66–90 px, ítems de 54–66 px y cifras de 180–330 px.</li>
+<li><b>Tamaño contenido:</b> una lista de 2 ítems mide ≈720×270 px, con círculos de emoji de ≈100 px y texto de 44–48 px. Mejor corto que tapar el plano.</li>
 <li><b>Nunca en la cara.</b> En POV, encima del B-roll solo si queda limpio. Un SFX por gráfico, a −9 dB.</li>
 </ol>
 </div>
@@ -71,6 +71,7 @@ p{margin:0 0 12px;max-width:68ch}.lead{font-size:18px;color:var(--mut);max-width
 <li>Recuadros pequeños flotando a la izquierda, separados del texto (052, lista para tachar).</li>
 <li>Chips que repiten el subtítulo: «Empresarios / Ejecutivos / Profesionales», «Condición física» (052).</li>
 <li>Tarjeta de seguir dos veces (052).</li>
+<li>Lista demasiado grande (960×360) y glass demasiado oscuro (052): queda en ≈720×270, negro al 25–30 %.</li>
 <li>Iconos de línea en vez de emojis de Apple, o círculos sin glass de verdad (056).</li>
 <li>Imágenes con fondo negro dentro de un gráfico (056, taza de café).</li>
 <li>Gráfica de cortisol roja y en recuadro (056): mejor curva blanca y ámbar.</li>
@@ -95,7 +96,7 @@ const CARDS=[
   ph(T(540,960,90,'2 o 3 comidas')+T(540,1030,90,'y cardio largo')+G(150,1100,780,330,
    R(40,50,60,'<span class="chk">✓</span><span style="font-size:'+u(84)+'">🍽️</span> 2–3 comidas al día')+R(40,190,60,'<span class="chk">✓</span><span style="font-size:'+u(84)+'">🏃‍♂️</span> Cardio largo 1×/sem'),'rgba(59,130,246,.4)'))],
  caps:['Antes: los ítems entran al decirse y se tachan en rojo con «mentira».','Después: la MISMA tarjeta se transforma; los checks se marcan uno a uno.'],
- h:['Tarjeta grande en caja con el subtítulo: mismo ancho, 25–30 px debajo.','Emoji de 84–120 px + texto de 60 px por ítem; 2–4 palabras.','Tachado rojo animado + SFX; luego gira a la versión ✓ (no aparece una tarjeta nueva).']},
+ h:['Tarjeta de ≈720×270 px, centrada 25–30 px bajo el subtítulo.','Emoji ≈80 px en círculo glass de ≈100 + texto de 44–48 px; 2–4 palabras.','Tachado rojo animado + SFX; luego gira a la versión ✓ (no aparece una tarjeta nueva).']},
 {t:'Medidor',w:'«sube», «baja», «nivel de…», «alto / bajo» (cortisol, energía, testosterona)',
  scr:[ph(T(540,980,90,'tu cortisol')+T(540,1050,180,'SE DISPARA')+G(150,1240,780,190,
    '<div class="a" style="left:'+u(40)+';top:'+u(34)+';font-size:'+u(54)+';font-weight:500">Cortisol</div><div class="a" style="left:'+u(40)+';top:'+u(110)+';width:'+u(700)+';height:'+u(34)+';border-radius:99px;background:linear-gradient(90deg,#3B82F6,#f5b13d 60%,#e8251a)"></div><div class="a" style="left:'+u(610)+';top:'+u(96)+';width:'+u(18)+';height:'+u(62)+';border-radius:9px;background:#fff;box-shadow:0 0 '+u(20)+' #fff"></div>','rgba(245,177,61,.4)'))],

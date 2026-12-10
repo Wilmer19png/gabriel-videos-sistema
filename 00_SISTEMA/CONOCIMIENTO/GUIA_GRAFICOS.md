@@ -12,10 +12,10 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 1. **En caja con el texto.** El gráfico va debajo del bloque, al **mismo ancho** y a **25–30 px**, o rellena el hueco que deja una línea corta. Nunca suelto en una esquina ni en recuadros pequeños flotando a un lado (052).
 2. **Un gráfico a la vez.** Entra cuando se dice la palabra (±0,2 s), se transforma si la idea sigue, y **sale** animado.
 3. **Suma, no repite.** El gráfico enseña el dato de forma visual: icono, número, barra, flecha. Un chip que solo repite la palabra del subtítulo no vale (052). Una lista resume en 2–4 palabras por ítem.
-4. **Glass del editor:** tarjeta oscura translúcida, esquinas muy redondeadas, borde fino de luz, mancha de color difusa y barrido de luz al entrar (`ESTILO_GABRIEL.md` §5).
-5. **Emojis de Apple** a **≥ 120 px**, dentro de baldosa o círculo glass de verdad. Nunca con fondo, nunca como silueta.
+4. **Glass del editor:** tarjeta translúcida NO muy oscura (relleno negro al 25–30 % + desenfoque de fondo; corrección del editor, 052), esquinas muy redondeadas, borde fino de luz, mancha de color difusa y barrido de luz al entrar (`ESTILO_GABRIEL.md` §5).
+5. **Emojis de Apple** a ≈80–120 px (en listas, ≈80 dentro de un círculo de ≈100), dentro de baldosa o círculo glass de verdad. Nunca con fondo, nunca como silueta.
 6. **Color:** texto blanco. Acentos solo en el dato: azul (bien, sube lo bueno), ámbar (alerta), rojo (mal, solo en tachados y X).
-7. **Medidas del texto dentro:** títulos 66–90 px, ítems 54–66 px, cifras 180–330 px.
+7. **Tamaño contenido** (corrección del editor, 052): las tarjetas no se agrandan de más. Una lista de 2 ítems mide ≈720×270 px; círculos de emoji ≈100 px (emoji ≈80); texto de ítems 44–48 px; checks ≈50 px; cifras 180–330 px. Mejor quedarse corto que tapar el plano.
 8. **Nunca en la cara.** En POV va encima del B-roll solo si queda limpio; nunca una pantalla de fondo plano.
 9. **SFX:** uno por gráfico, en su golpe (tachado, check, cifra que llega), a −9 dB.
 10. **La tarjeta de seguir o el CTA aparece una sola vez.**
@@ -23,7 +23,7 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 ## 2. Catálogo: cuando dice… → gráfico
 | Cuando Gabriel dice… | Gráfico | Cómo |
 |---|---|---|
-| «la mentira es…», «en vez de X, haz Y», «lo que todos hacen / lo que funciona» | **Esquema ANTES → DESPUÉS** (lista que se tacha y se transforma) | Tarjeta grande en caja. Ítems con emoji 120 px + texto 60 px, entran al decirse. Al decir «mentira» o «no funciona», tachado rojo animado + SFX. La MISMA tarjeta gira o se transforma en la versión ✓, con checks que se marcan uno a uno. |
+| «la mentira es…», «en vez de X, haz Y», «lo que todos hacen / lo que funciona» | **Esquema ANTES → DESPUÉS** (lista que se tacha y se transforma) | Tarjeta de ≈720×270 px bajo el texto. Ítems con emoji en círculo glass de ≈100 px + texto de 44–48 px, entran al decirse. Al decir «mentira» o «no funciona», tachado rojo animado + SFX. La MISMA tarjeta gira o se transforma en la versión ✓, con checks que se marcan uno a uno. |
 | «sube», «baja», «nivel de…», «alto / bajo» (cortisol, energía, testosterona, insulina) | **Medidor** (barra o semicírculo) | Barra horizontal glass del ancho del bloque. La aguja o el relleno se mueve con la voz: sube en azul y entra en zona ámbar o roja si es malo. Rótulo de 54 px encima. |
 | «más que», «el doble», «X vs Y» | **Barras comparadas** | Dos barras glass, una al lado de la otra o una encima de la otra, que crecen hasta su valor con el número encima. La ganadora, en azul. Plantilla `PL_BARRAS_COMPARA_GLASS`. |
 | Cifras: «1,400 clientes», «45 años», «300–400 mg» | **Contador** | La cifra cuenta al entrar (0 → valor en 0,6–0,8 s) a 180–330 px, con la unidad pequeña pegada (caso 3.7/3.8). Plantilla `PL_CONTADOR_GLASS`. |
@@ -40,6 +40,7 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 - Recuadros pequeños flotando a la izquierda, separados del texto (052, lista para tachar).
 - Chips que repiten el subtítulo (052: «Empresarios / Ejecutivos / Profesionales», «Condición física»).
 - Tarjeta de seguir dos veces (052).
+- Tarjeta de la lista demasiado grande (960×360) y glass demasiado oscuro (052 v2e): se quedó en ≈720×270 con relleno al 25–30 %.
 - Iconos de línea en vez de emojis de Apple, o círculos sin glass de verdad (056).
 - Imágenes con fondo negro dentro de un gráfico (056, taza de café).
 - Gráfica de cortisol en rojo y con recuadro (056): mejor curva blanca y ámbar.
