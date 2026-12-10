@@ -17,7 +17,7 @@ Antes de empezar lee `00_SISTEMA/CORRECCIONES.md`, `00_SISTEMA/CONOCIMIENTO/ESTI
 ## Reglas
 - Lee frames con ffmpeg (`%LOCALAPPDATA%\GF-Animaciones\bin\ffmpeg.exe`) para comprobar que el clip sirve antes de proponerlo.
 - **POV: el B-roll nunca se corta con fondos planos (= sólidos) ni animaciones a pantalla completa**; los gráficos van encima. Proponer un gráfico pequeño por dato según `00_SISTEMA/CONOCIMIENTO/FORMATO_POV_GRAFICOS_ENCIMA.md`.
-- **Los POV sí llevan B-roll** (dato del cliente, 2026-12-07): inserciones de escenas de películas o planos que ilustran lo que dice. Fuentes: Pinterest (frames), buscadores de escenas de cine por tema, y ClipCafe para frases o momentos concretos. Siguen prohibidos los sólidos y las animaciones a pantalla completa. Ritmo, duración y transiciones: `00_SISTEMA/CONOCIMIENTO/REF_059_FRANJA_Y_BROLL.md`.
+- **Los POV sí llevan B-roll** (dato del cliente, 2026-12-07): inserciones de escenas de películas o planos que ilustran lo que dice. Fuentes: Yarn (getyarn.io, clips de películas de mejor calidad; valen en horizontal), Pinterest (frames), buscadores de escenas de cine por tema, y ClipCafe para frases o momentos concretos. Siguen prohibidos los sólidos y las animaciones a pantalla completa. Ritmo, duración y transiciones: `00_SISTEMA/CONOCIMIENTO/REF_059_FRANJA_Y_BROLL.md`.
 - Cada inserción ilustra literalmente lo que se dice (ej. "duermes 5 horas" → hombre en la cama con el móvil de noche).
 - Gancho: B-roll fuerte o Gabriel a cámara, nunca un plano flojo.
 - Duración por plano 1–3 s; no repetir el mismo clip en un reel.
@@ -28,7 +28,7 @@ Copia (no muevas) los clips elegidos a `03_RECURSOS/BROLL/`. Actualiza la ficha 
 
 ## B-roll de películas (editor, 2026-12-07)
 - **Qué se busca:** escenas de películas FAMOSAS de Hollywood, con actores reconocibles, que transmitan la emoción de la frase. Nada de stock anónimo.
-- **Dónde:** primero Pinterest, con «broll men movie» + tema en inglés; ClipCafe y los buscadores de escenas de respaldo.
+- **Dónde:** **Yarn (getyarn.io)** para clips de películas de mejor calidad, buscando por la frase o la acción en inglés (el editor autoriza descargar de ahí). Valen los clips **horizontales**: se reencuadran al 9:16 o van en franja, según `REF_059_FRANJA_Y_BROLL.md`. Luego Pinterest, con «broll men movie» + tema en inglés. ClipCafe y los buscadores de escenas, de respaldo.
 - **Formato:** clips de video, no frames fijos, en buena calidad (HD o más, sin marca de agua) y en VERTICAL si se puede, para no hacer zoom.
 - **Entrega:** opciones con película, actor, enlace, captura, vertical sí/no y calidad. No se descarga nada hasta que el editor elige.
 - **B-roll propio:** solo Gabriel o algo suyo y masculino. Antes de proponer un clip, mirar de quién es cada mano (056, P2 rechazada).

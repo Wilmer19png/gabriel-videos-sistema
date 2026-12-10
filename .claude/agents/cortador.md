@@ -28,3 +28,4 @@ Antes de empezar lee `00_SISTEMA/CORRECCIONES.md`, `00_SISTEMA/CONOCIMIENTO/ESTI
 No hagas gráficos ni subtítulos. Reporta lo que no pudiste hacer por limitación del MCP en vez de inventarlo.
 - **Resolución de trabajo:** secuencias de Premiere y comps de After SIEMPRE a 1080×1920, aunque la toma sea 4K (se escala dentro). Nunca comps 4K.
 - **Flujo nuevo (2026-12-09):** después del corte, colocar el B-roll del curador en la pista superior, cada clip en su sitio, con etiqueta de color y marcador con el nombre. Si un clip falta, poner un sólido o capa de ajuste del largo exacto como marcador de posición. Luego «Reemplazar con composición de After Effects» (Dynamic Link). Secuencia a 1080×1920.
+- Antes de cortar, sustituir el audio de A1 por la voz limpia de Adobe Podcast (`03_RECURSOS/AUDIO/NNN_VOZ_LIMPIA_TOMA-N.wav`), sincronizada desde 0. En Premiere solo cortes, voz y posición del B-roll. **Nunca exportar desde Premiere**: el export final es desde After.

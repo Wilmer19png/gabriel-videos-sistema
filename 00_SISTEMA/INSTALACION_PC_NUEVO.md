@@ -107,11 +107,11 @@ Marca cada uno en la app de Claude (Ajustes → Conectores) o en el terminal (`c
 |---|---|---|---|---|
 | ☐ | **MCP premiere-pro** | Sí | Corte, B-roll, marcadores, Dynamic Link | Con Premiere abierto: «verifica la conexión con Premiere» |
 | ☐ | **MCP aftereffects** | Sí | Motion, subtítulos, render de frames, export | Con AE abierto: «dime la versión de After» |
-| ☐ | **Navegador integrado** de Claude | Sí | Frame.io, Pinterest, Higgsfield web, Adobe Podcast | Abrir una página desde el chat |
+| ☐ | **Navegador integrado** de Claude | Sí | Frame.io, Pinterest, Yarn, Higgsfield web | Abrir una página desde el chat |
 | ☐ | **Artefactos** (claude-artifacts) | Sí | Guía visual de diagramación y hojas para el editor | Ya viene con la app |
 | ☐ | **Higgsfield** (conector + skills) | Sí | Iconos con fondo verde y B-roll de IA (los iconos se generan en la web, modo unlimited) | «lista mis generaciones de Higgsfield» |
 | ☐ | **Claude in Chrome** (extensión) | Opcional | Usar tus sesiones de Chrome (Pinterest, Drive) | Extensión instalada y conectada |
-| ☐ | **Adobe (Express / Firefly / Acrobat)** | Opcional | Fuentes, mejora de voz, PDFs | «verifica Adobe» |
+| ☐ | **Adobe** (conector) | Sí | **Voz limpia** (Enhance Speech por API: Claude sube, limpia y descarga solo), fuentes, PDFs | «verifica Adobe» |
 | ☐ | **Google Drive** | Opcional | Bajar material que llega por Drive | Buscar un archivo |
 | ☐ | **GitHub CLI** autenticado | Sí | Subir cambios del sistema | `gh auth status` |
 

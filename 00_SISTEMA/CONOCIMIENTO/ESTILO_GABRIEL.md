@@ -116,7 +116,7 @@ Los subtítulos NO son una línea plana: cada bloque es una pequeña composició
 
 ## 6. B-roll
 - Cómo entra el B-roll de películas en POV (duración, transiciones, frecuencia) y la franja de color: `00_SISTEMA/CONOCIMIENTO/REF_059_FRANJA_Y_BROLL.md`.
-- **Los POV sí llevan B-roll** (dato del cliente, 2026-12-07): inserciones de escenas de películas o planos que ilustran lo que dice. Fuentes: Pinterest (frames), buscadores de escenas de cine por tema, y ClipCafe para frases o momentos concretos. Siguen prohibidos los sólidos y las animaciones a pantalla completa.
+- **Los POV sí llevan B-roll** (dato del cliente, 2026-12-07): inserciones de escenas de películas o planos que ilustran lo que dice. Fuentes: Yarn (getyarn.io, clips de películas de mejor calidad; valen en horizontal), Pinterest (frames), buscadores de escenas de cine por tema, y ClipCafe para frases o momentos concretos. Siguen prohibidos los sólidos y las animaciones a pantalla completa.
 - Propio de Gabriel: `03_RECURSOS_GABRIEL/03_BROLLS` (autos, entrenamiento, familia, lifestyle, viajes, resultados, IA…),
   fotos en `02_FOTOS`, testimonios en `06_TESTIMONIOS`.
 - **Motivacionales**: frames/escenas de películas (blanco y negro, cinematográfico, hombres de traje, multitudes, ciencia

@@ -24,6 +24,7 @@ y **aprende de cada corrección del editor**. Responde siempre en español.
 
 ## Flujo de un reel (y quién lo hace)
 1. **Ingesta** (Director): mover de `01_MATERIAL_ENTRANTE` a `02_PRODUCCION/NNN_TIPO_SLUG/01_BRUTOS`, crear la ficha en `00_SISTEMA/BITACORA/NNN_SLUG.md`.
+   - **Audio limpio** (Director): la voz de cada toma pasa por **Adobe Enhance Speech** (conector de Adobe, automático; ver FLUJO 2b) → `03_RECURSOS/AUDIO/NNN_VOZ_LIMPIA_TOMA-N.wav`, y en Premiere sustituye el audio de A1 antes de cortar.
 2. **Transcripción** → agente `transcriptor` (Whisper large-v3-turbo + alineado por palabra).
 3. **Corte** → agente `cortador` (Premiere, secuencia **1080×1920** `NNN_SLUG_CORTES`): quitar silencios, tomas repetidas y muletillas.
 4. **B-roll en Premiere** → `curador-broll` elige y el `cortador` lo coloca:
@@ -36,7 +37,7 @@ y **aprende de cada corrección del editor**. Responde siempre en español.
    - cortes finos si hacen falta;
    - cambiar los marcadores de posición por el B-roll.
 7. **Revisión del Director** contra ESTILO y CORRECCIONES, con frames de control (`ae_render_frame`), y luego entrega al editor.
-8. **Export DESDE AFTER** (cola de render o Media Encoder desde AE), para que salgan los SFX: `05_EXPORTS/NNN_GABRIEL-FERNANDEZ_REEL_SEMANA-XX_SLUG_vN.mp4`, a 1080×1920.
+8. **Export SIEMPRE DESDE AFTER**, nunca desde Premiere. Premiere es solo para cortes, voz y posición del B-roll; los SFX de los subtítulos y del motion solo existen en After. Se exporta con aerender + limitador: `05_EXPORTS/NNN_GABRIEL-FERNANDEZ_REEL_SEMANA-XX_SLUG_vN.mp4`, a 1080×1920.
 
 ### Chats de la cadena (uno por rol, un reel a la vez)
 | Chat | Rol |

@@ -27,6 +27,16 @@ Cómo trabaja el sistema, de la llegada del material crudo a la entrega. Quién 
 5. **Nada sale sin revisión del Director** con frames de control.
 6. Claude nunca escribe contraseñas, compra ni descarga sin el OK del editor. El editor inicia sesión él mismo.
 
+## 1b. Qué se hace en Premiere y qué en After
+| Premiere (02 corte) | After Effects (04 motion) |
+|---|---|
+| Cortes, silencios, tomas, ritmo | Subtítulos GF con sus **SFX** |
+| Voz limpia de Adobe Podcast y volumen | Roto, glass, iconos, cámara, transiciones |
+| **Posición del B-roll** en la línea de tiempo (pista superior, etiqueta y marcador) o marcadores de posición | Música, SFX clave y mezcla final |
+| Paso a After por Dynamic Link | **EXPORT FINAL, siempre desde After** |
+
+**Nunca se exporta desde Premiere**: los SFX de los subtítulos y del motion solo existen en After.
+
 ## 2. Los chats (uno por rol, se reutilizan)
 | Chat | Rol | Entrega |
 |---|---|---|
@@ -50,6 +60,13 @@ Cómo trabaja el sistema, de la llegada del material crudo a la entrega. Quién 
 - Crea la ficha en `BITACORA`.
 
 **2 · Transcripción (01).** Usa Whisper large-v3-turbo con alineado por palabra y corrige la ortografía según `ADN_GABRIEL.txt` (cifra oficial: ~1,400 clientes).
+
+**2b · Audio limpio con Adobe Podcast (Director, navegador integrado).**
+- Se extrae la voz de cada toma completa a WAV (48 kHz) con ffmpeg: `03_RECURSOS/AUDIO/NNN_VOZ_ORIGINAL_TOMA-N.wav`.
+- **Automático, con el conector de Adobe:** `asset_initialize_file_upload` → PUT con curl → `asset_finalize_file_upload` → `media_enhance_speech`. Es el mismo filtro Enhance Speech de Adobe Podcast. Devuelve tres pistas (voz, fondo y reverberación), que se guardan en `03_RECURSOS/AUDIO/ADOBE_STEMS/`. La voz pasa a estéreo y queda como `NNN_VOZ_LIMPIA_TOMA-N.wav`.
+- Se comprueba el ruido en los silencios (≈ −20 dB menos) y la sincronía (0 ms). Si la voz suena demasiado seca, se le devuelve un poco de fondo o reverberación desde las pistas.
+- De respaldo, la web podcast.adobe.com/enhance: el editor inicia sesión y arrastra los archivos.
+- En Premiere, la voz limpia sustituye el audio de la toma en A1, sincronizada desde el segundo 0, **antes de cortar**. Así el corte, After y el export ya llevan la voz limpia.
 
 **3 · Corte (02 · Premiere).**
 - Secuencia 1080×1920: quita silencios, tomas repetidas y muletillas.
