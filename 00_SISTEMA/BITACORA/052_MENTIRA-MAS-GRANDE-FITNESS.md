@@ -169,3 +169,29 @@ _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de c
 - Caso 3.16 en los V3: «Sigue mi página» y «en la mejor» con la línea base a 5 px de la altura de mayúsculas de la grande (antes 8 px entre cajas de letra).
 - Hoja: `04_PROYECTOS/AE/control_v2/052_v2e_control_sheet.png`. Sin commit (lo lleva el Director).
 - Pendiente según la guía (no pedido aún): gráfica insulina/cortisol todavía con recuadro y línea de cortisol ámbar en zigzag (la guía pide curva blanca con picos ámbar sin recuadro); ✈️ en baldosa de 119 px (pide 120–160).
+
+## v2e / v2f · 2026-12-10 (04 · MOTION)
+- **Tarjeta ANTES/DESPUÉS** con glass oscuro: relleno casi negro al 50 %, borde fino de luz y una mancha roja en ANTES que pasa a azul en DESPUÉS (10,65–10,95). El Director la aprobó en la v2e.
+- **Círculos de los emojis:** van a 136 px y quedan dentro de la tarjeta, a unos 28 px del borde. Escala corregida en `scripts/lista_guia_graficos_052.jsx`.
+- **Gráfica de insulina y cortisol:** rehecha según la guía con `scripts/grafica_cortisol_guia_052.jsx`.
+  - Sin recuadro: las capas vidrio y desenfoque están apagadas.
+  - La insulina es una curva blanca con brillo y un área suave debajo.
+  - El cortisol es una curva ámbar con picos que se aplanan.
+  - Mide 880 px de ancho, en caja con el texto y a 28 px por debajo del bloque.
+  - Rótulos de 46 px con sombra suave.
+- **Baldosa del ✈️:** 140 px, colocada a 28 px por debajo de «viajando».
+- Hoja de control: `04_PROYECTOS/AE/control_v2/052_v2f_control_sheet.png`. No se ha exportado ni se ha hecho commit.
+
+## v2f-b · 2026-12-10 (04 · MOTION): tamaño del editor + música
+- **Tarjeta ANTES/DESPUÉS a la medida del editor** (`scripts/lista_tamano_editor_052.jsx`):
+  - tamaño: 720×270 en pantalla, con el control al 75 %;
+  - contenido: emoji de 80 px en círculo de 100 px, texto de 44 px con sombra suave y check de 50 px;
+  - márgenes: unos 24 px por dentro;
+  - posición: centrada y 28 px por debajo del subtítulo en cada tramo (centros 1149 / 1084 / 1114 / 1072 / 1150 / 1069).
+- **Glass medio:** relleno negro al 28 % (tarjeta y círculos), borde de luz al 45 % y cristal a −10. El «brillo arriba» queda blanco al 6 %. A la mancha se le quitó «Repeat Edge Pixels» para que no tenga un corte duro.
+- **Música:** 01 Stargazing (Slowed + Reverb), en lugar del violín del 056.
+  - Arranca en el segundo 0 de la canción, porque el inicio no es silencio.
+  - Niveles: −60 → −17,5 dB en 0,5 s; −17,5 hasta 13,5 s; rampa a −23 en 16,3 s (donde la canción sube); −22,5 / −23 hasta el final; fade out de 41,2 a 42 s.
+  - Medida a corto plazo: la voz queda en −17/−20 LUFS y la música en −38/−39, unos 19 dB por debajo.
+- **Mezcla de prueba**, solo voz y música con limitador: `05_EXPORTS/PRUEBAS/052_MEZCLA-PRUEBA_voz+Stargazing_v2f.wav` (I −18,5 LUFS). No lleva los SFX.
+- Hoja de control: `04_PROYECTOS/AE/control_v2/052_v2f-b_control_sheet.png`. No se ha exportado ni se ha hecho commit.

@@ -51,3 +51,4 @@ Copia (no muevas) los clips elegidos a `03_RECURSOS/BROLL/`. Actualiza la ficha 
 - **Tramo con sentido:** dentro del clip, usar la parte que coincide con lo que se dice (056: «durmiendo bien» = quieto, sin la almohada).
 - Al planear gráficos, elegir la forma según `00_SISTEMA/CONOCIMIENTO/GUIA_GRAFICOS.md` (cuando dice… → gráfico): esquemas antes/después, medidores, barras, contador, línea de tiempo, causa y efecto, emojis en el hueco. Nada de chips que repitan el subtítulo.
 - **Excepción POV (052):** en los POV vale la mano de quien habla con Gabriel (la cámara subjetiva: brinda, le da la mano, le pasa algo). Cualquier otra mano o cuerpo ajeno sigue prohibido.
+- **El plan de cada reel POV incluye una sección «Franjas»** con las 2–3 frases de franja #FDD400 (gancho, idea central y cierre) y los tiempos de cada una. Sin esa sección el plan no está completo (052).

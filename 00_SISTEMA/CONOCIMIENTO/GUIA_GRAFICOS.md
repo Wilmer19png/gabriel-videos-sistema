@@ -33,7 +33,7 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 | Objeto o acción concreta: café, dormir, pesas, avión, comida | **Emoji en el hueco del bloque** | Baldosa glass de 120–160 px que rellena el hueco de la línea corta. Entra con la palabra. |
 | Enumeraciones: «primero…, segundo…», 3 hábitos | **Lista con puntos** | Puntos en línea vertical (timeline) + emoji por ítem. Entran uno a uno y el actual brilla (`REF_LISTA_PREGUNTAS_ICONOS.md`). |
 | «mis clientes…» + resultado | **Tarjeta de resultado** | Glass oscura: cifra grande («−18 lb») + línea pequeña («en menos de 4 meses») + foto o nombre si hay. |
-| Perfiles: «empresarios, ejecutivos…» | **Iconos, no palabras** | 💼 👔 ✈️ en baldosas pequeñas que entran con cada palabra. Nunca chips con la misma palabra del subtítulo. |
+| Perfiles: «empresarios, ejecutivos…» | **Fila de perfiles con emoji** | 👨‍💼 💼 👔 ✈️ en baldosas glass de ≈100–110 px, en fila bajo el texto, que entran una a una con cada palabra. Nunca un icono suelto ni chips con la misma palabra del subtítulo (052). |
 | «sígueme», «sigue mi página» | **Tarjeta de perfil + Seguir** | UNA vez, junto al gesto, con clic y SFX. |
 
 ## 3. Errores que ya se corrigieron
