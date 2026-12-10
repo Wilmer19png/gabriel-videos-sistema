@@ -7,6 +7,7 @@ Formato:
 `- AAAA-MM-DD · [reel o GENERAL] · [agente/skill] · REGLA en una línea — por qué.`
 
 ## Reglas
+- 2026-12-09 · GENERAL · curador-broll · Fuente de películas: PlayPhrase.me (elegida por el editor; descargas autorizadas), porque Yarn se queda bloqueado por la verificación de Cloudflare en el navegador integrado. Si un clip sale con poca calidad, se busca esa escena en mejor calidad o se hace con IA (Higgsfield).
 - 2026-12-09 · GENERAL · curador-broll · Fuente nueva de B-roll de películas: Yarn (getyarn.io), con mejor calidad que Pinterest. Se busca por la frase o la acción en inglés y se descarga desde ahí (autorizado por el editor). Valen los clips horizontales: se reencuadran al 9:16 o van en franja. Por qué: lo pidió el editor.
 - 2026-12-09 · GENERAL · Director, cortador, montajista-motion · Reparto fijo: en Premiere se hacen cortes, voz limpia y posición del B-roll; en After, subtítulos con SFX, motion y la mezcla. El EXPORT FINAL sale SIEMPRE de After, nunca de Premiere, porque los SFX de los subtítulos vienen de After. La voz de cada toma pasa antes por Adobe Podcast (lo hace el Director en el navegador; el editor inicia sesión). Por qué: lo pidió el editor.
 - 2026-12-09 · GENERAL · Director, todos · Solo el PC con la cuenta de GitHub Wilmer19png hace commit y push al repositorio (se comprueba con `gh api user --jq .login`). Los demás PC trabajan en individual: sus cambios se quedan en local. Por qué: decisión del editor, para que haya una sola fuente de verdad.

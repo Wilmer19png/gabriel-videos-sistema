@@ -30,6 +30,16 @@ _Agente cortador · 2026-12-07 · TOMA-1 (única) · POV = corte mínimo._
 - **Marcadores (15)** (rojo = corte, amarillo = cifra, verde = clave, naranja = CTA): CORTE 1 inicio · gancho «¿Cuál es la mentira más grande del fitness?» · CIFRA cada 3 horas · cardio todos los días · CIFRA 2–3 comidas · CIFRA cardio 1 vez/semana · insulina · cortisol · empresarios/ejecutivos/profesionales · CIFRA alcohol 1 vez/semana · la mejor condición física · CTA 1 · CTA 2 · **GESTO CTA en 0:40:23 de secuencia (origen 0:41,77, f1223)** · CORTE 2 final.
 - Frame de control en 0:40,8: gesto del índice visible, encuadre correcto.
 - Dudas: handle exacto «Gabriel Fernández Real» para el botón (no está en el ADN).
+- **2026-12-09 · Voz limpia (cortador):**
+  - `03_RECURSOS/AUDIO/052_VOZ_LIMPIA_TOMA-1.wav` (Adobe Enhance Speech, 48 kHz 24 bits estéreo, 43,93 s) importada en el bin `01_REELS/052_MENTIRA-MAS-GRANDE-FITNESS/03_AUDIO`. Sincronía comprobada por correlación con el audio de la toma: desfase 0 ms.
+  - **A1 = voz limpia**, mismo tramo de origen 1,000 → 43,000 s, en 0:00–0:42:00 de secuencia. **A2 = audio original de la toma, mismo tramo, pista silenciada** (no se borró; queda desvinculado del vídeo). V1 sin cambios.
+  - Ganancias recalculadas sobre la voz limpia (picos estéreo por frase a −4,5 dB; Enhance ya iguala bastante las dos voces). Desde origen → dB: 0 → +1,9 · 4,533 → +6,0 · 9,7 → +0,4 · 11,867 → +1,2 · 21,933 → +3,5 · 32,267 → 0,0 · 34,767 → +6,8 · 36,1 → +7,9 · 39,633 → −0,4. 17 claves, rampas de 2 fotogramas en los valles (la voz limpia baja a −76/−87 dB entre frases: sin ruido de fondo en los empalmes).
+    - «Simplemente…» (+6,8): el arranque de la frase (34,83–34,93) no está alineado por Whisper y es su pico real; se calculó con él.
+    - Entre «metodología.» y «Sigue mi página…» hay una palabra sin alinear en 40,17–40,47 a nivel de la frase final; la frontera se deja en el silencio de 39,633.
+  - Limitador forzado en A1 sin cambios (−3 dB, valor 0,97). Compensación 0 dB.
+  - **Verificado en render** (WAV de control, no export de entrega): las 9 frases en −4,5 dB salvo «Simplemente sigue mi página, brother.» en −5,4; pico global −4,5 dB; −18,5 LUFS integrado (el nivel final a −14 LUFS lo pone After con el compresor).
+  - Repaso del corte con la voz limpia: no hay muletillas («eh», «este»…) ni equivocaciones en la toma. Lo único recortable por ritmo son las pausas de 1,66 s (0:20,3) y 1,58 s (0:39,5) y el «Gabriel, Gabriel»; **siguen dentro**: CORRECCIONES (2026-12-07 · POV · cortador), en POV no se recorta el ritmo. **Confirmado por el Director el 2026-12-09** (su «ritmo ágil» no aplicaba; no hay regla nueva).
+  - B-roll: pendiente de la lista revisada del 03 · B-ROLL. Nada exportado desde Premiere.
 ## B-roll
 - 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/052_POV_MENTIRA-MAS-GRANDE-FITNESS/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-1).
 - 14 gráficos encima, sin sólidos: lista tachada "comer cada 3 h / cardio diario" (X en «forma») → check-list "2–3 comidas / cardio largo 1×/semana" → gráfica de línea insulina + picos de cortisol → chips "empresarios · ejecutivos · profesionales" → tarjeta de perfil IG → **CTA "Seguir @gabrielfernandezreal" encima del índice levantado (0:41:18–0:43:15, clic en 0:41:23; botón en x≈30 %, y≈23 %, sin tapar la cara)**.

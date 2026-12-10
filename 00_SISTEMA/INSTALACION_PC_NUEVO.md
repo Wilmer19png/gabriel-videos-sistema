@@ -107,7 +107,7 @@ Marca cada uno en la app de Claude (Ajustes → Conectores) o en el terminal (`c
 |---|---|---|---|---|
 | ☐ | **MCP premiere-pro** | Sí | Corte, B-roll, marcadores, Dynamic Link | Con Premiere abierto: «verifica la conexión con Premiere» |
 | ☐ | **MCP aftereffects** | Sí | Motion, subtítulos, render de frames, export | Con AE abierto: «dime la versión de After» |
-| ☐ | **Navegador integrado** de Claude | Sí | Frame.io, Pinterest, Yarn, Higgsfield web | Abrir una página desde el chat |
+| ☐ | **Navegador integrado** de Claude | Sí | Frame.io, Pinterest, PlayPhrase.me, Yarn, Higgsfield web | Abrir una página desde el chat |
 | ☐ | **Artefactos** (claude-artifacts) | Sí | Guía visual de diagramación y hojas para el editor | Ya viene con la app |
 | ☐ | **Higgsfield** (conector + skills) | Sí | Iconos con fondo verde y B-roll de IA (los iconos se generan en la web, modo unlimited) | «lista mis generaciones de Higgsfield» |
 | ☐ | **Claude in Chrome** (extensión) | Opcional | Usar tus sesiones de Chrome (Pinterest, Drive) | Extensión instalada y conectada |

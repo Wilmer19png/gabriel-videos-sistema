@@ -28,7 +28,7 @@ Copia (no muevas) los clips elegidos a `03_RECURSOS/BROLL/`. Actualiza la ficha 
 
 ## B-roll de películas (editor, 2026-12-07)
 - **Qué se busca:** escenas de películas FAMOSAS de Hollywood, con actores reconocibles, que transmitan la emoción de la frase. Nada de stock anónimo.
-- **Dónde:** **Yarn (getyarn.io)** para clips de películas de mejor calidad, buscando por la frase o la acción en inglés (el editor autoriza descargar de ahí). Valen los clips **horizontales**: se reencuadran al 9:16 o van en franja, según `REF_059_FRANJA_Y_BROLL.md`. Luego Pinterest, con «broll men movie» + tema en inglés. ClipCafe y los buscadores de escenas, de respaldo.
+- **Dónde:** **PlayPhrase.me** (elegido por el editor; descargas autorizadas), buscando por la frase o la acción en inglés. Si un clip sale con poca calidad, se busca esa escena en mejor calidad o se hace con IA (Higgsfield). **Yarn (getyarn.io)**, cuando Cloudflare lo deja pasar (desde el navegador integrado se bloquea), para clips de películas de mejor calidad, buscando por la frase o la acción en inglés (el editor autoriza descargar de ahí). Valen los clips **horizontales**: se reencuadran al 9:16 o van en franja, según `REF_059_FRANJA_Y_BROLL.md`. Luego Pinterest, con «broll men movie» + tema en inglés. ClipCafe y los buscadores de escenas, de respaldo.
 - **Formato:** clips de video, no frames fijos, en buena calidad (HD o más, sin marca de agua) y en VERTICAL si se puede, para no hacer zoom.
 - **Entrega:** opciones con película, actor, enlace, captura, vertical sí/no y calidad. No se descarga nada hasta que el editor elige.
 - **B-roll propio:** solo Gabriel o algo suyo y masculino. Antes de proponer un clip, mirar de quién es cada mano (056, P2 rechazada).
