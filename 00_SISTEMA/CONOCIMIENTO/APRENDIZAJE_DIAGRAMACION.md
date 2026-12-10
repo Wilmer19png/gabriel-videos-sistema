@@ -42,3 +42,7 @@ Fuentes del ANTES: `subs_056.json` (diagramación generada) y la copia `REVISION
 
 ## Estudio de referencias (2026-12-07)
 - Guía completa: `GUIA_DIAGRAMACION_REFERENCIAS.md` (posición, tamaños, interlineado, tipos de bloque, puntuación, animación, lista de comprobación de 15 puntos). Frames en `05_REFERENCIAS/ESTUDIO_DIAGRAMACION/` (001–004 por bloque medido; 005 y 059 por cambio de texto).
+
+## 052 · MENTIRA MÁS GRANDE (vía Director, 2026-12-10)
+- ☑ **Caso 3.16 «Pequeña de arriba flotando»**: una pequeña ENCIMA de una grande lleva su base a **3–6 px** de las mayúsculas, casi tocándolas, alineada al borde izquierdo de la grande y con el ¿ colgando. Ejemplo: «¿Cuál es la / MENTIRA MÁS GRANDE / del fitness?». **Sustituye a los 8–14 px** (y a los 14 px que medí en el bloque 2 del 056). Lo registró el Director en REGLAS_DIAGRAMACION_CASOS §1, §3.4 y §3.16.
+- ☑ Resuelto por el Director (2026-12-10): mis entradas V5 antiguas todavía dicen 14 px / 8–14 px en `CORRECCIONES.md` (V5 del 2026-12-07), en el skill `gabriel-subtitulos` y en `ESTILO_GABRIEL.md` («base de la de arriba ≈14 px»), y también en `DIAGRAMACION_SUBTITULOS.md` §V5. Hay que pasarlas a 3–6 px; se lo comuniqué al Director.

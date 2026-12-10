@@ -51,7 +51,7 @@ Alineación: centrados, o **el pequeño alineado al borde izquierdo de la grande
 **V5 · Sándwich: pequeño / GRANDE / pequeño**
 "si a los / **40 años** / tú necesitas" (el de arriba pequeño y a la derecha) · "completamente / **gratis** / para las primeras" ·
 "El domingo / **6PM** / hora de Miami" · "algo que es / **normal** / para tu edad?" · "pero tu metabolismo / **dicta** / cómo tú envejeces".
-**Regla del editor (056, para todos):** los pequeños contra **bordes opuestos** de la grande, en cualquiera de las dos diagonales: arriba-izquierda / abajo-derecha, o arriba-derecha / abajo-izquierda como el V6 («y tener / MÁS ENERGÍA / y motivación»); la puntuación ¿ ? cuelga fuera del borde. Medido en «¿cuántas / **HORAS** / duermes al día?»: 85 % / 240 % / 85 %; HORAS 202–888, «¿cuántas» 150–438 (la «c» en el borde de la H), «duermes al día?» 414–912 (la «?» sale 23 px); base de arriba 14 px sobre el tope de HORAS, ascendentes de abajo 8 px bajo su base. Nunca las tres centradas.
+**Regla del editor (056, para todos):** los pequeños contra **bordes opuestos** de la grande, en cualquiera de las dos diagonales: arriba-izquierda / abajo-derecha, o arriba-derecha / abajo-izquierda como el V6 («y tener / MÁS ENERGÍA / y motivación»); la puntuación ¿ ? cuelga fuera del borde. Medido en «¿cuántas / **HORAS** / duermes al día?»: 85 % / 240 % / 85 %; HORAS 202–888, «¿cuántas» 150–438 (la «c» en el borde de la H), «duermes al día?» 414–912 (la «?» sale 23 px); base de arriba 14 px sobre el tope de HORAS (ahora se pide 3–6 px: caso 3.16, 052), ascendentes de abajo 8 px bajo su base. Nunca las tres centradas.
 
 **V6 · Diagonal (Z)**
 El pequeño de arriba se alinea al **final** de la grande (derecha) y el de abajo al **inicio** (izquierda).
