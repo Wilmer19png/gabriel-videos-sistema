@@ -28,7 +28,16 @@ Copia (no muevas) los clips elegidos a `03_RECURSOS/BROLL/`. Actualiza la ficha 
 
 ## B-roll de películas (editor, 2026-12-07)
 - **Qué se busca:** escenas de películas FAMOSAS de Hollywood, con actores reconocibles, que transmitan la emoción de la frase. Nada de stock anónimo.
-- **Dónde:** **PlayPhrase.me** (elegido por el editor; descargas autorizadas), buscando por la frase o la acción en inglés. Si un clip sale con poca calidad, se busca esa escena en mejor calidad o se hace con IA (Higgsfield). **Yarn (getyarn.io)**, cuando Cloudflare lo deja pasar (desde el navegador integrado se bloquea), para clips de películas de mejor calidad, buscando por la frase o la acción en inglés (el editor autoriza descargar de ahí). Valen los clips **horizontales**: se reencuadran al 9:16 o van en franja, según `REF_059_FRANJA_Y_BROLL.md`. Luego Pinterest, con «broll men movie» + tema en inglés. ClipCafe y los buscadores de escenas, de respaldo.
+- **Dónde (banco de fuentes, en este orden):** se va de la que da más calidad a la más segura. Si una no funciona (bloqueo, sesión cerrada, no aparece la escena o la calidad es baja), se pasa a la siguiente, y así con cada inserción. Se busca por la frase o la acción en inglés. El editor autoriza las descargas de B-roll en estas fuentes.
+  1. **Yarn** (getyarn.io): clips HD. En el navegador integrado suele frenarlo Cloudflare.
+  2. **ClipCafe** (clip.cafe): clips HD por frase.
+  3. **FilmGrab** (film-grab.com): fotogramas fijos HD; en After se animan con un zoom o movimiento lento.
+  4. **PlayPhrase.me**: clips cortos, de menos calidad.
+  5. **Pinterest**: «broll men movie» + tema; necesita la sesión del editor.
+  6. **IA con Higgsfield**: siempre funciona, para la acción concreta (como «durmiendo» en el 056).
+  - ShotDeck es de pago: solo si el editor tiene cuenta.
+  - Valen los clips horizontales: se reencuadran al 9:16 o van en franja (REF_059).
+  - En la lista se apunta de qué fuente salió cada clip.
 - **Formato:** clips de video, no frames fijos, en buena calidad (HD o más, sin marca de agua) y en VERTICAL si se puede, para no hacer zoom.
 - **Entrega:** opciones con película, actor, enlace, captura, vertical sí/no y calidad. No se descarga nada hasta que el editor elige.
 - **B-roll propio:** solo Gabriel o algo suyo y masculino. Antes de proponer un clip, mirar de quién es cada mano (056, P2 rechazada).
