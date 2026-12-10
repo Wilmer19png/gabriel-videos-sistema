@@ -46,6 +46,18 @@ _Agente cortador · 2026-12-07 · TOMA-2 · POV = corte mínimo._
   - **Tiempos de la secuencia:** `02_TRANSCRIPCION/053_TIEMPOS_SECUENCIA.md` (cada frase con su entrada y salida en segundos y en TC de la secuencia).
   - Proyecto guardado. No se exportó nada desde Premiere. B-roll pendiente del plan del 03.
 ## B-roll
+- **2026-12-10 · Sólidos de B1 y B2 sustituidos (cortador):** el Director descargó los clips y se usan los tramos del 03. Solo vídeo, etiqueta verde, marcadores renombrados a «B-ROLL B1/B2».
+  - **B1 · 0:07:22–0:09:03:** Pulp Fiction de 24,1 a 25,5 s. El clip tiene bandas negras (imagen útil de 1920×816), así que va a escala 235,29 y x 1411, con Jackson y la hamburguesa en el centro.
+  - **B2 · 0:19:22–0:21:09:** Rocky II de **9,33 a 10,90 s**, no de 9,4 a 11,0: en 10,927 hay un corte a un plano de Adrian. Escala 184,62 y x 1168, centrado en Rocky; del cinturón solo se ve un trozo al principio.
+  - **Comprobado:** fotograma de B1 en Premiere; B2 simulado con ffmpeg con la misma escala y posición. El audio no cambia. Proyecto guardado (00:55), nada exportado.
+  - **Premiere se colgó** al exportar más fotogramas de control, después del guardado. Hay que cerrarlo y reabrirlo.
+- **2026-12-10 · B-roll en V2 (cortador, plan del 03):**
+  - Sólido de marcador `00_FALTA_solido_1080x1920.png` (magenta, en `03_RECURSOS/BROLL`), etiqueta mandarina, marcador rojo:
+    - B1 · 0:07:22–0:09:03 (f232–273): «FALTA B1 · Pulp Fiction, Jackson muerde la hamburguesa». En ClipCafe, sin descargar: espera el OK del editor.
+    - B2 · 0:19:22–0:21:09 (f592–639): «FALTA B2 · Rocky II, Yo Adrian I did it». Mismo caso.
+  - Clip real, etiqueta verde, marcador cian:
+    - B3 · 0:33:19–0:34:24 (f1009–1044): `IMG_3947.MOV` 1,0–2,2 s, subclip solo vídeo `B3_053_GABRIEL_parrilla_1.0-2.2s`, escala 100. El clip es vertical rotado: llena 1080×1920 sin bordes, comprobado con fotograma.
+  - El audio no cambia (A1 voz limpia, A2 original silenciado). Guardado, nada exportado.
 - 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/053_POV_PAREJA-COMIDA-CHATARRA/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-2).
 - 12 gráficos encima, sin sólidos: baldosa comida chatarra → check-list "liderar mejor / más consistente" → barra versus TÚ ⟷ ELLA (gana TÚ) → nodos TÚ → ELLA → tarjeta tachada "esperar a que ella cambie" → lista "1 arreglas la tuya / 2 la lideras" → balanza que se inclina en «dispareja» y se equilibra en «inspirar».
 - B-roll: 1 ventana glass con Gabriel sin camiseta en la parrilla (`03_BROLLS/NUTRICION-Y-COMIDAS/PREPARANDO-COMIDA/IMG_3947.MOV`) en "abdomen marcado". La toma no se corta.
@@ -95,3 +107,4 @@ _Agente cortador · 2026-12-07 · TOMA-2 · POV = corte mínimo._
 ## Correcciones
 - 2026-12-07 · Dynamic Link: la v1 se hizo en un .aep suelto (reconstruye el corte en After). Regla nueva: pasar la comp FINAL a Premiere por Dynamic Link (`NNN_SLUG_v1`). Pendiente de convertir.
 - 2026-12-07 · Aplicada la regla «alargar la de arriba y apilar el remate» en las ★ que caben (ver `02_PRODUCCION/CANDIDATAS_APILAR_052-056.md`).
+- 2026-12-10 · curador-broll · **B1 y B2 descargados** con el OK del editor: Pulp Fiction (24,1–25,5 s) y Rocky II (9,4–11,0 s), en `03_RECURSOS/BROLL/`. Ya no FALTA nada de B-roll en el 053.

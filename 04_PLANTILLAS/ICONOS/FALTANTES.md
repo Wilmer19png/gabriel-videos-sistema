@@ -47,6 +47,21 @@ Estilo: icono 3D glossy, un solo objeto centrado, sin texto, sin logos ni marcas
 - 19–23 son **glifos negros sólidos** (círculo blanco + icono negro, según `REF_005_HORIZONTE_PASOS.md`).
   Su `_alfa` es negro puro con el borde suavizado: se pone directo en el círculo blanco o en la baldosa glass blanca.
 
+## Extra del 052 (2026-12-10)
+
+| Icono | Uso | Estado | Archivos |
+|---|---|---|---|
+| **Ejecutivo** (hombre con traje y corbata; para no repetir el maletín) | 052 | ✔ | `24_ejecutivo_icono_alfa.png` (tono claro) |
+
+- Variantes del ejecutivo: `24_ejecutivo_icono_alfa_tono-medio.png` y `24_ejecutivo_icono_alfa_amarillo.png`.
+- No es de Higgsfield, porque no había sesión iniciada. Es el emoji **Microsoft Fluent Emoji 3D «Man office worker»**:
+  - licencia MIT, uso comercial permitido;
+  - fuente: github.com/microsoft/fluentui-emoji;
+  - mismo estilo 3D brillante que los emojis de Apple.
+- Viene ya con fondo transparente, así que no tiene `_verde`.
+- **Mide 256×256 px:** vale para la baldosa glass a ~150 px; no escalarlo mucho más.
+- **No usar emojis de Apple:** tienen derechos de Apple.
+
 ## Cómo se quita el verde (por si hay que repetir)
 Scripts en Python + numpy + PIL (ejecutar con `python -I`):
 - **Objetos de color** (`croma.py`):

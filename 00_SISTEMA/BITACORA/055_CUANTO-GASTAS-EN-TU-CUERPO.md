@@ -71,6 +71,10 @@ _Agente cortador · 2026-12-07 · TOMA-2 · POV = corte mínimo (no se tocaron s
   - **Tiempos de la secuencia:** `02_TRANSCRIPCION/055_TIEMPOS_SECUENCIA.md`.
   - Proyecto guardado. Nada exportado. B-roll pendiente del plan del 03.
 ## B-roll
+- **2026-12-10 · V2 en Premiere PENDIENTE (cortador):** Premiere se colgó (00:56, después de guardar el 053) y esta noche no se reabre. Según el Director, el 04 coloca el B-roll del 055 directamente en After con el plan del 03. **Mañana hay que sincronizar V2 en Premiere** (`055_CUANTO-GASTAS-EN-TU-CUERPO_CORTES`), con etiqueta verde y marcador cian. Notas del cortador para quien lo coloque:
+  - **B1 · 10,10–11,36 (0:10:03–0:11:11):** `C3408.mp4` de 2,0 a 3,3 s. Es 4K rotado: escala 50 en 1080×1920, igual que en el 054. Está algo oscuro.
+  - **B2 · 27,09–28,66 (0:27:03–0:28:20):** Doctor Strange. **Ojo: el clip cambia de plano a los 0,46 s.** De 0,00 a 0,46 sale otro cirujano con una mano desenfocada en primer plano. Recomendación: usar **de 0,50 a 2,07 s**, que dura lo mismo (1,57 s), es solo Cumberbatch y no pasa del límite de 2,4 s. El clip mide 1920×804: escala ≈238,8 y x ≈253 para centrar la cara (en After, ancla y posición equivalentes).
+  - **B3 · 42,16–43,83 (0:42:05–0:43:25):** `IMG_6553.MOV` de 4,8 a 6,5 s. Es 4K vertical rotado: escala 50, llena el cuadro (Gabriel con la barra, comprobado con fotogramas).
 - 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/055_POV_CUANTO-GASTAS-EN-TU-CUERPO/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-2 y, desde 0:39,53, también tras quitar 0:37,78–0:39,53).
 - 12 gráficos encima, sobre la piscina a la derecha de Gabriel: contador $2,000/mes → 4 baldosas (análisis, gimnasio, mentoría, terapias) → barras comparativas Tú $2,000/mes · Mounjaro $5,000–6,000 cada 3 meses · Cirugía $10,000–15,000 → X en «nada» → check-list del método (metabolismo reprogramado, balance hormonal, envejecer con calidad, la base: entrenamiento + alimentación) → maletín "vida caótica de empresario" → etiqueta de precio con "?".
 - B-roll: ninguno por defecto (opcional caminadora `03_BROLLS/ENTRENAMIENTO/CARDIO/CAMINADORA/C3413 (2).mov` en "cuidar mi base").
@@ -140,3 +144,4 @@ _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de c
 ## Correcciones
 - 2026-12-07 · Dynamic Link: la v1 se hizo en un .aep suelto (reconstruye el corte en After). Regla nueva: pasar la comp FINAL a Premiere por Dynamic Link (`NNN_SLUG_v1`). Pendiente de convertir.
 - 2026-12-07 · Aplicada la regla «alargar la de arriba y apilar el remate» en las ★ que caben (ver `02_PRODUCCION/CANDIDATAS_APILAR_052-056.md`).
+- 2026-12-10 · curador-broll · **B2 resuelto:** Doctor Strange (2016), Cumberbatch en el quirófano (`03_RECURSOS/BROLL/02_cirugia_DOCTOR-STRANGE-2016_…_CLIPCAFE.mp4`, 0,50–2,07 s). *Face/Off* descartada. Ya no FALTA nada de B-roll en el 055.

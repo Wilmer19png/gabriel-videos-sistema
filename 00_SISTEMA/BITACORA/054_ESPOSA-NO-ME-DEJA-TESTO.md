@@ -41,6 +41,14 @@ _Agente cortador · 2026-12-07 · **solo TOMA-2** (sin mezcla con la T1) · POV 
   - **Tiempos de la secuencia:** `02_TRANSCRIPCION/054_TIEMPOS_SECUENCIA.md`.
   - Proyecto guardado. Nada exportado. B-roll pendiente del 03.
 ## B-roll
+- **2026-12-10 · B-roll en V2 (cortador, plan del 03):**
+  - Sólido de marcador `00_FALTA_solido_1080x1920.png` (magenta, en `03_RECURSOS/BROLL`), etiqueta mandarina, marcador rojo:
+    - B1 · 0:12:02–0:13:19 (f362–409): «FALTA B1 · película: su mujer le dice no y él reacciona resignado». No se encontró.
+  - Clips reales, etiqueta verde, marcador cian, todos como subclip solo vídeo. Los tres llenan 9:16, comprobado con fotogramas:
+    - B2 · 0:27:05–0:28:09 (f815–848): `C3408.mp4` 2,0–3,1 s, 4K rotado → escala 50. Algo oscuro: subir en After.
+    - B3 · 0:41:06–0:43:12 (f1236–1302): Spider-Man 2 15,0–17,2 s, 720×1280 → escala 150.
+    - B4 · 0:57:20–0:59:07 (f1730–1777): Wolf of Wall Street 13,0–14,6 s, 2592×1080 → escala 177,78, posición x 800: la ventana 9:16 sigue la cara de DiCaprio en todo el tramo.
+  - El audio no cambia (A1 voz limpia, A2 original silenciado). Guardado, nada exportado.
 - 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/054_POV_ESPOSA-NO-ME-DEJA-TESTO/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-2).
 - 15 filas, plano cercano → gráficos sobre el pecho/vientre (camiseta negra) y laterales: burbuja de chat con la pregunta → medidor glass de testo que cae a BAJA → tarjeta tachada "Ponte testosterona" (sin jeringa) → lista 1 análisis de sangre / 2 arreglar tu base / 3 amplificador (opcional, salvo hipogonadismo confirmado) → gráfica testo y confianza cayendo → burbuja "escribiendo…" que se borra ("no te lo dice") → nodos inseguridad ⟵ testo baja → medidor sube a ÓPTIMA → check-list decisiones / confianza / arriesgado.
 - B-roll: **ninguno** (plano cercano y gestual; el clip IA de laboratorio lleva logo RX). Descartadas las sugerencias de stock de la transcripción (cortarían la toma).

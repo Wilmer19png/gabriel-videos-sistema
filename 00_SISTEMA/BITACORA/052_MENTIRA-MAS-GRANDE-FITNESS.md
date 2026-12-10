@@ -1,10 +1,10 @@
 # 052 · MENTIRA-MAS-GRANDE-FITNESS
 
 - Tipo: POV (confirmado por el editor 2026-12-07)
-- Semana:
+- Semana: 03 (supuesta, como el 056; export v1)
 - Material: `02_PRODUCCION/052_POV_MENTIRA-MAS-GRANDE-FITNESS/01_BRUTOS/`
   - 052_REEL_MENTIRA-MAS-GRANDE-FITNESS_TOMA-1.MOV
-- Estado: ingesta ☑ · transcripción ☑ · corte ☑ (voz limpia + B-roll v2 en Premiere) · b-roll ☑ (v2) · montaje ☑ (v2 en After, sin exportar) · revisión ☐ · export ☐
+- Estado: ingesta ☑ · transcripción ☑ · corte ☑ (voz limpia + B-roll v2 en Premiere) · b-roll ☑ (v2) · montaje ☑ (v2 en After, sin exportar) · revisión ☑ · export ☑ (v1)
 
 ## Transcripción
 - Archivos: `02_PRODUCCION/052_POV_MENTIRA-MAS-GRANDE-FITNESS/02_TRANSCRIPCION/TOMA-1/` (transcripcion.txt/.json, SUBTITULOS_PALABRA.srt, SUBTITULOS_BLOQUES.srt, texto_subtitulos.txt) · notas: `02_TRANSCRIPCION/notas_transcripcion.md`.
@@ -241,3 +241,49 @@ _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de c
   - «y no te da todos esos» → y 882;
   - «en la mejor» → y 752.
 - Hoja final: `control_v2/052_v2g_control_sheet.png` (16 frames + zoom de los bordes de las 3 franjas + zoom de los banners y el calendario). No se exportó.
+
+## v2h · 2026-12-10 (04 · MOTION) — correcciones del editor vía Director
+- **Perfiles** (`perfiles_052.jsx`): ahora con los iconos de la casa de `04_PLANTILLAS/ICONOS`:
+  - 16_maletin para empresarios y ejecutivos, 12_mentoria para profesionales y 10_avion para viajando;
+  - baldosas glass de 110 px en posición FIJA (y 1179), cada una entra con su palabra;
+  - SFX suave «Pop Sci-Fi Abrir 04» a −18 dB en 22,77.
+- **SFX antiguos a −15 dB:** gancho, X negativo, check positivo, Gatsby glitch y clic del CTA (estaban a −9).
+- **Franjas ajustadas a la frase** (`franja_052.jsx` con `fit:true`, lanzado desde `franja_ajustada_052.jsx`):
+  - ancho = tinta + 20 px por lado; alto = mayúsculas + 6/6, más los descendentes;
+  - las tildes asoman por encima: el mate sube 0,4 × el cuerpo de letra para no cortarlas;
+  - la franja deja de ser 3D, porque el texto es 2D y la cámara la agrandaba ≈5 %;
+  - tamaños: MENTIRA 873×69, picos 833×120, CONDICIÓN 861×83;
+  - las líneas blancas quedan a 3 px del borde (tinta real) y alineadas al borde de la grande.
+- **Diagonal V5** (`diagonal_hacer_052.jsx`): «¿Y qué debería» pequeña (72 %) / **HACER** (172 %, ×2,4) / «entonces?» pequeña.
+  - El ¿ y el ? cuelgan fuera del borde y no hay aire entre las líneas.
+  - Los tiempos palabra a palabra son los mismos: HACER es un duplicado de la 07 con su marcador.
+  - No se encontraron más bloques con una palabra sola en la segunda línea.
+- **Notificaciones** (`notif_calendario_052.jsx`): pila FIJA de 2 alto, con 2 visibles como máximo.
+  - Cada una entra por abajo, sube a la ranura de arriba y la más vieja caduca (opacidad 0 y −40 px en 0,25 s).
+  - Ritmo: 9:00 en 4,0 (comer), 12:00 en 4,27 (cada), 15:00 en 4,5 (3), 18:00 en 4,73 (horas) y Cardio en 6,3.
+  - Al final quedan 18:00 y Cardio, que se agitan, se tachan en 8,37 y salen hacia arriba.
+- La gráfica de cortisol y el calendario siguen fijos (y 1254 / 1165).
+- Hoja: `control_v2/052_v2h_control_sheet_full.png` (16 frames + zoom de franjas, HACER, notificaciones/calendario y perfiles). No se exportó.
+- v2h (2.ª parte, órdenes del Director):
+  - Las 4 líneas blancas de las franjas vuelven a su `[pre_franja]` original. Distancias medidas a la franja ajustada:
+    - «¿Cuál es la»: 18 px por encima;
+    - «del fitness?»: pisa la franja 2 px;
+    - «y no te da todos esos»: 16 px por encima;
+    - «en la mejor»: pisa la franja 16 px.
+  - El SFX positivo pasa a 14,17, cuando se ilumina el S.
+  - Perfiles con 3 iconos distintos (maletín, mentoría y avión), sin repetir.
+  - «viajando» (`viajando_hundido_052.jsx`):
+    - máscara «hundido»: el borde inferior queda 10 px sobre la línea base, con calado de 30 px;
+    - «personas que están» se alinea a su borde izquierdo, con la línea base 5 px sobre los puntos de la i y la j. Con la x-height los puntos chocaban con la línea pequeña.
+
+## Export v1 · 2026-12-10 (04 · MOTION, con OK del Director)
+- Últimos cambios antes de exportar:
+  - perfiles con 4 iconos distintos (maletín «empresarios», 24_ejecutivo «ejecutivos», mentoría «profesionales», avión «viajando»);
+  - calendario con 2 platos por día («comer DOS veces»), platos de 48 px;
+  - líneas blancas de las franjas de nuevo a 3 px del borde, alineadas a la grande.
+- Área de trabajo de 052_MAIN restablecida a 0–42 s: estaba en 4,13–29 y el primer render salió corto.
+- aerender de AE 2026: «Best Settings» + «H.264 – Match Render Settings – 40 Mbps», 1260 frames en 28 s.
+- ffmpeg: vídeo copiado sin recomprimir; audio −1,3 dB → limitador con sobremuestreo ×4 (límite 0,85) → AAC 320, faststart.
+- Archivo: `05_EXPORTS/052_GABRIEL-FERNANDEZ_REEL_SEMANA-03_MENTIRA-MAS-GRANDE-FITNESS_v1.mp4` (semana 03 supuesta, como el 056: la ficha no la tenía).
+- Comprobación (ffprobe + ebur128): 42,00 s · 1080×1920 · 30 fps · H.264 42,6 Mb/s · AAC 320 48 kHz estéreo · **−14,2 LUFS** · **true peak −1,4 dBTP**.
+- Frames del mp4: `05_EXPORTS/PRUEBAS/052_v1_EXPORT_3frames.png` (calendario 14,4 · viajando + perfiles 24,95 · CONDICIÓN FÍSICA 29,85).
