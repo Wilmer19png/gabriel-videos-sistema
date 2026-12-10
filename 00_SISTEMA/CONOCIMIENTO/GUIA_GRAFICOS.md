@@ -29,7 +29,7 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 | Cifras: «1,400 clientes», «45 años», «300–400 mg» | **Contador** | La cifra cuenta al entrar (0 → valor en 0,6–0,8 s) a 180–330 px, con la unidad pequeña pegada (caso 3.7/3.8). Plantilla `PL_CONTADOR_GLASS`. |
 | Horas y horarios: «cada 3 horas», «a las 8», «después de las 2» | **Línea de tiempo / reloj** | Pista horizontal con horas marcadas. Un punto recorre la pista o aparecen las marcas (cada 3 h = 4 marcas con ⏰). «Después de las 2»: la zona posterior se oscurece con 🚫☕. |
 | «eso provoca…», «por eso…», «A sube y B baja» | **Esquema causa → efecto** | 2–3 baldosas glass con emoji, unidas por flechas finas que se dibujan. Una idea por baldosa, 1–2 palabras. |
-| «picos», «a lo largo del día», «se dispara» | **Gráfica de línea** | Curva blanca con brillo y área suave. Los picos en ámbar, sin rojo ni recuadro (056 cortisol v2). Va en caja con el texto. |
+| «picos», «a lo largo del día», «se dispara» | **Gráfica de línea en tarjeta glass** | SIEMPRE dentro de una tarjeta glass (≈720×380, negro al 28 %): título a 40–44 px, leyenda con puntos de color, líneas guía tenues y curvas de 6–8 px (blanca y ámbar, nunca roja) que se dibujan. Suelta sobre el video «se ve rara» (052). |
 | Objeto o acción concreta: café, dormir, pesas, avión, comida | **Emoji en el hueco del bloque** | Baldosa glass de 120–160 px que rellena el hueco de la línea corta. Entra con la palabra. |
 | Enumeraciones: «primero…, segundo…», 3 hábitos | **Lista con puntos** | Puntos en línea vertical (timeline) + emoji por ítem. Entran uno a uno y el actual brilla (`REF_LISTA_PREGUNTAS_ICONOS.md`). |
 | «mis clientes…» + resultado | **Tarjeta de resultado** | Glass oscura: cifra grande («−18 lb») + línea pequeña («en menos de 4 meses») + foto o nombre si hay. |
@@ -43,7 +43,8 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 - Tarjeta de la lista demasiado grande (960×360) y glass demasiado oscuro (052 v2e): se quedó en ≈720×270 con relleno al 25–30 %.
 - Iconos de línea en vez de emojis de Apple, o círculos sin glass de verdad (056).
 - Imágenes con fondo negro dentro de un gráfico (056, taza de café).
-- Gráfica de cortisol en rojo y con recuadro (056): mejor curva blanca y ámbar.
+- Gráfica de cortisol en rojo (056): las curvas van en blanco y ámbar.
+- Gráfica suelta sobre el video, sin tarjeta (052): «se ve rara»; va dentro de una tarjeta glass, con título, leyenda y líneas guía.
 
 ## 4. Cómo crece esta guía
 - Cada corrección del editor sobre un gráfico se apunta aquí (§3), y si es una forma nueva, como fila del catálogo (§2) y en la guía visual.
