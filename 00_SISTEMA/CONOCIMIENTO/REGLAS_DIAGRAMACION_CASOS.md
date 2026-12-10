@@ -125,6 +125,11 @@ Reglas duras:
 - BIEN: **se ajusta la franja, no el texto.** La franja abraza la frase: ancho = frase + ≈20 px por lado; alto = altura de mayúsculas + ≈6 px arriba y abajo (y lo que pidan las descendentes). Las líneas blancas se quedan en su diagramación de siempre (3–6 px de las mayúsculas) y quedan a ≈2–4 px del borde, sin tocarlo. Las tildes pueden asomar sobre el borde.
 - Se calcula con el rectángulo real de la frase (sourceRect), no a ojo.
 
+**3.18 Palabra suelta en la segunda línea (corrección del editor, 052).** «¿Y qué debería hacer / entonces?».
+- MAL: una línea larga de 4 palabras y la última palabra sola debajo, al mismo tamaño y con aire. No es un bloque, es un párrafo partido.
+- BIEN: la palabra clave en grande y las demás en diagonal V5: «¿Y qué debería / **HACER** / entonces?» (pequeña arriba-izquierda, grande, pequeña abajo-derecha, sin aire).
+- Regla: si al partir queda una palabra sola en una línea, se rediagrama (V5, remate apilado o dos bloques), nunca se deja colgando.
+
 **3.15 Una frase no se repite ni salta de sitio.** Si va como bloque diagramado, no aparece después como subtítulo normal en otra posición.
 
 ## 4. Comprobar antes de entregar
