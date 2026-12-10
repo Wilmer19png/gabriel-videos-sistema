@@ -7,6 +7,7 @@ Formato:
 `- AAAA-MM-DD · [reel o GENERAL] · [agente/skill] · REGLA en una línea — por qué.`
 
 ## Reglas
+- 2026-12-10 · 052 · montajista-motion · Notificaciones o listas que se acumulan: máximo 2 visibles. La de arriba «caduca» (se desvanece y sube) cuando entra la nueva, dentro de una zona fija, para no llenar la pantalla. Corrección del editor.
 - 2026-12-10 · 052 · montajista-motion, gabriel-subtitulos · Nunca una palabra sola colgando en la segunda línea («¿Y qué debería hacer / entonces?»): se rediagrama en V5 con la palabra clave grande («¿Y qué debería / HACER / entonces?»), en remate apilado o en dos bloques. Caso 3.18. Corrección del editor.
 - 2026-12-10 · 052 · montajista-motion, gabriel-subtitulos · FRANJA AJUSTADA A LA FRASE: se ajusta la franja, nunca se mueven las letras blancas para hacerle sitio. Ancho = frase + ≈20 px por lado; alto = mayúsculas + ≈6 px arriba y abajo. Las líneas blancas conservan su diagramación (3–6 px) y quedan a ≈2–4 px del borde, sin tocarlo. Anula el «separar 10–25 px las líneas vecinas» del 056 y el «subir la pequeña» del caso 3.17. Corrección del editor («en la mejor / CONDICIÓN FÍSICA»).
 - 2026-12-10 · GENERAL · montajista-motion · Las animaciones y gráficos NO suben ni bajan porque aparezca o cambie el texto: van en UN solo lugar todo el tiempo que duran. Solo se mueven si de verdad no hay otra opción. Lo repitió el editor.

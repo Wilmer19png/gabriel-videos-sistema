@@ -218,3 +218,26 @@ _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de c
 - **Perfiles**: el script está listo (`perfiles_052.jsx`), pero solo existe la baldosa ✈️. **Faltan los PNG de 👨‍💼, 💼 y 👔**: la descarga espera la aprobación del editor. El SFX suave de la primera baldosa va cuando estén.
 - Corregido: al emparentar a un null escalado, After compensa la escala de los hijos. Los scripts los devuelven a 100.
 - Hoja: `04_PROYECTOS/AE/control_v2/052_v2g_control_sheet.png`. No se exportó.
+
+## v2g-b · 2026-12-10 (04 · MOTION) — antes/después rehecho y franjas medidas desde el borde
+- **Posición FIJA** en los gráficos de varios bloques: el antes/después y el calendario arrancan en y 1015, 28 px bajo el subtítulo más bajo del tramo (≈987). La tarjeta de cortisol queda fija en y 1254, sin claves de posición.
+- **ANTES · notificaciones** (`notif_calendario_052.jsx`):
+  - 5 banners glass de 700×110 (negro 28 %, desenfoque, borde de luz):
+    - «Alarma · 9:00 / 12:00 / 15:00 / 18:00 — Comer» entran en 4,0, 4,27, 4,5 y 4,73;
+    - «Recordatorio — Cardio · todos los días» entra en 6,3;
+  - texto: app a 28 px en gris, título a 38 px en blanco y «ahora» en gris;
+  - cada banner cae 70 px con un rebote suave y se apila (separación de 12 px);
+  - en 8,37 se agitan, se tachan en rojo #FF3B30 con trim y salen subiendo 90 px con un fundido de 8,78 a 9,4;
+  - SFX: tono de notificación a −24 dB en 4,0 y 6,3.
+- **DESPUÉS · calendario** (10,65–15,4):
+  - tarjeta glass de 720×300, «Tu semana» a 40 px, columnas L–D a 30 px;
+  - huecos para 2–3 comidas por día; los 🍽 se llenan de golpe con un pop en 11,27 («dos veces»);
+  - en 14,17 («una vez a la semana») el S se ilumina en azul, con 🏃, check y el resto atenuado al 55 %;
+  - entra y sale con escala y fundido.
+- Apagadas sin borrar: las 21 capas de «GFX · 01 lista antes-despues» (la tarjeta anterior).
+- **Franjas:** la tinta real de la línea pequeña (sourceRect, con descendentes y ascendentes) queda a 5 px del borde de la franja (`franja_vecinas_052.jsx`):
+  - «¿Cuál es la» → y 772;
+  - «del fitness?» → y 949;
+  - «y no te da todos esos» → y 882;
+  - «en la mejor» → y 752.
+- Hoja final: `control_v2/052_v2g_control_sheet.png` (16 frames + zoom de los bordes de las 3 franjas + zoom de los banners y el calendario). No se exportó.

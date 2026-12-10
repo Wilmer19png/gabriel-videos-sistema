@@ -36,6 +36,13 @@ _Agente cortador · 2026-12-07 · **solo TOMA-2** (sin mezcla con la T1) · POV 
 - B-roll: **ninguno** (plano cercano y gestual; el clip IA de laboratorio lleva logo RX). Descartadas las sugerencias de stock de la transcripción (cortarían la toma).
 - Subtítulos especiales: V5 "TESTO" (gancho), V3 "PRINCIPAL RAZÓN", V12 "OPTIMIZADA", V5 "CUESTIONANDO".
 - Iconos que faltan: tubo de sangre, mancuerna, plato. Nada de jeringas ni dosis. Sin CTA. SFX: aguja a BAJA y a ÓPTIMA.
+- 2026-12-10 · curador-broll (03) · **Plan v2** con las reglas del 10-12, en `03_RECURSOS/PLAN_GRAFICOS_BROLL.md` § «v2». Tiempos de la TOMA-2 (comp = origen − 1,167).
+  - **B-roll:** B1 FALTA (13,24 «tu esposa te dijo que no»), B2 propio, Gabriel con mancuernas (28,33 «arreglar tu base», `C3408.mp4`), B3 *Spider-Man 2*, mirada perdida (42,37 «inseguro») y B4 *Wolf of Wall Street*, DiCaprio señalando (58,84 «mejores decisiones»).
+  - **Gráficos:** G1–G10: chat, medidor BAJA → ÓPTIMA, ANTES → DESPUÉS, 🔊, 🩺, gráfica en tarjeta glass, «escribiendo…», causa → efecto, 🚀.
+  - **Franjas:** TESTO / AMPLIFICADOR / CUESTIONANDO.
+  - **Música:** 03 Ethereal.
+- **B-roll que FALTA (este reel no se exporta sin él):** B1, a los 13,24 de la toma (1,5 s): película con actor reconocido en la que su mujer le dice «no» y él reacciona resignado. No se encontró en ClipCafe por frase. Mientras tanto, el 04 pone un sólido con un marcador. Alternativa: IA (Higgsfield).
+- Aviso: `ENTRENAMIENTO/EJERCICIOS-GENERALES/IMG_9260.MOV` es una mujer, no Gabriel. No usarlo.
 ## Montaje y motion
 - 2026-12-07 · montajista-motion · **v1** en `04_PROYECTOS/AE/054_ESPOSA-NO-ME-DEJA-TESTO_v1.aep`, comp `054_MAIN` (1080×1920, 30 fps, 67,9 s). Solo TOMA-2, un tramo: origen 1,167–69,067 → comp 0 (comp = origen − 1,167). Sin render ni export.
 - Scripts en `04_PROYECTOS/AE/scripts/`: `subs_054.py` (→ `subs_054.json`), `graficos_054.jsx`, `montar_054.jsx` (en After: `NUEVO_054 = true` crea el proyecto, `false` rehace SUB/GFX/SFX/CAM).

@@ -30,12 +30,36 @@ _Agente cortador · 2026-12-07 · TOMA-2 · POV = corte mínimo._
 - **Verificado en render:** todas las frases (incluido el tramo completo de «Ahí hay») con pico en −4,5 dB.
 - **Marcadores (14):** CORTE 1 · mi pareja no me deja · comida chatarra · la culpa es tuya · liderar mejor · más consistente · pequeña pelea · tienes que ganar tú · arreglas la tuya y la lideras · **CIFRA «de aquí a tres meses» (ADN: no destacar el plazo)** · abdomen marcado · la pareja está dispareja · la vas a inspirar · CORTE 2.
 - Frame de control: encuadre vertical correcto.
+- **2026-12-10 · Corte con voz limpia (cortador):**
+  - **Voz limpia:** `03_RECURSOS/AUDIO/053_VOZ_LIMPIA_TOMA-2.wav` (limpieza local con ffmpeg) llegaba **25 ms tarde** respecto a la toma (medido por correlación; igual en las 6 voces limpias de 053–055). Se creó la copia alineada `053_VOZ_LIMPIA_TOMA-2_SINC.wav` (recortados 25 ms al principio, misma duración) y es la que se usa. El original no se tocó.
+  - **Pistas:** A1 lleva la voz limpia del mismo tramo de origen, 0,700 → 40,967 s (f21–1229). A2 lleva el audio original de la toma, en una pista silenciada y sin borrar. V1 no cambia y V2 está vacía.
+  - **Comprobado en render:** sincronía de 0,00 ms con la toma.
+  - **El corte no cambia** (1208 f = 40,267 s, un solo tramo de la TOMA-2):
+    - CORRECCIONES manda: «con TOMA-2 se usa siempre la TOMA-2, sin mezclar» y «en los POV no se recortan silencios ni pausas».
+    - Con la voz limpia tampoco hay errores, tomas repetidas ni silencios fuera de lo natural. La pausa más larga es la de 0,65 s de «Ahí hay… una pequeña pelea».
+    - La TOMA-1 no aporta ninguna frase mejor: acaba con una frase rota.
+  - **Ganancias recalculadas sobre la voz limpia** (picos estéreo por frase a −4,5 dB; la limpieza ya iguala casi las dos voces):
+    - Desde origen → dB: 0 → −0,2 · 5,333 → +6,7 · 6,0 → −1,2 · 10,7 → +1,5 · 11,433 → −1,8 · 13,133 → +2,4 · 16,1 → +0,8 · 17,4 → −0,7 · 19,9 → −0,5 · 24,2 → −0,3 · 27,833 → +1,5 · 31,133 → −2,9 · 38,333 → −1,8.
+    - 25 claves. La frontera de 27,833 es el valle de un fotograma entre «tuya.» y «Tú arreglas».
+    - El limitador forzado de A1 sigue en −3 dB (0,97). Compensación 0.
+  - **Render de control** (WAV, no es la entrega): las 13 frases en −4,5 dB, incluido el «hay» que Whisper no alinea. Pico global −4,5 dB, −18,1 LUFS.
+  - **Tiempos de la secuencia:** `02_TRANSCRIPCION/053_TIEMPOS_SECUENCIA.md` (cada frase con su entrada y salida en segundos y en TC de la secuencia).
+  - Proyecto guardado. No se exportó nada desde Premiere. B-roll pendiente del plan del 03.
 ## B-roll
 - 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/053_POV_PAREJA-COMIDA-CHATARRA/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-2).
 - 12 gráficos encima, sin sólidos: baldosa comida chatarra → check-list "liderar mejor / más consistente" → barra versus TÚ ⟷ ELLA (gana TÚ) → nodos TÚ → ELLA → tarjeta tachada "esperar a que ella cambie" → lista "1 arreglas la tuya / 2 la lideras" → balanza que se inclina en «dispareja» y se equilibra en «inspirar».
 - B-roll: 1 ventana glass con Gabriel sin camiseta en la parrilla (`03_BROLLS/NUTRICION-Y-COMIDAS/PREPARANDO-COMIDA/IMG_3947.MOV`) en "abdomen marcado". La toma no se corta.
 - Subtítulos especiales: V5 "MI PAREJA", V12 "TUYA" (detrás de Gabriel), V3 "ABDOMEN MARCADO", V3 "DISPAREJA". **"De aquí a tres meses" en V1 normal, sin cifra ni contador.**
 - Icono que falta: hamburguesa/comida chatarra. Sin CTA (no inventar). SFX: «tuya», «ganar tú», «dispareja».
+- 2026-12-10 · curador-broll (03) · **Plan v2** con las reglas del 10-12, en `03_RECURSOS/PLAN_GRAFICOS_BROLL.md` § «v2». Tiempos de la TOMA-2, que se pasan a la secuencia cuando corte el 02.
+  - **B-roll:** B1 *Pulp Fiction* hamburguesa (8,42 «comida chatarra»), B2 *Rocky II* «Yo Adrian, I did it!» (20,43 «ganar tú») y B3 propio, Gabriel en la parrilla con el abdomen (34,34). Anula la ventana glass.
+  - **Gráficos:** G1–G7: 👑, calendario «todos los días», barra versus, barras comparadas, ANTES → DESPUÉS, balanza dispareja → equilibrada. Nada en «tres meses».
+  - **Franjas:** MI PAREJA / TUYA / DISPAREJA.
+  - **Música:** 02 SLAY! (−5,3 LUFS, ganancia propia).
+- **B-roll que FALTA (este reel no se exporta sin él):**
+  - B1: *Pulp Fiction*, Jackson muerde la hamburguesa, 1,4 s. Encontrado en ClipCafe (`pulp-fiction-1994/this-is-a-tasty-burger/`), sin descargar: espera el OK del editor.
+  - B2: *Rocky II*, «Yo Adrian, I did it!», 1,6 s. Encontrado en ClipCafe (`rocky-ii-1979/i-just-want-say-one-thing-my-wife-whos-home/`), sin descargar: espera el OK del editor.
+  - Mientras tanto, el 04 pone un sólido con un marcador.
 ## Montaje y motion
 - 2026-12-07 · montajista-motion · **v1** en `04_PROYECTOS/AE/053_PAREJA-COMIDA-CHATARRA_v1.aep`, comp `053_MAIN` (1080×1920, 30 fps, 40,27 s). TOMA-2, un tramo: origen 0,700–40,967 → comp 0 (comp = origen − 0,7). Sin render ni export.
 - Scripts en `04_PROYECTOS/AE/scripts/`: `subs_053.py` (→ `subs_053.json`), `graficos_053.jsx`, `montar_053.jsx` (en After: `NUEVO_053 = true` crea el proyecto, `false` rehace SUB/GFX/SFX/CAM). Librerías comunes en `04_PLANTILLAS/AE/scripts/`.
