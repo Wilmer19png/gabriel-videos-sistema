@@ -51,7 +51,7 @@ p{margin:0 0 12px;max-width:68ch}.lead{font-size:18px;color:var(--mut);max-width
 <p class="lead">Cada gráfico tiene su disparador: lo que dice Gabriel decide la forma. Va en caja con el texto, en glass, entra cuando se dice y suma algo que el subtítulo no tiene. Debajo, cada pieza dibujada en una pantalla, con cómo se hace.</p>
 <ol class="rules">
 <li><b>En caja con el texto:</b> mismo ancho que el bloque y a 25–30 px debajo, o en el hueco de la línea corta. Nunca suelto ni en recuadros pequeños a un lado.</li>
-<li><b>Un gráfico a la vez.</b> Entra con la palabra, se transforma si la idea sigue y sale animado.</li>
+<li><b>Un gráfico a la vez, quieto.</b> Entra con la palabra, se transforma si la idea sigue y sale animado. Si dura varios bloques, no se mueve entre ellos.</li>
 <li><b>Suma, no repite:</b> icono, número, barra o flecha. Nada de chips con la misma palabra del subtítulo.</li>
 <li><b>Glass del editor:</b> translúcido, no muy oscuro (negro al 25–30 % con desenfoque), borde fino de luz, mancha de color y barrido de luz al entrar.</li>
 <li><b>Emojis de Apple</b> a ≥120 px en baldosa o círculo glass. Sin fondo, nunca como silueta.</li>
@@ -98,6 +98,14 @@ const CARDS=[
    R(40,50,60,'<span class="chk">✓</span><span style="font-size:'+u(84)+'">🍽️</span> 2–3 comidas al día')+R(40,190,60,'<span class="chk">✓</span><span style="font-size:'+u(84)+'">🏃‍♂️</span> Cardio largo 1×/sem'),'rgba(59,130,246,.4)'))],
  caps:['Antes: los ítems entran al decirse y se tachan en rojo con «mentira».','Después: la MISMA tarjeta se transforma; los checks se marcan uno a uno.'],
  h:['Tarjeta de ≈720×270 px, centrada 25–30 px bajo el subtítulo.','Emoji ≈80 px en círculo glass de ≈100 + texto de 44–48 px; 2–4 palabras.','Tachado rojo animado + SFX; luego gira a la versión ✓ (no aparece una tarjeta nueva).']},
+{t:'Notificaciones del celular',w:'rutinas repetidas: «cada 3 horas», «todos los días», «que te recuerde»',
+ scr:[ph(T(540,860,90,'comer cada 3 horas')+['9:00','12:00','15:00'].map((h,i)=>G(190,960+i*130,700,110,'<div class="a" style="left:'+u(24)+';top:'+u(22)+';font-size:'+u(60)+'">⏰</div><div class="a" style="left:'+u(110)+';top:'+u(18)+';font-size:'+u(26)+';opacity:.6">ALARMA · '+h+'</div><div class="a" style="left:'+u(110)+';top:'+u(52)+';font-size:'+u(38)+'">Comer</div>','rgba(245,177,61,.3)')).join('')+G(190,1350,700,110,'<div class="a" style="left:'+u(24)+';top:'+u(22)+';font-size:'+u(60)+'">🏃</div><div class="a" style="left:'+u(110)+';top:'+u(18)+';font-size:'+u(26)+';opacity:.6">RECORDATORIO</div><div class="a" style="left:'+u(110)+';top:'+u(52)+';font-size:'+u(38)+'">Cardio · todos los días</div>','rgba(59,130,246,.3)'))],
+ caps:['Caen y se apilan con la voz; si son la «mentira», se tachan y salen hacia arriba.'],
+ h:['Banners estilo iOS en glass, de ≈700×110: app en gris pequeño y título blanco a 36–40 px.','Entran rápido y en ritmo, con un rebote suave y SFX de notificación bajo.','Posición fija mientras dura la idea.']},
+{t:'Calendario semanal',w:'frecuencia: «una vez por semana», «2–3 veces», «todos los días»',
+ scr:[ph(T(540,1000,90,'cardio largo')+T(540,1070,90,'una vez por semana')+G(180,1160,720,300,'<div class="a" style="left:'+u(30)+';top:'+u(24)+';font-size:'+u(40)+'">Tu semana</div>'+['L','M','X','J','V','S','D'].map((d,i)=>'<div class="a" style="left:'+u(36+i*94)+';top:'+u(96)+';width:'+u(76)+';height:'+u(170)+';border-radius:'+u(22)+';background:'+(i==5?'rgba(59,130,246,.85)':'rgba(255,255,255,.1)')+';text-align:center;font-size:'+u(32)+';padding-top:'+u(12)+'">'+d+'<div style="font-size:'+u(i==5?44:22)+';margin-top:'+u(16)+'">'+(i==5?'🏃':'••')+'</div></div>').join(''),'rgba(59,130,246,.35)'))],
+ caps:['Solo el día que toca se ilumina en azul con su emoji.'],
+ h:['Tarjeta glass de ≈720×300, con las columnas L M X J V S D.','Puntos pequeños para lo diario (comidas) y un día iluminado con ✓ para lo semanal.','Posición fija, sin saltos entre bloques.']},
 {t:'Medidor',w:'«sube», «baja», «nivel de…», «alto / bajo» (cortisol, energía, testosterona)',
  scr:[ph(T(540,980,90,'tu cortisol')+T(540,1050,180,'SE DISPARA')+G(150,1240,780,190,
    '<div class="a" style="left:'+u(40)+';top:'+u(34)+';font-size:'+u(54)+';font-weight:500">Cortisol</div><div class="a" style="left:'+u(40)+';top:'+u(110)+';width:'+u(700)+';height:'+u(34)+';border-radius:99px;background:linear-gradient(90deg,#3B82F6,#f5b13d 60%,#e8251a)"></div><div class="a" style="left:'+u(610)+';top:'+u(96)+';width:'+u(18)+';height:'+u(62)+';border-radius:9px;background:#fff;box-shadow:0 0 '+u(20)+' #fff"></div>','rgba(245,177,61,.4)'))],
