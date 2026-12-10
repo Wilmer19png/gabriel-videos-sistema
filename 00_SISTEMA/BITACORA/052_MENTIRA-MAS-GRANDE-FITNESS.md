@@ -4,7 +4,7 @@
 - Semana:
 - Material: `02_PRODUCCION/052_POV_MENTIRA-MAS-GRANDE-FITNESS/01_BRUTOS/`
   - 052_REEL_MENTIRA-MAS-GRANDE-FITNESS_TOMA-1.MOV
-- Estado: ingesta ☑ · transcripción ☑ · corte ☑ · b-roll ☑ (plan) · montaje ☑ (v1, sin exportar) · revisión ☐ · export ☐
+- Estado: ingesta ☑ · transcripción ☑ · corte ☑ (voz limpia + B-roll v2 en Premiere) · b-roll ☑ (v2) · montaje ☑ (v2 en After, sin exportar) · revisión ☐ · export ☐
 
 ## Transcripción
 - Archivos: `02_PRODUCCION/052_POV_MENTIRA-MAS-GRANDE-FITNESS/02_TRANSCRIPCION/TOMA-1/` (transcripcion.txt/.json, SUBTITULOS_PALABRA.srt, SUBTITULOS_BLOQUES.srt, texto_subtitulos.txt) · notas: `02_TRANSCRIPCION/notas_transcripcion.md`.
@@ -40,12 +40,27 @@ _Agente cortador · 2026-12-07 · TOMA-1 (única) · POV = corte mínimo._
   - **Verificado en render** (WAV de control, no export de entrega): las 9 frases en −4,5 dB salvo «Simplemente sigue mi página, brother.» en −5,4; pico global −4,5 dB; −18,5 LUFS integrado (el nivel final a −14 LUFS lo pone After con el compresor).
   - Repaso del corte con la voz limpia: no hay muletillas («eh», «este»…) ni equivocaciones en la toma. Lo único recortable por ritmo son las pausas de 1,66 s (0:20,3) y 1,58 s (0:39,5) y el «Gabriel, Gabriel»; **siguen dentro**: CORRECCIONES (2026-12-07 · POV · cortador), en POV no se recorta el ritmo. **Confirmado por el Director el 2026-12-09** (su «ritmo ágil» no aplicaba; no hay regla nueva).
   - B-roll: pendiente de la lista revisada del 03 · B-ROLL. Nada exportado desde Premiere.
+- **2026-12-09 · B-roll colocado en Premiere (cortador, lista v2 del 03):** pista **V2** de `052_MENTIRA-MAS-GRANDE-FITNESS_CORTES`, clips importados en el bin `04_BROLL`, etiqueta **verde (Forest)**, marcador cian con nombre y archivo en la entrada de cada uno. Proyecto guardado.
+  | # | Secuencia | Clip | Tramo | Ajuste |
+  |---|---|---|---|---|
+  | B-ROLL 1 | 0:06,30–0:07,50 (f189–225, 36 f) | subclip `B1_CREED_cardio_0.3-1.5s` de `03_cardio_CREED_jordan-corriendo_PINTEREST.mp4` | 0,3–1,5 s, **solo vídeo** (no mete audio en A1/A2); acaba 0,9 s antes del fundido a Stallone (2,4 s) | Escala 187,5 = llena 1080×1920 (576×1024 de origen, se ve algo blando: pendiente de mejor calidad o IA) |
+  | B-ROLL 2 | 0:26,90–0:28,20 (f807–846, 39 f) | `01b_alcohol_GATSBY-2013_dicaprio-brindis_FILMGRAB-25.jpg` (fotograma) | fijo | Escala 240 (800 px de alto → 1920), Posición x 780 → ventana centrada en x≈860 del original: entran la cara entera (los dos ojos) y la copa; se corta el borde izquierdo del vaso y la mano. El empuje en Z 100→108 % se hace en After |
+  - **No colocados**, por orden del Director: la opcional 3 (Wolf of Wall Street), por la regla de una película cada 12–15 s, y la ventana glass de Gabriel brindando, porque la sustituye Gatsby.
+  - Fotogramas de control a 0:06,9 y 0:27,5: llenan el cuadro, sin bordes.
+  - Corrección interna: al volver a poner el audio original en A2 se había colado también su vídeo en V2 (duplicado de la toma). Ya está quitado; A2 sigue completo y silenciado.
+  - **Listo para pasar a After** («Reemplazar con composición de After Effects»). Nada exportado desde Premiere.
 ## B-roll
 - 2026-12-07 · curador-broll · Plan completo: `02_PRODUCCION/052_POV_MENTIRA-MAS-GRANDE-FITNESS/03_RECURSOS/PLAN_GRAFICOS_BROLL.md` (TC de la TOMA-1).
 - 14 gráficos encima, sin sólidos: lista tachada "comer cada 3 h / cardio diario" (X en «forma») → check-list "2–3 comidas / cardio largo 1×/semana" → gráfica de línea insulina + picos de cortisol → chips "empresarios · ejecutivos · profesionales" → tarjeta de perfil IG → **CTA "Seguir @gabrielfernandezreal" encima del índice levantado (0:41:18–0:43:15, clic en 0:41:23; botón en x≈30 %, y≈23 %, sin tapar la cara)**.
 - B-roll: solo 1 ventana glass pequeña con Gabriel brindando (`03_BROLLS/LIFESTYLE/BRINDANDO/ed9c0e4aa51547af8434873f4ac0ccd0.MOV`) en "cenas de negocio, alcohol". La toma no se corta.
 - Subtítulos especiales: V5 "¿Cuál es la / MENTIRA MÁS GRANDE / del fitness?", V7 "3 horas", V3 "la mejor / CONDICIÓN FÍSICA", V3 con el handle.
 - Iconos que faltan: reloj, caminadora, plato, avión (ver `04_PLANTILLAS/ICONOS/FALTANTES.md`). SFX: X, primer ✓ y clic del CTA.
+- 2026-12-09 · curador-broll (03) · **B-roll v2** con las reglas del 09-12 (literal a la palabra, películas con criterio, banco de fuentes). Lista con TC de la secuencia de cortes en `PLAN_GRAFICOS_BROLL.md` § «v2». Clips en `03_RECURSOS/BROLL/`:
+  - ⭐ 0:06,30–0:07,50 «cardio» → Creed, Michael B. Jordan corriendo (`03_cardio_CREED_…_PINTEREST.mp4`, tramo 0,3–1,5 s, 576×1024, blando: buscarlo mejor o hacerlo con IA).
+  - ⭐ 0:26,89–0:28,20 «alcohol» → Gatsby 2013, DiCaprio levantando la copa (`01b_…_FILMGRAB-25.jpg`, 1920×800, fotograma con zoom). Sustituye la ventana de Gabriel brindando.
+  - Opcional, 0:22,75–0:24,00 «empresarios, ejecutivos» → Wolf of Wall Street, DiCaprio con el micrófono (`02_…_CLIPCAFE.mp4`, tramo 2,0–3,25 s). Por defecto no: queda a 4 s de Gatsby.
+  - «Cortisol»: sin película; se queda solo la gráfica. Iconos: emojis de Apple en glass (⏰ 🏃‍♂️ 🍽️ ✈️). Transiciones: flash normal de base, como mucho 1 negativo.
+  - Yarn está bloqueado por Cloudflare. Las fuentes usadas son ClipCafe, FilmGrab y Pinterest.
 ## Montaje y motion
 _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de control; nada en la cola de render)._
 - Proyecto: `02_PRODUCCION/052_POV_MENTIRA-MAS-GRANDE-FITNESS/04_PROYECTOS/AE/052_MENTIRA-MAS-GRANDE-FITNESS_v1.aep` (AE 2026), carpetas de la casa (`00_COMP_FINAL … 99_SOLIDOS`; en 99 solo las fuentes de los null, ningún sólido en la comp).
@@ -95,3 +110,41 @@ _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de c
 ## Correcciones
 - 2026-12-07 · Dynamic Link: la v1 se hizo en un .aep suelto (reconstruye el corte en After). Regla nueva: pasar la comp FINAL a Premiere por Dynamic Link (`NNN_SLUG_v1`). Pendiente de convertir.
 - 2026-12-07 · Aplicada la regla «alargar la de arriba y apilar el remate» en las ★ que caben (ver `02_PRODUCCION/CANDIDATAS_APILAR_052-056.md`).
+
+## v2 · Montaje en After con las reglas actuales (04 · MOTION, 2026-12-09/10) — SIN EXPORTAR
+- **Proyecto:** `04_PROYECTOS/AE/052_MENTIRA-MAS-GRANDE-FITNESS_v2.aep` (Guardar como desde el v1; el v1 queda intacto). Comp `052_MAIN` 1080×1920, 30 fps, 42,0 s.
+- **Por qué no Dynamic Link:** «Reemplazar con composición de After Effects» es un comando de interfaz de Premiere que no se puede lanzar por script (ni ExtendScript ni el MCP lo exponen). El .aep ya tenía el mismo corte que la secuencia `_CORTES` (un tramo, origen 1,000–43,000 → 0:00), así que se **remontó en el v2 con los mismos TC** leídos de Premiere:
+  - **Voz:** `AUDIO · voz limpia (Enhance) · ganancias de Premiere` = `052_VOZ_LIMPIA_TOMA-1.wav` en −1,0 s, con las **17 claves de Volumen de A1 copiadas de Premiere** (Niveles de audio, lineales, +1,9 … −0,4 dB). El audio de la toma está apagado (capa sin borrar).
+  - **B-roll 1:** `BROLL · 01 · cardio · CREED` 6,30–7,50 (clip 0,3–1,5 s), escala 187,5, sin audio.
+  - **B-roll 2:** `BROLL · 02 · alcohol · GATSBY` 26,90–28,20, escala 240 → 259,2 (empuje 100→108 %, ease 40 %), posición x 780 (= Premiere 0,7222).
+  - Si el editor quiere el enlace real, se hace a mano en Premiere sobre `_CORTES`; el contenido de After no cambia.
+- **Transiciones (variadas, flash de base):** flash blanco 4 f con pico en el corte en 6,30 · 7,50 · 28,20; **un solo negativo** (capa de ajuste Invertir, 3 f) en la entrada de Gatsby 26,90.
+- **Ventana de Gabriel brindando:** 6 capas `GFX · 05 ventana …` apagadas (sin borrar). El chip «1× por semana» también apagado: repetía el subtítulo «una vez por semana».
+- **Textos recolocados por Gatsby:** «que toman alcohol» y «una vez por semana» bajan a y 1540 (sobre el esmoquin), fuera de la cara de DiCaprio; «y están» vuelve a 880 con la toma.
+- **Subtítulos (guía §2.1 y casos):**
+  - Sin comas ni puntos finales (13 bloques). «ejecutivos y» (acababa en «y») → «ejecutivos y profesionales» (23,33–24,30). «sigue mi página, / brother.» (0,30 s) → un bloque de 0,83 s. «Simplemente» y «y listo» ajustados a 0,40 s.
+  - Preguntas partidas apiladas en un bloque con su ¿ ?: «¿Y qué debería hacer / entonces?», «¿cómo puedo / aprender más?»; «relacionado con / mi metodología» (no acaba en «con»). Línea de abajo a +78 px; «picos de cortisol» también.
+  - **Gancho V5 en diagonal:** «¿Cuál es la» arriba-izq. (72 %), «MENTIRA MÁS GRANDE» 102,5 % (960 px), «del fitness?» abajo-der. (72 %).
+  - **«3 horas» → caso 3.8:** «que tienes que / comer cada» (2 líneas 90 px, interlineado 76) + «3» al lado con el alto de las dos (203 %) + «horas» en la base.
+  - V3 pegados y alineados a la izquierda: «Sigue mi página / @gabrielfernandezreal», «en la mejor / CONDICIÓN FÍSICA».
+  - «cardio todos los días» acaba en 7,50 (último frame de Creed) y la siguiente entra ahí.
+  - **Salida en los 49 subtítulos** (no tenían): `scripts/salidas_052.jsx` (copia de la del 056, expresión ligada al outPoint, 0,25 s). Los gráficos ya salían por su null de control.
+- **Glass claro** en las 11 tarjetas (blanco frío 15 %, borde 38 %, brillo 9 %, sombra 28 %; desenfoque + «GF · cristal»). Gráfica: etiqueta de insulina en blanco y cortisol en ámbar (antes cian ilegible y rojo).
+- **Emojis de Apple en glass real** (`03_RECURSOS/GRAFICOS/EMOJIS/apple_*.png`, 160 px, de iamcal/emoji-data): ⏰ «Comer cada 3 h», 🏃‍♂️ «Cardio todos los días» (círculo glass 72 px + desenfoque Fast Box Blur 18/3), ✈️ en la baldosa de «viajando» (48 % efectivo), 🍽️ y 🏃‍♂️ a la derecha de cada fila de la check-list (círculo 62 px, entran con su fila). La check-list se ensanchó a 700 px para que quepan. Las capas «ICONO PENDIENTE» quedan apagadas.
+- **SFX (5, partes clave, −9 dB como en el 056 con la voz a −14):** impacto en MENTIRA (1,63), X en «forma» (8,37), primer ✓ (10,97), glitch en el negativo de Gatsby (26,84), clic del CTA (40,97).
+- **Mezcla:** compresor de After en la voz (−16 dB, 3:1, knee 6, 6/440 ms, auto release off, makeup **+7,5**, límite −1). Música `MUSICA · 01 Epic Classic Violin Solo (a confirmar)` desde el segundo 1 del archivo, −21 dB y bajando hasta −25,8 desde 28 s porque la canción crece; fundidos de 0,2 s y 0,8 s.
+  - Simulación con `scripts/mezcla_prueba_052.py` (ffmpeg, misma cadena): voz −14,0 LUFS (pico −1,0), música −35,8 LUFS integrada y **máx. −33,5 a corto plazo**, mezcla −14,0 LUFS. Archivos en `control_v2/audio/p2_*.wav`.
+- **Hojas de control:** `04_PROYECTOS/AE/control_v2/052_v2_control_final_sheet.png` (16 frames), `b1_broll_sheet.png` (cortes y transiciones), `zoom_b4.png` (check-list y gráfica).
+- **Pendiente / a decidir:**
+  - Música: se usó la del 056 como cama provisional; falta que el editor elija la del 052.
+  - Textos y gráficos siguen en 2D (como el v1 aprobado). La regla de «todo en 3D» con la cámara queda pendiente: se haría junto con revisar los golpes de cámara.
+  - Las tarjetas «Comer cada 3 h / Cardio todos los días» repiten lo que dice el subtítulo a la vez (lista para tachar del plan). Se dejan; confirmar con el editor.
+  - Creed sigue siendo el clip blando de Pinterest (576×1024).
+- Nada exportado (ni desde Premiere ni desde After).
+
+### v2b · Correcciones del Director (2026-12-10) — SIN EXPORTAR
+- Líneas montadas separadas (14 px reales entre cajas de letra): «¿Y qué debería hacer / entonces?», «y no te da todos esos / picos de cortisol», «personas que están / VIAJANDO», «¿cómo puedo / aprender más?», «relacionado con / mi metodología», «Sigue mi página / @…», V5 y «en la mejor / CONDICIÓN FÍSICA».
+- Revelado palabra a palabra: «GF · Movimiento» pasa de 1 s y 54 px a 0,3 s y 24 px en los 52 subtítulos (las últimas palabras ya no quedan más bajas).
+- Particiones: «que tienes que comer / cada» + 3 + horas (caso 3.8, alineado a la derecha contra el 3); «cardio / todos los días» (V4, cardio grande); «una vez / por semana» en dos líneas; «una vez» sale junto (no queda «una» suelto).
+- Datos repetidos: barra «Condición física» (7 capas) y chips Empresarios/Ejecutivos/Profesionales (12 capas) apagados; el ✈️ queda solo, bajo «viajando». La lista para tachar se queda (gag).
+- Hoja: `04_PROYECTOS/AE/control_v2/052_v2c_control_sheet.png` (mismos 16 tiempos).
