@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gráficos: qué usar cuando se dice…</title>
+<meta name="claude:search" content="Guía visual de gráficos para reels verticales: qué gráfico usar según lo que dice el presentador (esquema antes y después, medidor, barras comparadas, contador, línea de tiempo, causa y efecto, gráfica de línea, emoji en el hueco, lista con puntos, tarjeta de resultado, tarjeta de seguir). Cada uno dibujado en una pantalla de móvil, con reglas de glass, medidas y errores corregidos.">
+<style>
+/* VOICE work: chuleta de taller para un motion designer
+   IDEA catálogo de piezas: cada gráfico es una ficha con su disparador («cuando dice…») y su pantalla
+   COLOUR papel blanco, tinta negra, amarillo #FDD400 para marcar, pantallas oscuras con glass
+   TYPE Helvetica Neue
+   LAYOUT reglas arriba; fichas en filas pantalla + texto; en móvil apiladas */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121314);--ink:light-dark(#141414,#ececea);--mut:light-dark(#5d5d5a,#a3a3a0);--rule:light-dark(#e2e2de,#2c2d2f);--panel:light-dark(#f4f4f1,#1b1c1e);--y:#FDD400;--red:#e8251a;--ok:light-dark(#127a3d,#46c07a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.alt{background:var(--panel)}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(24px,3vw,30px);line-height:1.1;margin:0 0 8px;font-weight:700}
+h3{font-size:20px;margin:0 0 4px;line-height:1.2}
+p{margin:0 0 12px;max-width:68ch}.lead{font-size:18px;color:var(--mut);max-width:62ch}
+.rules{counter-reset:r;list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:10px 32px}
+.rules li{counter-increment:r;padding:10px 0 10px 40px;position:relative;border-bottom:1px solid var(--rule)}
+.rules li::before{content:counter(r);position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;background:var(--y);color:#141414;font-weight:700;font-size:14px;display:grid;place-items:center}
+.card{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px 32px;padding:28px 0;border-top:1px solid var(--rule);align-items:start}
+.when{display:inline-block;background:color-mix(in srgb,var(--y) 40%,transparent);padding:2px 8px;border-radius:4px;font-size:15px;margin:4px 0 10px}
+.card ul{margin:6px 0 0;padding-left:18px}.card li{margin-bottom:5px}
+.err{color:var(--red);font-weight:600}
+/* pantalla */
+.ph{container-type:inline-size;position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:linear-gradient(180deg,#6f8aa0 0%,#4a6378 40%,#2b6f7d 62%,#1f4d58 100%)}
+.ph svg.sil{position:absolute;inset:0;width:100%;height:100%}
+.in{position:absolute;inset:0;--u:calc(100cqw/1080);font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#fff;letter-spacing:-.04em}
+.a{position:absolute}
+.t{position:absolute;transform:translateX(-50%);white-space:nowrap;font-weight:500;line-height:.8;text-shadow:0 0 calc(16*var(--u)) rgba(0,0,0,.35);text-align:center}
+.g{position:absolute;border-radius:calc(44*var(--u));background:rgba(18,20,24,.48);border:calc(2*var(--u)) solid rgba(255,255,255,.28);box-shadow:inset 0 calc(2*var(--u)) 0 rgba(255,255,255,.35),0 calc(20*var(--u)) calc(60*var(--u)) rgba(0,0,0,.35);backdrop-filter:blur(8px);overflow:hidden}
+.g::after{content:"";position:absolute;width:60%;height:70%;left:-15%;top:-30%;background:radial-gradient(closest-side,var(--glow,rgba(255,140,60,.35)),transparent);pointer-events:none}
+.tile{position:absolute;display:grid;place-items:center;border-radius:calc(32*var(--u));background:rgba(255,255,255,.12);border:calc(2*var(--u)) solid rgba(255,255,255,.4)}
+.row{position:absolute;display:flex;white-space:nowrap;align-items:center;gap:calc(26*var(--u));font-weight:500}
+.strike{position:absolute;height:calc(10*var(--u));background:var(--red);border-radius:9px;box-shadow:0 0 calc(14*var(--u)) rgba(232,37,26,.7)}
+.chk{display:grid;place-items:center;width:calc(64*var(--u));height:calc(64*var(--u));border-radius:50%;background:#3B82F6;font-size:calc(40*var(--u));font-weight:700}
+.cap{font-size:13px;color:var(--mut);margin-top:6px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card.wide{grid-template-columns:minmax(0,480px) minmax(0,1fr)}
+@media(max-width:700px){.card{grid-template-columns:minmax(0,1fr)}.card .scr{max-width:320px}}
+</style>
+</head>
+<body>
+<header class="band">
+<div class="wrap">
+<h1>Gráficos: qué usar cuando se dice…</h1>
+<p class="lead">Cada gráfico tiene su disparador: lo que dice Gabriel decide la forma. Va en caja con el texto, en glass, entra cuando se dice y suma algo que el subtítulo no tiene. Debajo, cada pieza dibujada en una pantalla, con cómo se hace.</p>
+<ol class="rules">
+<li><b>En caja con el texto:</b> mismo ancho que el bloque y a 25–30 px debajo, o en el hueco de la línea corta. Nunca suelto ni en recuadros pequeños a un lado.</li>
+<li><b>Un gráfico a la vez.</b> Entra con la palabra, se transforma si la idea sigue y sale animado.</li>
+<li><b>Suma, no repite:</b> icono, número, barra o flecha. Nada de chips con la misma palabra del subtítulo.</li>
+<li><b>Glass del editor:</b> tarjeta oscura translúcida, borde fino de luz, mancha de color y barrido de luz al entrar.</li>
+<li><b>Emojis de Apple</b> a ≥120 px en baldosa o círculo glass. Sin fondo, nunca como silueta.</li>
+<li><b>Color solo en el dato:</b> azul para lo bueno, ámbar para alerta y rojo solo en tachados y X.</li>
+<li><b>Texto dentro:</b> títulos de 66–90 px, ítems de 54–66 px y cifras de 180–330 px.</li>
+<li><b>Nunca en la cara.</b> En POV, encima del B-roll solo si queda limpio. Un SFX por gráfico, a −9 dB.</li>
+</ol>
+</div>
+</header>
+<section class="band alt">
+<div class="wrap" id="cards"></div>
+</section>
+<section class="band">
+<div class="wrap">
+<h2>Errores que ya se corrigieron</h2>
+<ul>
+<li>Recuadros pequeños flotando a la izquierda, separados del texto (052, lista para tachar).</li>
+<li>Chips que repiten el subtítulo: «Empresarios / Ejecutivos / Profesionales», «Condición física» (052).</li>
+<li>Tarjeta de seguir dos veces (052).</li>
+<li>Iconos de línea en vez de emojis de Apple, o círculos sin glass de verdad (056).</li>
+<li>Imágenes con fondo negro dentro de un gráfico (056, taza de café).</li>
+<li>Gráfica de cortisol roja y en recuadro (056): mejor curva blanca y ámbar.</li>
+</ul>
+<p>La guía crece: cada corrección del editor sobre un gráfico se añade aquí. Versión en texto: <code>00_SISTEMA/CONOCIMIENTO/GUIA_GRAFICOS.md</code>.</p>
+</div>
+</section>
+<script>
+{
+const SIL='<svg class="sil" viewBox="0 0 1080 1920" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="540" cy="560" rx="120" ry="150" fill="rgba(255,255,255,.14)"/><path d="M250 1920 C270 1050 360 800 540 780 C720 800 810 1050 830 1920 Z" fill="rgba(0,0,0,.18)"/></svg>';
+const u=v=>`calc(${v}*var(--u))`;
+const T=(x,y,s,txt,w)=>`<div class="t" style="left:${u(x)};top:${u(y)};font-size:${u(s)};${w?'font-weight:'+w:''}">${txt}</div>`;
+const G=(x,y,w,h,inner,glow)=>`<div class="g" style="left:${u(x)};top:${u(y)};width:${u(w)};height:${u(h)};${glow?'--glow:'+glow:''}">${inner}</div>`;
+const E=(x,y,s,e)=>`<div class="tile" style="left:${u(x)};top:${u(y)};width:${u(s)};height:${u(s)};font-size:${u(s*.62)}">${e}</div>`;
+const R=(x,y,s,html)=>`<div class="row" style="left:${u(x)};top:${u(y)};font-size:${u(s)}">${html}</div>`;
+const ph=(inner)=>`<div class="ph">${SIL}<div class="in">${inner}</div></div>`;
+
+const CARDS=[
+{t:'Esquema ANTES → DESPUÉS',w:'«la mentira es…», «en vez de X, haz Y», «lo que todos hacen / lo que funciona»',
+ scr:[ph(T(540,960,90,'que tienes que comer')+T(540,1030,90,'cada 3 horas')+G(150,1100,780,330,
+   R(40,50,60,'<span style="font-size:'+u(84)+'">⏰</span> Comer cada 3 h')+R(40,190,60,'<span style="font-size:'+u(84)+'">🏃‍♂️</span> Cardio todos los días')+'<div class="strike" style="left:'+u(30)+';top:'+u(98)+';width:'+u(560)+'"></div><div class="strike" style="left:'+u(30)+';top:'+u(238)+';width:'+u(700)+'"></div>','rgba(232,37,26,.35)')),
+  ph(T(540,960,90,'2 o 3 comidas')+T(540,1030,90,'y cardio largo')+G(150,1100,780,330,
+   R(40,50,60,'<span class="chk">✓</span><span style="font-size:'+u(84)+'">🍽️</span> 2–3 comidas al día')+R(40,190,60,'<span class="chk">✓</span><span style="font-size:'+u(84)+'">🏃‍♂️</span> Cardio largo 1×/sem'),'rgba(59,130,246,.4)'))],
+ caps:['Antes: los ítems entran al decirse y se tachan en rojo con «mentira».','Después: la MISMA tarjeta se transforma; los checks se marcan uno a uno.'],
+ h:['Tarjeta grande en caja con el subtítulo: mismo ancho, 25–30 px debajo.','Emoji de 84–120 px + texto de 60 px por ítem; 2–4 palabras.','Tachado rojo animado + SFX; luego gira a la versión ✓ (no aparece una tarjeta nueva).']},
+{t:'Medidor',w:'«sube», «baja», «nivel de…», «alto / bajo» (cortisol, energía, testosterona)',
+ scr:[ph(T(540,980,90,'tu cortisol')+T(540,1050,180,'SE DISPARA')+G(150,1240,780,190,
+   '<div class="a" style="left:'+u(40)+';top:'+u(34)+';font-size:'+u(54)+';font-weight:500">Cortisol</div><div class="a" style="left:'+u(40)+';top:'+u(110)+';width:'+u(700)+';height:'+u(34)+';border-radius:99px;background:linear-gradient(90deg,#3B82F6,#f5b13d 60%,#e8251a)"></div><div class="a" style="left:'+u(610)+';top:'+u(96)+';width:'+u(18)+';height:'+u(62)+';border-radius:9px;background:#fff;box-shadow:0 0 '+u(20)+' #fff"></div>','rgba(245,177,61,.4)'))],
+ caps:['La aguja recorre la barra con la voz y se para en la zona ámbar o roja.'],
+ h:['Barra horizontal glass del ancho del bloque, rótulo de 54 px encima.','Azul = bien · ámbar = alerta · rojo = mal. La aguja se mueve en 0,6–0,8 s con curva suave.','Un SFX cuando llega a su sitio.']},
+{t:'Barras comparadas',w:'«más que», «el doble», «X vs Y»',
+ scr:[ph(T(540,1000,90,'el doble de')+T(540,1070,170,'ENERGÍA')+G(150,1230,780,300,
+   '<div class="a" style="left:'+u(60)+';top:'+u(40)+';font-size:'+u(52)+'">Antes</div><div class="a" style="left:'+u(250)+';top:'+u(48)+';width:'+u(240)+';height:'+u(44)+';border-radius:12px;background:rgba(255,255,255,.45)"></div><div class="a" style="left:'+u(60)+';top:'+u(170)+';font-size:'+u(52)+'">Ahora</div><div class="a" style="left:'+u(250)+';top:'+u(178)+';width:'+u(480)+';height:'+u(44)+';border-radius:12px;background:#3B82F6;box-shadow:0 0 '+u(24)+' rgba(59,130,246,.8)"></div>','rgba(59,130,246,.35)'))],
+ caps:['Las barras crecen hasta su valor; la ganadora, en azul.'],
+ h:['Plantilla PL_BARRAS_COMPARA_GLASS.','Etiquetas cortas (1 palabra) y el número encima de cada barra si lo hay.']},
+{t:'Contador',w:'cifras: «1,400 clientes», «45 años», «300–400 mg»',
+ scr:[ph(T(540,960,80,'más de')+T(540,1030,330,'1,400','500')+T(540,1300,90,'clientes'))],
+ caps:['La cifra cuenta de 0 a su valor al entrar.'],
+ h:['0 → valor en 0,6–0,8 s, a 180–330 px (casos 3.7 y 3.8 de diagramación).','Unidad pequeña y pegada. SFX cuando para.','Plantilla PL_CONTADOR_GLASS si va en tarjeta.']},
+{t:'Línea de tiempo / reloj',w:'horarios: «cada 3 horas», «a las 8», «después de las 2»',
+ scr:[ph(T(540,1000,90,'¿después')+T(540,1070,90,'de las 2?')+G(110,1180,860,260,
+   '<div class="a" style="left:'+u(60)+';top:'+u(150)+';width:'+u(740)+';height:'+u(8)+';background:rgba(255,255,255,.6);border-radius:4px"></div>'+['8','11','2','5','8'].map((h,i)=>'<div class="a" style="left:'+u(48+i*180)+';top:'+u(132)+';width:'+u(42)+';height:'+u(42)+';border-radius:50%;background:'+(i<2?'#3B82F6':'rgba(255,255,255,.85)')+'"></div><div class="a" style="left:'+u(40+i*180)+';top:'+u(196)+';font-size:'+u(44)+'">'+h+'</div>').join('')+'<div class="a" style="left:'+u(410)+';top:'+u(110)+';width:'+u(420)+';height:'+u(86)+';background:rgba(0,0,0,.45);border-radius:14px"></div><div class="a" style="left:'+u(560)+';top:'+u(20)+';font-size:'+u(84)+'">🚫☕</div>','rgba(245,177,61,.35)'))],
+ caps:['La zona después de las 2 se oscurece y aparece 🚫☕.'],
+ h:['Pista horizontal con las horas; el punto recorre la pista con la voz.','«Cada 3 h»: 4 marcas con ⏰ que entran en ritmo.','Horas de 44–54 px; el tramo que importa, iluminado.']},
+{t:'Causa → efecto',w:'«eso provoca…», «por eso…», «A sube y B baja»',
+ scr:[ph(T(540,990,90,'eso te sube')+T(540,1060,170,'la grasa')+E(150,1220,200,'😫')+'<div class="a" style="left:'+u(370)+';top:'+u(1305)+';width:'+u(110)+';height:'+u(6)+';background:#fff"></div>'+E(500,1220,200,'📈')+'<div class="a" style="left:'+u(720)+';top:'+u(1305)+';width:'+u(60)+';height:'+u(6)+';background:#fff"></div>'+E(790,1220,140,'🍔'))],
+ caps:['Baldosas con emoji unidas por flechas finas que se dibujan.'],
+ h:['2–3 baldosas, una idea por baldosa (1–2 palabras si llevan texto).','Las flechas se dibujan de izquierda a derecha con la voz.','Todo el esquema al ancho del bloque.']},
+{t:'Gráfica de línea',w:'«picos», «a lo largo del día», «se dispara»',
+ scr:[ph(T(540,990,90,'todos esos')+T(540,1060,170,'picos')+G(150,1200,780,300,
+   '<svg class="a" style="left:0;top:0;width:100%;height:100%" viewBox="0 0 780 300"><path d="M30 230 L130 120 L200 220 L300 90 L380 215 L480 70 L560 210 L660 100 L750 200" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><circle cx="480" cy="70" r="14" fill="#f5b13d"/></svg>','rgba(245,177,61,.35)'))],
+ caps:['Curva blanca con brillo; el pico, en ámbar.'],
+ h:['La línea se dibuja con la voz (trim paths).','Sin rojo ni recuadro de fondo (056 cortisol v2).','En caja con el texto, nunca encima de la cara.']},
+{t:'Emoji en el hueco del bloque',w:'objeto o acción concreta: café, dormir, pesas, avión, comida',
+ scr:[ph(T(400,1020,90,'yo evito')+T(540,1090,180,'el café')+E(700,960,150,'☕'))],
+ caps:['La baldosa rellena el hueco que deja la línea corta y cierra el rectángulo.'],
+ h:['Baldosa glass de 120–160 px, emoji de Apple.','Entra con la palabra; nunca suelta en una esquina.','Un emoji por bloque.']},
+{t:'Lista con puntos',w:'enumeraciones: «primero…, segundo…», 3 hábitos',
+ scr:[ph(G(160,1000,760,460,['😴 Dormir 7–8 h','🏋️‍♂️ Fuerza 3×/sem','🥩 Proteína'].map((x,i)=>'<div class="a" style="left:'+u(50)+';top:'+u(60+i*130)+';width:'+u(26)+';height:'+u(26)+';border-radius:50%;background:'+(i==1?'#3B82F6':'rgba(255,255,255,.7)')+';box-shadow:'+(i==1?'0 0 '+u(20)+' #3B82F6':'none')+'"></div><div class="a" style="left:'+u(110)+';top:'+u(36+i*130)+';font-size:'+u(60)+';opacity:'+(i==1?1:.65)+'">'+x+'</div>').join('')+'<div class="a" style="left:'+u(61)+';top:'+u(86)+';width:'+u(4)+';height:'+u(260)+';background:rgba(255,255,255,.35)"></div>','rgba(59,130,246,.35)'))],
+ caps:['Los ítems entran uno a uno; el actual brilla.'],
+ h:['Puntos en línea vertical + emoji por ítem (REF_LISTA_PREGUNTAS_ICONOS).','Ítems de 54–66 px, 2–4 palabras.','El ítem que se está diciendo, al 100 %; los demás, al 65 %.']},
+{t:'Tarjeta de resultado',w:'«mis clientes…» + un resultado',
+ scr:[ph(T(540,960,90,'mis clientes')+G(170,1050,740,330,'<div class="a" style="left:'+u(50)+';top:'+u(40)+';font-size:'+u(190)+';font-weight:500;letter-spacing:-.06em">−18 lb</div><div class="a" style="left:'+u(56)+';top:'+u(240)+';font-size:'+u(56)+'">en menos de 4 meses</div>','rgba(59,130,246,.4)'))],
+ caps:['Cifra grande + línea pequeña, en glass oscuro.'],
+ h:['La cifra cuenta al entrar.','Foto o nombre del cliente solo si existen y están autorizados.','Mismo ancho que el texto de arriba.']},
+{t:'Perfiles con iconos, no palabras',w:'«empresarios, ejecutivos, profesionales…»',
+ scr:[ph(T(540,1000,90,'ejecutivos y')+T(540,1070,90,'profesionales')+E(250,1170,170,'💼')+E(455,1170,170,'👔')+E(660,1170,170,'✈️'))],
+ caps:['Una baldosa por perfil, entra con su palabra.'],
+ h:['Nunca chips con la misma palabra del subtítulo (052).','Baldosas en fila, al ancho del bloque, 25–30 px debajo.']},
+{t:'Tarjeta de seguir',w:'«sígueme», «sigue mi página»',
+ scr:[ph(T(540,1040,90,'sigue mi página')+G(170,1130,740,170,'<div class="a" style="left:'+u(36)+';top:'+u(35)+';width:'+u(100)+';height:'+u(100)+';border-radius:50%;background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)"></div><div class="a" style="left:'+u(160)+';top:'+u(50)+';font-size:'+u(46)+'">@gabrielfernandezreal</div><div class="a" style="left:'+u(560)+';top:'+u(48)+';padding:'+u(14)+' '+u(30)+';border-radius:14px;background:#3B82F6;font-size:'+u(40)+'">Seguir</div>','rgba(221,42,123,.35)'))],
+ caps:['Una sola vez, junto al gesto, con clic y SFX.'],
+ h:['UNA aparición por reel (052: salía dos veces).','El clic coincide con el gesto del índice.']}
+];
+document.getElementById('cards').innerHTML='<h2>Cuando dice… → gráfico</h2><p>Cada ficha: el disparador, la pantalla y cómo hacerlo.</p>'+CARDS.map(c=>`<article class="card${c.scr.length>1?" wide":""}"><div class="scr">${c.scr.length>1?'<div class="duo">'+c.scr.map((s,i)=>'<div>'+s+'<div class="cap">'+c.caps[i]+'</div></div>').join('')+'</div>':c.scr[0]+'<div class="cap">'+c.caps[0]+'</div>'}</div><div><h3>${c.t}</h3><div class="when">Cuando dice: ${c.w}</div><b>Cómo</b><ul>${c.h.map(x=>'<li>'+x+'</li>').join('')}</ul></div></article>`).join('');
+}
+</script>
+</body>
+</html>

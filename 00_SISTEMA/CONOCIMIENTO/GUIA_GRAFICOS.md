@@ -1,0 +1,49 @@
+# Gráficos · qué usar cuando Gabriel dice algo concreto
+
+Versión en texto de la **guía visual de gráficos** (artefacto «Gráficos: qué usar cuando se dice…», fuente en `ARTIFACT_GRAFICOS/index.html`).
+La leen **03 · B-ROLL** (al planear) y **04 · MOTION** (al montar). Manda sobre esta guía `CORRECCIONES.md`.
+**Crece con cada corrección:** si el editor corrige un gráfico y sale una forma nueva, se añade aquí y en la guía visual (skill `registrar-correccion`).
+
+Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `REF_005_ESTRES_ICONO_PUNTO.md`, `REF_005_HORIZONTE_PASOS.md`, `REF_LISTA_PREGUNTAS_ICONOS.md`, `FORMATO_POV_GRAFICOS_ENCIMA.md`, y las plantillas `04_PLANTILLAS/GRAFICOS_GLASS/` (checklist, contador, barras).
+
+---
+
+## 1. Reglas de todos los gráficos
+1. **En caja con el texto.** El gráfico va debajo del bloque, al **mismo ancho** y a **25–30 px**, o rellena el hueco que deja una línea corta. Nunca suelto en una esquina ni en recuadros pequeños flotando a un lado (052).
+2. **Un gráfico a la vez.** Entra cuando se dice la palabra (±0,2 s), se transforma si la idea sigue, y **sale** animado.
+3. **Suma, no repite.** El gráfico enseña el dato de forma visual: icono, número, barra, flecha. Un chip que solo repite la palabra del subtítulo no vale (052). Una lista resume en 2–4 palabras por ítem.
+4. **Glass del editor:** tarjeta oscura translúcida, esquinas muy redondeadas, borde fino de luz, mancha de color difusa y barrido de luz al entrar (`ESTILO_GABRIEL.md` §5).
+5. **Emojis de Apple** a **≥ 120 px**, dentro de baldosa o círculo glass de verdad. Nunca con fondo, nunca como silueta.
+6. **Color:** texto blanco. Acentos solo en el dato: azul (bien, sube lo bueno), ámbar (alerta), rojo (mal, solo en tachados y X).
+7. **Medidas del texto dentro:** títulos 66–90 px, ítems 54–66 px, cifras 180–330 px.
+8. **Nunca en la cara.** En POV va encima del B-roll solo si queda limpio; nunca una pantalla de fondo plano.
+9. **SFX:** uno por gráfico, en su golpe (tachado, check, cifra que llega), a −9 dB.
+10. **La tarjeta de seguir o el CTA aparece una sola vez.**
+
+## 2. Catálogo: cuando dice… → gráfico
+| Cuando Gabriel dice… | Gráfico | Cómo |
+|---|---|---|
+| «la mentira es…», «en vez de X, haz Y», «lo que todos hacen / lo que funciona» | **Esquema ANTES → DESPUÉS** (lista que se tacha y se transforma) | Tarjeta grande en caja. Ítems con emoji 120 px + texto 60 px, entran al decirse. Al decir «mentira» o «no funciona», tachado rojo animado + SFX. La MISMA tarjeta gira o se transforma en la versión ✓, con checks que se marcan uno a uno. |
+| «sube», «baja», «nivel de…», «alto / bajo» (cortisol, energía, testosterona, insulina) | **Medidor** (barra o semicírculo) | Barra horizontal glass del ancho del bloque. La aguja o el relleno se mueve con la voz: sube en azul y entra en zona ámbar o roja si es malo. Rótulo de 54 px encima. |
+| «más que», «el doble», «X vs Y» | **Barras comparadas** | Dos barras glass, una al lado de la otra o una encima de la otra, que crecen hasta su valor con el número encima. La ganadora, en azul. Plantilla `PL_BARRAS_COMPARA_GLASS`. |
+| Cifras: «1,400 clientes», «45 años», «300–400 mg» | **Contador** | La cifra cuenta al entrar (0 → valor en 0,6–0,8 s) a 180–330 px, con la unidad pequeña pegada (caso 3.7/3.8). Plantilla `PL_CONTADOR_GLASS`. |
+| Horas y horarios: «cada 3 horas», «a las 8», «después de las 2» | **Línea de tiempo / reloj** | Pista horizontal con horas marcadas. Un punto recorre la pista o aparecen las marcas (cada 3 h = 4 marcas con ⏰). «Después de las 2»: la zona posterior se oscurece con 🚫☕. |
+| «eso provoca…», «por eso…», «A sube y B baja» | **Esquema causa → efecto** | 2–3 baldosas glass con emoji, unidas por flechas finas que se dibujan. Una idea por baldosa, 1–2 palabras. |
+| «picos», «a lo largo del día», «se dispara» | **Gráfica de línea** | Curva blanca con brillo y área suave. Los picos en ámbar, sin rojo ni recuadro (056 cortisol v2). Va en caja con el texto. |
+| Objeto o acción concreta: café, dormir, pesas, avión, comida | **Emoji en el hueco del bloque** | Baldosa glass de 120–160 px que rellena el hueco de la línea corta. Entra con la palabra. |
+| Enumeraciones: «primero…, segundo…», 3 hábitos | **Lista con puntos** | Puntos en línea vertical (timeline) + emoji por ítem. Entran uno a uno y el actual brilla (`REF_LISTA_PREGUNTAS_ICONOS.md`). |
+| «mis clientes…» + resultado | **Tarjeta de resultado** | Glass oscura: cifra grande («−18 lb») + línea pequeña («en menos de 4 meses») + foto o nombre si hay. |
+| Perfiles: «empresarios, ejecutivos…» | **Iconos, no palabras** | 💼 👔 ✈️ en baldosas pequeñas que entran con cada palabra. Nunca chips con la misma palabra del subtítulo. |
+| «sígueme», «sigue mi página» | **Tarjeta de perfil + Seguir** | UNA vez, junto al gesto, con clic y SFX. |
+
+## 3. Errores que ya se corrigieron
+- Recuadros pequeños flotando a la izquierda, separados del texto (052, lista para tachar).
+- Chips que repiten el subtítulo (052: «Empresarios / Ejecutivos / Profesionales», «Condición física»).
+- Tarjeta de seguir dos veces (052).
+- Iconos de línea en vez de emojis de Apple, o círculos sin glass de verdad (056).
+- Imágenes con fondo negro dentro de un gráfico (056, taza de café).
+- Gráfica de cortisol en rojo y con recuadro (056): mejor curva blanca y ámbar.
+
+## 4. Cómo crece esta guía
+- Cada corrección del editor sobre un gráfico se apunta aquí (§3), y si es una forma nueva, como fila del catálogo (§2) y en la guía visual.
+- Referencias nuevas (Pinterest, reels que el editor pase): se guardan en `05_REFERENCIAS/REFERENCIAS_EXTERNAS/GRAFICOS/` con una línea de «para qué sirve».

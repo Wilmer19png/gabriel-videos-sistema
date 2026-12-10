@@ -58,3 +58,4 @@ Actualiza la ficha de BITACORA con lo hecho y las plantillas nuevas.
 - **Quitar B-roll = recolocar sus textos:** lo que estaba diagramado para ese clip vuelve a la zona de subtítulos de siempre.
 - Antes de crear subtítulos, leer `00_SISTEMA/CONOCIMIENTO/REGLAS_DIAGRAMACION_CASOS.md` (casos, cómo partir la frase, largo de las frases §2.1, espacios). Si el editor corrige un texto y sale un caso nuevo, se añade a esa guía y a la guía visual.
 - El export final sale SIEMPRE de After (aerender + limitador), con los SFX de los subtítulos. Premiere solo entrega el corte y la posición del B-roll por Dynamic Link.
+- El B-roll nunca es una imagen estática (fotograma o foto), aunque lleve zoom: siempre video. La tarjeta de seguir o el CTA aparecen UNA sola vez. Antes de crear gráficos (listas, medidores, esquemas, emojis), leer la guía visual de gráficos `00_SISTEMA/CONOCIMIENTO/GUIA_GRAFICOS.md`.

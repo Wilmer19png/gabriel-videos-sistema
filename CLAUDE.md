@@ -20,7 +20,7 @@ y **aprende de cada corrección del editor**. Responde siempre en español.
 | `06_HERRAMIENTAS/` | scripts (transcribir.py…), instalador del plugin GF Animaciones |
 | `Project/Gabriel Videos.prproj` | Proyecto maestro de Premiere |
 
-**Guías del sistema:** `00_SISTEMA/FLUJO_DE_TRABAJO.md` (cómo trabaja la cadena), `00_SISTEMA/INSTALACION_PC_NUEVO.md` (PC nuevo + checklist de conectores), `00_SISTEMA/CONOCIMIENTO/REGLAS_DIAGRAMACION_CASOS.md` + guía visual (`ARTIFACT_DIAGRAMACION/index.html`, artefacto «Diagramación así no / así sí»): la leen 04 y 05 antes de diagramar o revisar. Tras guardar reglas nuevas: `git add -A; git commit; git push`, solo en el PC de Wilmer19png (ver Retroalimentación, paso 6).
+**Guías del sistema:** `00_SISTEMA/FLUJO_DE_TRABAJO.md` (cómo trabaja la cadena), `00_SISTEMA/INSTALACION_PC_NUEVO.md` (PC nuevo + checklist de conectores), `00_SISTEMA/CONOCIMIENTO/REGLAS_DIAGRAMACION_CASOS.md` + guía visual (`ARTIFACT_DIAGRAMACION/index.html`, artefacto «Diagramación así no / así sí»): la leen 04 y 05 antes de diagramar o revisar. **Gráficos:** `00_SISTEMA/CONOCIMIENTO/GUIA_GRAFICOS.md` + guía visual (`ARTIFACT_GRAFICOS/index.html`, artefacto `2d03c6ba-1125-47b2-afb7-2af02377adeb` «Gráficos: qué usar cuando se dice…»): la leen 03 y 04; cada corrección de un gráfico que deje una forma nueva se añade ahí. Tras guardar reglas nuevas: `git add -A; git commit; git push`, solo en el PC de Wilmer19png (ver Retroalimentación, paso 6).
 
 ## Flujo de un reel (y quién lo hace)
 1. **Ingesta** (Director): mover de `01_MATERIAL_ENTRANTE` a `02_PRODUCCION/NNN_TIPO_SLUG/01_BRUTOS`, crear la ficha en `00_SISTEMA/BITACORA/NNN_SLUG.md`.

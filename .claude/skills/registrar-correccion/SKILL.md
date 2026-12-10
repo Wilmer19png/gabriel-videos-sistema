@@ -20,3 +20,4 @@ description: Guarda una corrección del editor como regla permanente (CORRECCION
    - avisa al chat 05 · REVISIÓN DE TEXTOS (SendMessage) de que hay un caso nuevo;
    - si ya existe un caso parecido, amplíalo en vez de duplicarlo.
 7. Sube los cambios a GitHub (`git add -A; git commit -m "Regla: …"; git push`) SOLO si `gh api user --jq .login` devuelve `Wilmer19png`. En cualquier otro PC, la regla se queda guardada en local y no se hace commit ni push.
+8. **Correcciones de gráficos:** si la corrección toca un gráfico (lista, medidor, esquema, emoji, tarjeta) y deja una forma nueva o un error típico, añádela a `00_SISTEMA/CONOCIMIENTO/GUIA_GRAFICOS.md` (§2 catálogo o §3 errores) y a la guía visual `ARTIFACT_GRAFICOS/index.html` (array `CARDS`), y republícala sobre el slug `2d03c6ba-1125-47b2-afb7-2af02377adeb`.

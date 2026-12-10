@@ -21,7 +21,7 @@ Medidas en px sobre un cuadro de **1080 × 1920**. Base = **Helvetica Neue Mediu
 | Puntuación (¿ ? . ,) | **siempre al tamaño de la línea pequeña**, nunca al de la grande |
 | **Hueco entre líneas del bloque** | **0 a −20 px** entre cajas. Nunca se ve fondo entre líneas |
 | Dos líneas del mismo tamaño | línea base a línea base ≈ **0,75 × tamaño** (≈66–70 px a 90 px) |
-| Pequeña ENCIMA de grande | base de la pequeña **8–14 px** sobre la altura de mayúsculas de la grande |
+| Pequeña ENCIMA de grande | base de la pequeña **3–6 px** sobre la altura de mayúsculas de la grande: casi tocando (corrección del editor, 052) |
 | Pequeña DEBAJO de grande | ascendentes de la pequeña **≈8 px** bajo la base de la grande |
 | Tarjeta o gráfico del bloque | mismo ancho, bordes alineados, **25–30 px** debajo |
 | Zona del texto | pecho de Gabriel (y ≈ 1000–1200), una cabeza bajo la barbilla. **Nunca en la cara** |
@@ -73,7 +73,7 @@ Reglas duras:
 - MAL: 6–8 palabras en una línea, o una palabra grande en cada bloque.
 
 **3.2 Pequeña arriba + GRANDE abajo (V3).** «totalmente / **gratis**».
-- La pequeña va dentro del ancho de la grande, alineada a su borde izquierdo (o centrada). Su base queda a 8–14 px de las mayúsculas de la grande.
+- La pequeña va dentro del ancho de la grande, alineada a su borde izquierdo (o centrada). Su base queda a 3–6 px de las mayúsculas de la grande, casi tocándolas.
 - MAL: la pequeña más ancha que la grande, o con aire en medio.
 
 **3.3 GRANDE arriba + pequeña abajo (V4).** «**la barriga** / te sigue creciendo».
@@ -82,6 +82,7 @@ Reglas duras:
 **3.4 Diagonal pequeña / GRANDE / pequeña (V5).** «¿cuántas / **HORAS** / duermes al día?».
 - Las pequeñas van contra **bordes opuestos**: arriba-izquierda + abajo-derecha (o al revés). La letra, no el signo, toca el borde; el «¿» y el «?» cuelgan fuera.
 - Medida del editor: 85 % / 240 % / 85 %.
+- La pequeña de arriba va **pegada y baja**: su base a 3–6 px de las mayúsculas de la grande, sin aire (ver 3.16).
 - MAL: las tres centradas.
 
 **3.5 Remate apilado.** «mantener tu cortisol / **bajo control**».
@@ -112,6 +113,11 @@ Reglas duras:
 **3.13 Texto detrás de Gabriel (roto).** Una palabra o cifra enorme en la zona alta, detrás de la cabeza o los hombros. Solo en los picos, y si hay roto, **se usa**: la palabra queda tapada de verdad por él.
 
 **3.14 Texto sobre B-roll.** Se aplican las mismas reglas, apartado del sujeto. Si el B-roll se quita, el texto vuelve a la zona de subtítulos de siempre, entero y sin cambiar su diagramación.
+
+**3.16 Pequeña de arriba flotando (corrección del editor, 052).** «¿Cuál es la / **MENTIRA MÁS GRANDE** / del fitness?».
+- MAL: «¿Cuál es la» separada de MENTIRA por un hueco visible (≈12–15 px), como si fuera otra línea.
+- BIEN: «¿Cuál es la» baja hasta casi tocar las mayúsculas de MENTIRA (base a 3–6 px), alineada a su borde izquierdo y con el «¿» colgando fuera. Es sutil, pero el bloque se lee como una sola pieza.
+- Vale para toda pequeña encima de una grande (V3, V5, remate).
 
 **3.15 Una frase no se repite ni salta de sitio.** Si va como bloque diagramado, no aparece después como subtítulo normal en otra posición.
 

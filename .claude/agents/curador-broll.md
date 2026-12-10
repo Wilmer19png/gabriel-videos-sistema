@@ -31,10 +31,12 @@ Copia (no muevas) los clips elegidos a `03_RECURSOS/BROLL/`. Actualiza la ficha 
 - **Dónde (banco de fuentes, en este orden):** se va de la que da más calidad a la más segura. Si una no funciona (bloqueo, sesión cerrada, no aparece la escena o la calidad es baja), se pasa a la siguiente, y así con cada inserción. Se busca por la frase o la acción en inglés. El editor autoriza las descargas de B-roll en estas fuentes.
   1. **Yarn** (getyarn.io): clips HD. En el navegador integrado suele frenarlo Cloudflare.
   2. **ClipCafe** (clip.cafe): clips HD por frase.
-  3. **FilmGrab** (film-grab.com): fotogramas fijos HD; en After se animan con un zoom o movimiento lento.
-  4. **PlayPhrase.me**: clips cortos, de menos calidad.
-  5. **Pinterest**: «broll men movie» + tema; necesita la sesión del editor.
+  3. **PlayPhrase.me**: clips cortos, de menos calidad.
+  4. **Pinterest**: «broll men movie» + tema; necesita la sesión del editor.
+  5. **B-roll real de Gabriel** (`03_RECURSOS_GABRIEL/`): no siempre tiene que ser una película; si la escena no aparece en video, mejor Gabriel haciendo la acción.
   6. **IA con Higgsfield**: siempre funciona, para la acción concreta (como «durmiendo» en el 056).
+  - **NUNCA imágenes estáticas** (fotogramas, fotos) como B-roll, aunque se animen con un zoom: siempre video (corrección del editor, 052). FilmGrab queda fuera del banco.
+  - El editor va a crear un **banco grande de películas**. Cuando exista, es la primera fuente.
   - ShotDeck es de pago: solo si el editor tiene cuenta.
   - Valen los clips horizontales: se reencuadran al 9:16 o van en franja (REF_059).
   - En la lista se apunta de qué fuente salió cada clip.
@@ -47,3 +49,4 @@ Copia (no muevas) los clips elegidos a `03_RECURSOS/BROLL/`. Actualiza la ficha 
 - **Menos es más:** si una inserción no refuerza la idea, se quita; no se rellena (056: fuera el reloj en el volante y el coche).
 - «Dormir/durmiendo»: B-roll de IA de alguien durmiendo (056, Frame.io).
 - **Tramo con sentido:** dentro del clip, usar la parte que coincide con lo que se dice (056: «durmiendo bien» = quieto, sin la almohada).
+- Al planear gráficos, elegir la forma según `00_SISTEMA/CONOCIMIENTO/GUIA_GRAFICOS.md` (cuando dice… → gráfico): esquemas antes/después, medidores, barras, contador, línea de tiempo, causa y efecto, emojis en el hueco. Nada de chips que repitan el subtítulo.
