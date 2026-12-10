@@ -195,3 +195,26 @@ _Agente montajista-motion · 2026-12-07 · **v1 sin exportar** (solo frames de c
   - Medida a corto plazo: la voz queda en −17/−20 LUFS y la música en −38/−39, unos 19 dB por debajo.
 - **Mezcla de prueba**, solo voz y música con limitador: `05_EXPORTS/PRUEBAS/052_MEZCLA-PRUEBA_voz+Stargazing_v2f.wav` (I −18,5 LUFS). No lleva los SFX.
 - Hoja de control: `04_PROYECTOS/AE/control_v2/052_v2f-b_control_sheet.png`. No se ha exportado ni se ha hecho commit.
+
+## v2g · 2026-12-10 (04 · MOTION) — franjas, audio, gráfica en tarjeta, perfiles (parcial)
+- **Franjas #FDD400**:
+  - gancho «MENTIRA MÁS GRANDE»;
+  - idea central «picos de cortisol»;
+  - cierre «CONDICIÓN FÍSICA».
+  Las vecinas se pusieron a 5 px (`franja_052.jsx`, `franja_vecinas_052.jsx`). Los SFX van en 17,87 y 29,40.
+- **Audio**:
+  - la voz se queda con su compresor de After (−16 / 3:1 / makeup 7,5), y medida con él da **−14 LUFS**;
+  - la música sube unos 4,5 dB, con estas claves: 0:−60, 0,5:−13, 13,5:−13, 16,3:−18,5, 38:−18, 41,2:−18,5, 42:−60;
+  - la música queda a −33/−35 a corto plazo, **17–21 dB por debajo de la voz**;
+  - mezcla de prueba `05_EXPORTS/PRUEBAS/052_MEZCLA-PRUEBA_voz+Stargazing+SFX_v2g.wav`: I −13,9 LUFS, pico −1,5. `mezcla_prueba_052.py` ya emula el compresor.
+- **Gráfica insulina/cortisol rehecha en una tarjeta glass** (`grafica_tarjeta_052.jsx`):
+  - tarjeta de 720×380: negro al 28 %, desenfoque, borde de luz, esquinas de 40 y margen de 28;
+  - título de 42 px, leyenda de 34 px con puntos, 4 guías al 10 % y línea base;
+  - insulina: curva blanca de 7 px con área al 15 %;
+  - cortisol: curva #F5A800 de 7 px con picos cada vez más bajos;
+  - las dos curvas se dibujan con trim paths;
+  - la tarjeta entra con barrido de luz y sale con escala y fundido, y está 28 px bajo el subtítulo o la franja: y 1143 → 1254 en 17,8 s;
+  - la gráfica anterior queda **apagada**, sin borrar, y el ⚡ ya no aparece.
+- **Perfiles**: el script está listo (`perfiles_052.jsx`), pero solo existe la baldosa ✈️. **Faltan los PNG de 👨‍💼, 💼 y 👔**: la descarga espera la aprobación del editor. El SFX suave de la primera baldosa va cuando estén.
+- Corregido: al emparentar a un null escalado, After compensa la escala de los hijos. Los scripts los devuelven a 100.
+- Hoja: `04_PROYECTOS/AE/control_v2/052_v2g_control_sheet.png`. No se exportó.
