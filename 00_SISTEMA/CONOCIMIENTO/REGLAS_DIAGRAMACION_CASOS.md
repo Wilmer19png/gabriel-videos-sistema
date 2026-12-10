@@ -121,8 +121,9 @@ Reglas duras:
 
 **3.17 Pequeña encima de una franja (corrección del editor, 052).** «¿Cuál es la / [MENTIRA MÁS GRANDE]» con la grande dentro de la franja #FDD400.
 - MAL: la franja toca o pisa la base de la línea de arriba (se mide 3–6 px desde las mayúsculas y la franja, más alta, se las come).
-- BIEN: con franja, los 3–6 px se miden desde el **borde superior de la franja**: la base de la pequeña (y sus descendentes) queda 4–6 px por encima del borde, sin tocarlo. Abajo igual: las ascendentes de la pequeña, 4–6 px bajo el borde inferior.
-- Se calcula con el rectángulo real de la franja (sourceRect), no a ojo.
+- MAL también: subir o mover las letras blancas para que quepa la franja (052 «en la mejor / CONDICIÓN FÍSICA»).
+- BIEN: **se ajusta la franja, no el texto.** La franja abraza la frase: ancho = frase + ≈20 px por lado; alto = altura de mayúsculas + ≈6 px arriba y abajo (y lo que pidan las descendentes). Las líneas blancas se quedan en su diagramación de siempre (3–6 px de las mayúsculas) y quedan a ≈2–4 px del borde, sin tocarlo. Las tildes pueden asomar sobre el borde.
+- Se calcula con el rectángulo real de la frase (sourceRect), no a ojo.
 
 **3.15 Una frase no se repite ni salta de sitio.** Si va como bloque diagramado, no aparece después como subtítulo normal en otra posición.
 

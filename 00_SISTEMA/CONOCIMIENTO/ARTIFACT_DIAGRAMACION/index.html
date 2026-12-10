@@ -157,7 +157,7 @@ function line(o){
  const cls='l'+(o.a?' a'+o.a:'');
  const pre=o.hl?`<span class="hl" style="font-size:calc(${o.hs||o.s||90}*var(--u))">${o.hl}</span>`:'';
  const post=o.hr?`<span class="hr" style="font-size:calc(${o.hs||90}*var(--u))">${o.hr}</span>`:'';
- const fr=o.fr?';background:#FDD400;color:#141414;text-shadow:none;padding:calc(14*var(--u)) calc(30*var(--u))':'';
+ const fr=o.fr?';background:#FDD400;color:#141414;text-shadow:none;padding:calc(4*var(--u)) calc(20*var(--u));line-height:.85':'';
  return `<div class="${cls}" style="${st}${fr}">${pre}${H(o.t)}${post}</div>`;
 }
 function block(b){
@@ -236,7 +236,7 @@ const CASES=[
  {t:'Pequeña encima de una franja',w:'Corrección del editor en el 052: la franja pisaba la línea de arriba.',
   mal:{y:1100,lines:[{t:'¿Cuál es la',s:85,a:'l',hl:''},{t:'MENTIRA',s:170,m:-26,fr:1}]},
   bien:{y:1100,lines:[{t:'¿Cuál es la',s:85,a:'l',hl:''},{t:'MENTIRA',s:170,m:6,fr:1}]},
-  h:['Con franja, los 3–6 px se miden desde el BORDE de la franja, no desde las mayúsculas.','La base de la pequeña (y sus descendentes) queda 4–6 px por encima del borde, sin tocarlo.','Abajo igual: ascendentes 4–6 px bajo el borde inferior. Se mide con el rectángulo real de la franja.']},
+  h:['Se ajusta la FRANJA, no el texto: nunca se mueven las letras blancas para que quepa.','Franja = frase + ≈20 px por lado; alto = mayúsculas + ≈6 px arriba y abajo. Las tildes pueden asomar.','Las líneas blancas siguen en su diagramación de siempre, a ≈2–4 px del borde, sin tocarlo.']},
  {t:'Remate apilado',w:'La frase se parte y la segunda parte remata la idea.',
   mal:{y:1100,lines:[{t:'mantener tu cortisol',s:90},{t:'bajo control.',s:90,m:120}]},
   bien:{y:1100,lines:[{t:'mantener tu cortisol',s:90},{t:'bajo control',s:150,m:2}]},
