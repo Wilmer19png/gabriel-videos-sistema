@@ -157,7 +157,8 @@ function line(o){
  const cls='l'+(o.a?' a'+o.a:'');
  const pre=o.hl?`<span class="hl" style="font-size:calc(${o.hs||o.s||90}*var(--u))">${o.hl}</span>`:'';
  const post=o.hr?`<span class="hr" style="font-size:calc(${o.hs||90}*var(--u))">${o.hr}</span>`:'';
- return `<div class="${cls}" style="${st}">${pre}${H(o.t)}${post}</div>`;
+ const fr=o.fr?';background:#FDD400;color:#141414;text-shadow:none;padding:calc(14*var(--u)) calc(30*var(--u))':'';
+ return `<div class="${cls}" style="${st}${fr}">${pre}${H(o.t)}${post}</div>`;
 }
 function block(b){
  const al=b.al?' '+b.al:'';
@@ -229,9 +230,13 @@ const CASES=[
   bien:{y:1100,lines:[{t:'¿cuántas',s:85,a:'l'},{t:'HORAS',s:216,m:6},{t:'duermes al día',s:85,a:'r',m:2,hr:'?'}]},
   h:['Pequeñas contra bordes opuestos: arriba-izquierda y abajo-derecha (o al revés).','La letra toca el borde; el ¿ y el ? cuelgan fuera.','Medida del editor: 85 % / 240 % / 85 %. Nunca las tres centradas.']},
  {t:'Pequeña de arriba flotando',w:'Corrección del editor en el 052: la línea de enlace se separa de la grande.',
-  mal:{y:1100,lines:[{t:'¿Cuál es la',s:85,a:'l',hl:''},{t:'MENTIRA MÁS GRANDE',s:150,m:28},{t:'del fitness?',s:85,a:'r',m:4}]},
-  bien:{y:1100,lines:[{t:'¿Cuál es la',s:85,a:'l'},{t:'MENTIRA MÁS GRANDE',s:150,m:-2},{t:'del fitness',s:85,a:'r',m:2,hr:'?'}]},
+  mal:{y:1100,lines:[{t:'¿Cuál es la',s:85,a:'l',hl:''},{t:'MENTIRA MÁS GRANDE',s:100,m:28},{t:'del fitness?',s:85,a:'r',m:4}]},
+  bien:{y:1100,lines:[{t:'¿Cuál es la',s:85,a:'l'},{t:'MENTIRA MÁS GRANDE',s:100,m:-2},{t:'del fitness',s:85,a:'r',m:2,hr:'?'}]},
   h:['La pequeña baja hasta casi tocar las mayúsculas de la grande: su base a 3–6 px.','Alineada al borde izquierdo de la grande; el ¿ cuelga fuera.','Es sutil, pero así el bloque se lee como una sola pieza.']},
+ {t:'Pequeña encima de una franja',w:'Corrección del editor en el 052: la franja pisaba la línea de arriba.',
+  mal:{y:1100,lines:[{t:'¿Cuál es la',s:85,a:'l',hl:''},{t:'MENTIRA',s:170,m:-26,fr:1}]},
+  bien:{y:1100,lines:[{t:'¿Cuál es la',s:85,a:'l',hl:''},{t:'MENTIRA',s:170,m:6,fr:1}]},
+  h:['Con franja, los 3–6 px se miden desde el BORDE de la franja, no desde las mayúsculas.','La base de la pequeña (y sus descendentes) queda 4–6 px por encima del borde, sin tocarlo.','Abajo igual: ascendentes 4–6 px bajo el borde inferior. Se mide con el rectángulo real de la franja.']},
  {t:'Remate apilado',w:'La frase se parte y la segunda parte remata la idea.',
   mal:{y:1100,lines:[{t:'mantener tu cortisol',s:90},{t:'bajo control.',s:90,m:120}]},
   bien:{y:1100,lines:[{t:'mantener tu cortisol',s:90},{t:'bajo control',s:150,m:2}]},
