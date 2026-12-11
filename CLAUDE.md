@@ -48,7 +48,7 @@ y **aprende de cada corrección del editor**. Responde siempre en español.
 | `03 · B-ROLL · Curador` | curador-broll |
 | `04 · MOTION · After Effects` | montajista-motion |
 | `05 · REVISIÓN DE TEXTOS · Aprendizaje` | solo aprende diagramación; no edita |
-| `06 · ICONOS · Higgsfield` | iconos y recursos en el navegador |
+| `06 · ICONOS · Higgsfield` | iconos y recursos en el Chrome del editor (Claude in Chrome) |
 
 - **Cadena:** el Director le pasa el reel al chat siguiente cuando el anterior termina. No se abren chats nuevos por reel: se reutiliza el del rol.
 - **Formato de los nombres:** `NN · ROL · detalle`.
@@ -72,7 +72,7 @@ Nunca repetir un error que ya está en CORRECCIONES.md.
 - Glassmorfismo para iconos e imágenes. Tipografía Helvetica Neue (Medium 90 px, tracking −55 de base).
 - SFX solo en partes clave (−15 dB).
 - Cámara siempre emparentada a un Null; zoom en eje Z; velocidad suavizada; **motion blur solo al final**.
-- Iconos que falten: generarlos en Higgsfield con **fondo verde croma (#00FF00)** desde el navegador (modo unlimited, no el MCP), y pasarlos a glass.
+- Iconos que falten: generarlos en Higgsfield con **fondo verde croma (#00FF00)** desde el **Chrome del editor** (Claude in Chrome, modo unlimited, no el MCP ni el navegador integrado), y pasarlos a glass.
 - Orden total: nombres con prefijo numérico, carpetas de proyecto en Premiere y After con la misma estructura (ver skill `gabriel-organizacion`).
 
 ## Herramientas
