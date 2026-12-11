@@ -38,6 +38,8 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 | «mis clientes…» + resultado | **Tarjeta de resultado** | Glass oscura: cifra grande («−18 lb») + línea pequeña («en menos de 4 meses») + foto o nombre si hay. |
 | Perfiles: «empresarios, ejecutivos…» | **Fila de perfiles con emoji** | 👨‍💼 💼 👔 ✈️ en baldosas glass de ≈100–110 px, en fila bajo el texto, que entran una a una con cada palabra. Nunca un icono suelto ni chips con la misma palabra del subtítulo (052). |
 | «sígueme», «sigue mi página» | **Tarjeta de perfil + Seguir** | UNA vez, junto al gesto, con clic y SFX. |
+| «esto no es para el que…», descartes con cifra («+3 horas a la semana», «bajar X libras») | **Iconos con cifra que se tachan** | Fila de baldosas glass (≈180 px): cifra grande dentro o encima («+3») y etiqueta pequeña debajo («horas a la semana»). Entran una a una con la voz y se tachan con ✕ o línea roja animada + SFX al rechazarse. Nunca un cuadro glass con líneas de texto (009, «muy soso»). |
+| «haz clic en el enlace», «regístrate» (anuncios) | **Botón + cursor que hace clic** | Botón píldora blanco «REGÍSTRATE». Entra un cursor de ratón (puntero triangular negro con borde blanco), se posa, el botón se hunde (escala 96 %) y suena un clic suave. Sin flechas ↓ (009/008). |
 
 ## 3. Errores que ya se corrigieron
 - Recuadros pequeños flotando a la izquierda, separados del texto (052, lista para tachar).
@@ -48,6 +50,9 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 - Imágenes con fondo negro dentro de un gráfico (056, taza de café).
 - Gráfica de cortisol en rojo (056): las curvas van en blanco y ámbar.
 - Gráfica suelta sobre el video, sin tarjeta (052): «se ve rara»; va dentro de una tarjeta glass, con título, leyenda y líneas guía.
+
+- Cuadro glass con lista de texto para los descartes (009): «muy soso»; van iconos con cifra que se tachan.
+- Flecha ↓ «sugerente» bajo el botón de registro (008/009): va un cursor que hace clic.
 
 ## 4. Cómo crece esta guía
 - Cada corrección del editor sobre un gráfico se apunta aquí (§3), y si es una forma nueva, como fila del catálogo (§2) y en la guía visual.

@@ -156,3 +156,6 @@ Los subtítulos NO son una línea plana: cada bloque es una pequeña composició
 | **Motivacional** | Discurso de valor/disciplina | B-roll de Gabriel + **frames de películas**, tono cinematográfico, masculino; subtítulos más grandes/dramáticos |
 
 Comparten recursos: tipografía, glass, plugin, SFX, plantillas.
+
+### Correcciones del formato webinar (2026-12-11)
+Sólidos con zoom visible del texto (100→108 %). Gabriel siempre centrado. Descartes con iconos y cifras que se tachan, no cuadros de texto. CTA de anuncio con cursor que hace clic, sin flechas. Sin frames sueltos entre cortes y B-roll. Siempre música de cama.

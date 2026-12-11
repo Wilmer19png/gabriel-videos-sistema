@@ -24,3 +24,6 @@ No cortes ni edites video. Entrega rutas exactas al Director.
 - Si hay TOMA-2, la recomendación es siempre la TOMA-2 (no proponer mezclas con la TOMA-1).
 - No sugerir rotular nombres de programas del ADN que Gabriel no dice en el audio.
 - Generar el mapa de calor (`06_HERRAMIENTAS/scripts/mapa_calor.py`) de la toma elegida y anotar las palabras de confianza baja.
+
+## Corrección 2026-12-11
+- En las notas, señalar toda frase que Gabriel repite o reinicia (arranques en falso), con los dos tiempos, para que el cortador deje solo la buena.

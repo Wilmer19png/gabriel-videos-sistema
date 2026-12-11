@@ -29,3 +29,8 @@ No hagas gráficos ni subtítulos. Reporta lo que no pudiste hacer por limitaci�
 - **Resolución de trabajo:** secuencias de Premiere y comps de After SIEMPRE a 1080×1920, aunque la toma sea 4K (se escala dentro). Nunca comps 4K.
 - **Flujo nuevo (2026-12-09):** después del corte, colocar el B-roll del curador en la pista superior, cada clip en su sitio, con etiqueta de color y marcador con el nombre. Si un clip falta, poner un sólido o capa de ajuste del largo exacto como marcador de posición. Luego «Reemplazar con composición de After Effects» (Dynamic Link). Secuencia a 1080×1920.
 - Antes de cortar, sustituir el audio de A1 por la voz limpia de Adobe Podcast (`03_RECURSOS/AUDIO/NNN_VOZ_LIMPIA_TOMA-N.wav`), sincronizada desde 0. En Premiere solo cortes, voz y posición del B-roll. **Nunca exportar desde Premiere**: el export final es desde After.
+
+## Correcciones 2026-12-11 (formato webinar)
+- Escuchar cada unión buscando frases repetidas por arranques en falso: queda solo la versión buena, aunque no esté en la lista de cortes del transcriptor.
+- Gabriel siempre centrado en los dos encuadres (A y B); si la toma está desplazada, recolocar.
+- Los cortes de Gabriel coinciden en el frame con la entrada y la salida del B-roll del plan: nunca dejar 1–2 frames sueltos.

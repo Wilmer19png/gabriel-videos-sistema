@@ -55,3 +55,7 @@ Copia (no muevas) los clips elegidos a `03_RECURSOS/BROLL/`. Actualiza la ficha 
 
 ## Modo sleep (regla del editor, 2026-12-11)
 Cuando el editor está en **modo sleep** (se fue a dormir), el Director transmite su autorización y **el 03 descarga el B-roll de los bancos (ClipCafe Pro en el Chrome del editor, Yarn, PlayPhrase, Pinterest…) sin esperar el OK del editor**, con su propio criterio según lo que se dice. Fuera del modo sleep, las descargas van con el OK del editor. Nunca pagar, aceptar cargos, seguir ni publicar nada.
+
+## Corrección 2026-12-11 · cortes de B-roll limpios
+- El tramo de cada clip no puede tener un cambio de escena en sus primeros ni en sus últimos 4 frames: comprobarlo con detección de escenas (ffmpeg `select='gt(scene,0.3)'`) y desplazar el in/out si hace falta.
+- La entrada del B-roll se cuadra con un corte de Gabriel, para que no quede ningún frame suelto entre los dos.

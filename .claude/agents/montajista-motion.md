@@ -65,3 +65,11 @@ Actualiza la ficha de BITACORA con lo hecho y las plantillas nuevas.
 ## Formato webinar (2026-12-11)
 - Acercamientos de cámara (null en Z) en las frases clave y empuje lento del texto en los sólidos, con la curva «arranque rápido y cola larga»: pico de velocidad al 15–20 % de la duración, 1.ª clave influencia de salida ≈10–15 %, 2.ª clave influencia de entrada ≈85–95 %. Modelo: `04_PLANTILLAS/AE/CURVA_VELOCIDAD_CAMARA_WEBINAR.png`.
 - Catálogo de recursos del formato: `05_REFERENCIAS/REFERENCIAS_FORMATO-WEBINAR/catalogo/index.html` (artefacto «Formato webinar: catálogo de lo nuevo»).
+
+## Correcciones 2026-12-11 (editor, webinar v1)
+- Sólidos: el texto entra con un zoom visible de 100→108 % en ≈0,6 s (curva webinar) y luego deriva lenta.
+- Lista de descartes: iconos glass con una cifra grande y la etiqueta debajo, que se tachan uno a uno. Nunca un cuadro de texto.
+- CTA de anuncio: cursor triangular que entra y hace clic en el botón «REGÍSTRATE»; sin flecha ↓.
+- Revisar cada unión entre Gabriel y el B-roll frame a frame: sin frames sueltos y sin cambios de escena al empezar o al terminar el B-roll.
+- Música de cama siempre (MUSICA_BIBLIOTECA.md), con las reglas de nivel de CORRECCIONES.
+- Gabriel centrado en el encuadre.
