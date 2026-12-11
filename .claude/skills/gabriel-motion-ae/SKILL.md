@@ -13,6 +13,7 @@ Todo el motion vive en la comp `NNN_SLUG_FINAL`, que se usa en Premiere por **Dy
 1. Crear null `CAM · control` (3D) y cámara `CAM · 35mm`; **emparentar la cámara al null**. Animar SOLO el null.
 2. Zoom = **posición Z** del null (acercar = Z positivo hacia la escena). Nunca escala para zoom de cámara.
 3. Curvas: ease suave (influencia 70–85 %) o curva "Fast - Slow" del plugin. Nada lineal.
+3b. **Formato webinar (2026-12-11): acercamientos de cámara y del texto en los sólidos con curva «arranque rápido y cola larga»**: pico de velocidad al 15–20 % de la duración y caída suave hasta 0 (1.ª clave influencia de salida ≈10–15 %, 2.ª clave influencia de entrada ≈85–95 %). Ver `04_PLANTILLAS/AE/CURVA_VELOCIDAD_CAMARA_WEBINAR.png`.
 4. Profundidad de campo opcional en gráficos 3D (análisis, documentos).
 5. **Motion blur: desactivado mientras se trabaja.** Se activa en capas y en la comp solo en el paso final, antes del render.
 

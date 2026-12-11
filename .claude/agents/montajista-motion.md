@@ -61,3 +61,7 @@ Actualiza la ficha de BITACORA con lo hecho y las plantillas nuevas.
 - El B-roll nunca es una imagen estática (fotograma o foto), aunque lleve zoom: siempre video. La tarjeta de seguir o el CTA aparecen UNA sola vez. Antes de crear gráficos (listas, medidores, esquemas, emojis), leer la guía visual de gráficos `00_SISTEMA/CONOCIMIENTO/GUIA_GRAFICOS.md`.
 - Música de fondo: la que toque en la rotación de `00_SISTEMA/CONOCIMIENTO/MUSICA_BIBLIOTECA.md` (archivos en `03_RECURSOS_GABRIEL/05_AUDIO/MUSICA/`). Apuntar en esa tabla qué canción lleva el reel y medir la ganancia con cada canción.
 - **Checklist POV antes de entregar cada hoja de control:** 2–3 franjas #FDD400 (gancho, idea central y cierre), un gráfico por idea según `GUIA_GRAFICOS.md` (enumeraciones de perfiles = fila de emojis), tarjeta de seguir una sola vez y música de la rotación. Si falta algo, no se entrega.
+
+## Formato webinar (2026-12-11)
+- Acercamientos de cámara (null en Z) en las frases clave y empuje lento del texto en los sólidos, con la curva «arranque rápido y cola larga»: pico de velocidad al 15–20 % de la duración, 1.ª clave influencia de salida ≈10–15 %, 2.ª clave influencia de entrada ≈85–95 %. Modelo: `04_PLANTILLAS/AE/CURVA_VELOCIDAD_CAMARA_WEBINAR.png`.
+- Catálogo de recursos del formato: `05_REFERENCIAS/REFERENCIAS_FORMATO-WEBINAR/catalogo/index.html` (artefacto «Formato webinar: catálogo de lo nuevo»).

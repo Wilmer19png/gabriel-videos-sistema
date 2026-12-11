@@ -126,6 +126,7 @@ Los subtítulos NO son una línea plana: cada bloque es una pequeña composició
   van encima del B-roll, nunca reemplazándolo con un fondo liso.
 
 ## 7. Cámara y movimiento (After Effects)
+- **Formato webinar:** acercamientos a Gabriel en las frases clave y empuje lento del texto en los sólidos, con curva de arranque rápido y cola larga (pico al 15–20 %, influencias ≈10–15 % / ≈85–95 %). Modelo: `04_PLANTILLAS/AE/CURVA_VELOCIDAD_CAMARA_WEBINAR.png`.
 - Toda cámara animada va **emparentada a un Null** ("CAM · control"). Se anima el null, no la cámara.
 - Los zooms se hacen en el **eje Z** (posición Z del null), no con escala.
 - Velocidad suavizada (curvas tipo Flow del plugin, por defecto "Fast - Slow").
