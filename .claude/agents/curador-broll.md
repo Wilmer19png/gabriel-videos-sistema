@@ -52,3 +52,6 @@ Copia (no muevas) los clips elegidos a `03_RECURSOS/BROLL/`. Actualiza la ficha 
 - Al planear gráficos, elegir la forma según `00_SISTEMA/CONOCIMIENTO/GUIA_GRAFICOS.md` (cuando dice… → gráfico): esquemas antes/después, medidores, barras, contador, línea de tiempo, causa y efecto, emojis en el hueco. Nada de chips que repitan el subtítulo.
 - **Excepción POV (052):** en los POV vale la mano de quien habla con Gabriel (la cámara subjetiva: brinda, le da la mano, le pasa algo). Cualquier otra mano o cuerpo ajeno sigue prohibido.
 - **El plan de cada reel POV incluye una sección «Franjas»** con las 2–3 frases de franja #FDD400 (gancho, idea central y cierre) y los tiempos de cada una. Sin esa sección el plan no está completo (052).
+
+## Modo sleep (regla del editor, 2026-12-11)
+Cuando el editor está en **modo sleep** (se fue a dormir), el Director transmite su autorización y **el 03 descarga el B-roll de los bancos (ClipCafe Pro en el Chrome del editor, Yarn, PlayPhrase, Pinterest…) sin esperar el OK del editor**, con su propio criterio según lo que se dice. Fuera del modo sleep, las descargas van con el OK del editor. Nunca pagar, aceptar cargos, seguir ni publicar nada.
