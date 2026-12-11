@@ -62,6 +62,16 @@ Estilo: icono 3D glossy, un solo objeto centrado, sin texto, sin logos ni marcas
 - **Mide 256×256 px:** vale para la baldosa glass a ~150 px; no escalarlo mucho más.
 - **No usar emojis de Apple:** tienen derechos de Apple.
 
+## Extra del formato webinar, diagrama de flujo (2026-12-11)
+
+Microsoft Fluent Emoji 3D (licencia MIT). Son 256×256 px con alfa limpio, revisados sobre fondo oscuro, claro y gris.
+
+| # | Icono | Archivo |
+|---|---|---|
+| 25 | **Fuego** («Metabolismo») | `25_fuego_metabolismo_icono_alfa.png` |
+| 26 | **ADN / hormonas** | `26_adn_hormonas_icono_alfa.png` |
+| 27 | **Bíceps** (tono claro) | `27_biceps_icono_alfa.png` |
+
 ## Cómo se quita el verde (por si hay que repetir)
 Scripts en Python + numpy + PIL (ejecutar con `python -I`):
 - **Objetos de color** (`croma.py`):

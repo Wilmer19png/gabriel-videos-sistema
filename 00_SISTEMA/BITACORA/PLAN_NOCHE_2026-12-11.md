@@ -29,3 +29,11 @@ Orden de trabajo: **027 → 028 → 008 → 009** (008 y 009 son anuncios).
 
 ## Al terminar
 Guardar todo, resumen en `RESUMEN_NOCHE_2026-12-11.md`, git push, **cerrar After y Premiere guardando**, apagar el PC.
+
+## Para revisar por la mañana (dudas que no frenan)
+- 028: Gabriel dice en cámara una **garantía de devolución** («te devolvemos tu dinero, somos los únicos…») y un **cupo de 200 personas**. Se dejan tal cual las dijo (v2 de la garantía); el editor confirma que están aprobadas (ADN §10).
+- 027: no menciona cupo, así que en su CTA no va «primeras 200 personas».
+- 008 y 009: Adobe ya mejoró la voz, pero Chrome bloquea la descarga automática de podcast.adobe.com (permiso que da el editor). Esta noche llevan una **voz provisional** (ffmpeg: highpass + afftdn; llega 25 ms tarde, compensado en A1 por el 02 — a1.desfase_compensado_s en los JSON) `NNN_VOZ_LIMPIA_TOMA-1_PROVISIONAL.wav`. Mañana: permitir descargas en Chrome → el 07 baja las de Adobe → se cambia A1 con los mismos in/out y se re-exporta.
+- Higgsfield: el modo unlimited de la cuenta solo cubre **imagen** (Seedream). Todo el **vídeo** IA cobra créditos (Seedance 2.5 = 80; hay 0,68) o un pase aparte de pago. No se aceptó ningún cobro: el B-roll IA de esta noche son fotos fijas animadas en After (IA01 espejo, IA02 metabolismo). Decidir si se quiere vídeo IA (pagando) o seguir con fotos animadas.
+- 009 (≈0:46,7 de la toma): Gabriel dice algo como «bajarte entre libras / bajar 30 libras en un mes»; Whisper sin pista oye «bajarte entre libras» (0,87). Sin confirmar la cifra, el subtítulo va **sin número** («bajar libras en un mes») y el descarte como «Bajar de peso rápido». Escuchar y poner la cifra si la dice.
+- 028: sin el testimonio de Edgar (no estaba transcrito); etiqueta «Experto» (no «Experto en transformación»).
