@@ -24,7 +24,7 @@ y **aprende de cada corrección del editor**. Responde siempre en español.
 
 ## Flujo de un reel (y quién lo hace)
 1. **Ingesta** (Director): mover de `01_MATERIAL_ENTRANTE` a `02_PRODUCCION/NNN_TIPO_SLUG/01_BRUTOS`, crear la ficha en `00_SISTEMA/BITACORA/NNN_SLUG.md`.
-   - **Audio limpio** (Director): la voz de cada toma pasa por **Adobe Enhance Speech** (conector de Adobe, automático; ver FLUJO 2b) → `03_RECURSOS/AUDIO/NNN_VOZ_LIMPIA_TOMA-N.wav`, y en Premiere sustituye el audio de A1 antes de cortar.
+   - **Audio limpio** (07 · AUDIO, antes Director): la voz de cada toma pasa por **Adobe Enhance Speech** (conector de Adobe, automático; ver FLUJO 2b) → `03_RECURSOS/AUDIO/NNN_VOZ_LIMPIA_TOMA-N.wav`, y en Premiere sustituye el audio de A1 antes de cortar.
 2. **Transcripción** → agente `transcriptor` (Whisper large-v3-turbo + alineado por palabra).
 3. **Corte** → agente `cortador` (Premiere, secuencia **1080×1920** `NNN_SLUG_CORTES`): quitar silencios, tomas repetidas y muletillas.
 4. **B-roll en Premiere** → `curador-broll` elige y el `cortador` lo coloca:
@@ -49,6 +49,7 @@ y **aprende de cada corrección del editor**. Responde siempre en español.
 | `04 · MOTION · After Effects` | montajista-motion |
 | `05 · REVISIÓN DE TEXTOS · Aprendizaje` | solo aprende diagramación; no edita |
 | `06 · ICONOS · Higgsfield` | iconos y recursos en el Chrome del editor (Claude in Chrome) |
+| `07 · AUDIO · Adobe Podcast` | voz limpia de cada toma con Adobe Enhance Speech (podcast.adobe.com) en el Chrome del editor |
 
 - **Cadena:** el Director le pasa el reel al chat siguiente cuando el anterior termina. No se abren chats nuevos por reel: se reutiliza el del rol.
 - **Formato de los nombres:** `NN · ROL · detalle`.
