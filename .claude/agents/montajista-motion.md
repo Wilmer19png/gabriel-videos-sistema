@@ -74,3 +74,10 @@ Actualiza la ficha de BITACORA con lo hecho y las plantillas nuevas.
 - Música de cama siempre (MUSICA_BIBLIOTECA.md), con las reglas de nivel de CORRECCIONES.
 - Gabriel centrado en el encuadre.
 - Si el JSON trae a1.desfase_compensado_s, no desplazar la voz otra vez (008 v2: quedó 50 ms adelantada).
+- B-roll con una figura recortable (espalda, torso, silueta): el subtítulo sube y va detrás de la figura con roto (009 B04).
+- Música: mediana ≈14 dB bajo la voz y nunca menos de 12 dB (2026-12-11; sustituye a 18–20).
+- Ningún plano visible de menos de 8 frames: revisar antes de exportar, sobre todo junto a sólidos y B-roll (027 v2, 18,68).
+- Zona segura: subtítulos y gráficos por encima de Y≈1500 (028).
+- Los sólidos se alargan hasta el siguiente corte de Gabriel (028, 7–8 s).
+- Cada icono entra con su palabra; las marcas reconocibles llevan su icono (WhatsApp).
+- El gráfico de cierre cambia de forma en cada reel.

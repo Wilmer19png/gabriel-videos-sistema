@@ -59,3 +59,6 @@ Cuando el editor está en **modo sleep** (se fue a dormir), el Director transmit
 ## Corrección 2026-12-11 · cortes de B-roll limpios
 - El tramo de cada clip no puede tener un cambio de escena en sus primeros ni en sus últimos 4 frames: comprobarlo con detección de escenas (ffmpeg `select='gt(scene,0.12)', ya que con 0,3 se escapan los cortes oscuros`) y desplazar el in/out si hace falta.
 - La entrada del B-roll se cuadra con un corte de Gabriel, para que no quede ningún frame suelto entre los dos.
+
+## Corrección 2026-12-11 · variar el B-roll entre reels
+- Antes de elegir un clip, mirar `03_RECURSOS_GABRIEL/BROLL/REGISTRO_USO_BROLL.md` y evitar los que ya salieron en los reels recientes. Ampliar la biblioteca desde ClipCafe (autorizado por el editor) y apuntar cada uso en el registro.

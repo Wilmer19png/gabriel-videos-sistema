@@ -18,7 +18,7 @@ Cada reel lleva la **siguiente** canción de la lista, sin repetir la del reel a
 | 09 | `09_MUSICA_Echo-Sax-End_Caleb-Arredondo.mp3` | 5:06 | −15,1 LUFS | saxo en eco, loop |
 | 10 | `10_MUSICA_Me-and-the-Devil_Soap-and-Skin.mp3` | 3:05 | −9,6 LUFS | oscura, dramática (lleva voz cantada: solo en tramos sin voz o muy baja) |
 
-**Volumen:** se aplica la regla de CORRECCIONES. La música queda unos 18–20 dB por debajo de la voz real, medida a corto plazo (ventanas de 3 s), con fade in y fade out. Las canciones llegan a niveles muy distintos: SLAY! viene unos 10 dB más fuerte que Stargazing. La ganancia se calcula con cada canción, nunca se copia la del reel anterior.
+**Volumen:** se aplica la regla de CORRECCIONES. La música queda unos 14 dB por debajo de la voz real (mínimo 12; corrección 2026-12-11, antes 18–20), medida a corto plazo (ventanas de 3 s), con fade in y fade out. Las canciones llegan a niveles muy distintos: SLAY! viene unos 10 dB más fuerte que Stargazing. La ganancia se calcula con cada canción, nunca se copia la del reel anterior.
 
 ## Registro: qué canción lleva cada reel
 | Reel | Canción |
@@ -28,7 +28,7 @@ Cada reel lleva la **siguiente** canción de la lista, sin repetir la del reel a
 | 053 | 02 SLAY! |
 | 054 | 03 Ethereal |
 | 055 | 04 A good man with a broken heart |
-| 027 | 01 Stargazing |
+| 027 | 02 SLAY! (v3; Stargazing en v1–v2 no le gustó al editor) |
 | 028 | 02 SLAY! |
 | 008 | 04 A good man with a broken heart |
 | 009 | 01 Stargazing (el editor eligió 01, 02 y 04 para los webinar del 2026-12-11) |

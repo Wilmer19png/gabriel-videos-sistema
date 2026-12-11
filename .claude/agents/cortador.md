@@ -34,3 +34,4 @@ No hagas gráficos ni subtítulos. Reporta lo que no pudiste hacer por limitaci�
 - Escuchar cada unión buscando frases repetidas por arranques en falso: queda solo la versión buena, aunque no esté en la lista de cortes del transcriptor.
 - Gabriel siempre centrado en los dos encuadres (A y B); si la toma está desplazada, recolocar.
 - Los cortes de Gabriel coinciden en el frame con la entrada y la salida del B-roll del plan: nunca dejar 1–2 frames sueltos.
+- Ningún plano visible de menos de 8 frames: revisar antes de exportar, sobre todo junto a sólidos y B-roll (027 v2, 18,68).
