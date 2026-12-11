@@ -95,3 +95,20 @@
   - Antes del limitador la mezcla daba −17,7 LUFS, con la música ≈19,9 dB por debajo.
   - Final: **−14,0 LUFS / −3,3 dBTP**, 66,16 s, 1654 frames.
   - Frames del export: `CONTROL/008_v2_EXPORT_8frames.png`. Intermedio borrado.
+
+## v3 · Motion (04) · 2026-12-11 · montada, esperando el visto bueno de frames para exportar
+- Proyecto `008_EL-LUNES-EMPIEZO_v3.aep`, con `plan_008.jsx`. Copia de la v2: `plan_008_v2.jsx`.
+- G4: checklist A «fichas» en ámbar (`GFW.checklistFichas`), cada ficha con su palabra.
+- Cierre: horizonte de pasos (`gf_horizonte_lib.jsx`), con TESTOSTERONA 54.84, METABOLISMO 56.72 y MAXIMIZARLA 59.88.
+- B-roll v3 del 03:
+  - B04: Office Space;
+  - B08: curl con barra de Gabriel;
+  - B09: Capitán América, al 119,5 %;
+  - B10: bíceps al espejo de Gabriel.
+- Zona segura:
+  - filas G1/G2 a 1360, con gimnasio 6.65 y TRES SEMANAS 7.87 entrando con su palabra;
+  - curva de músculo a 1280;
+  - CTA a 1280.
+- Plano corto en 12.60 arreglado.
+- Checks de `plan_008` en ámbar.
+- Música a −23.1 dB (regla de 14/12 dB).

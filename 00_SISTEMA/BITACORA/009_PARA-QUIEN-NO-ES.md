@@ -94,3 +94,17 @@
   - Render de 18 min 28 s, sin errores. Antes del limitador la mezcla daba −17,8 LUFS, con la música ≈19,8 dB por debajo.
   - Final: **−14,0 LUFS / −3,2 dBTP**, 55,32 s, 1383 frames.
   - Frames del export: `CONTROL/009_v2_EXPORT_8frames.png`. Intermedio borrado.
+
+## v3 · Motion (04) · 2026-12-11 · montada salvo la música, esperando la canción y el visto bueno de frames
+- Proyecto `009_PARA-QUIEN-NO-ES_v3.aep`, con `plan_009.jsx` y `roto_b04_009.jsx` (nuevo). Copia de la v2: `plan_009_v2.jsx`.
+- Roto B04 (mate `ROTO/B04_cuerpo_96-156_mate.mov`):
+  - SUB 45 a 800 y SUB 46 a 740/830, detrás de la figura;
+  - la coronilla corta un 10–15 % de las letras y ninguna palabra queda tapada entera.
+- B-roll v3 del 03:
+  - B02: Edge of Tomorrow, al 50 %;
+  - B05: Limitless.
+- Cierre: bloques apilados (`GFW.checklistBloques`).
+- Zona segura: descartes, «10 personas», diagrama en fila y CTA ×2 sobre 1500.
+- «Progreso» en ámbar.
+- B06 alargado hasta 48.24 (regla de ≥8 frames).
+- Música: sigue la de la v2 hasta que el Director confirme la canción.

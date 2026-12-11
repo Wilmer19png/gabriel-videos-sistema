@@ -82,3 +82,20 @@
   - Render de 7 min 54 s, sin errores. Antes del limitador la mezcla daba −18,3 LUFS.
   - Final: **−14,0 LUFS / −2,8 dBTP**, 74,12 s, 1853 frames.
   - Frames del export: `CONTROL/028_v2_EXPORT_8frames.png`. Intermedio borrado.
+
+## v3 · Motion (04) · 2026-12-11 · montada, esperando el visto bueno de frames para exportar
+- Proyecto `04_PROYECTOS/AE/028_DE-XL-A-M_v3.aep`, rehecho con `plan_028.jsx`. Copia de la v2: `plan_028_v2.jsx`.
+- Zona segura, nada bajo Y 1500 (comprobado con `04_PLANTILLAS/AE/scripts/zona_segura.jsx`):
+  - rejilla de Edgar más pequeña;
+  - subtítulos de la rejilla a 1183/1300;
+  - fila G2 a 1360;
+  - diagrama del equipo en fila a 1275;
+  - «+50 / XL → M» subido.
+- Icono de WhatsApp vectorial (`GFW.iconoVector`). Cada icono entra con su palabra:
+  - fila: ChatGPT 10.03, DOCUMENTO 11.61, WHATSAPP 12.95, 21 DÍAS 14.01;
+  - equipo: experto 24.55, consultoría 28.47, médico 30.45.
+- Cierre: barra de pasos en ámbar (`GFW.checklistBarra`), en lugar del diagrama en V.
+- B-roll v3 del 03:
+  - B03: Truman Show, al 110 % y subido para no tapar la cara;
+  - B09: retrato sin camiseta, hasta 68.72.
+- Planos de menos de 8 frames: 0 (`planos_cortos.jsx`). Uniones limpias. Música SLAY! a −27.1 dB (regla de 14/12 dB).

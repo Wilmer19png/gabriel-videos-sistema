@@ -82,3 +82,5 @@ Actualiza la ficha de BITACORA con lo hecho y las plantillas nuevas.
 - Cada icono entra con su palabra; las marcas reconocibles llevan su icono (WhatsApp).
 - El gráfico de cierre cambia de forma en cada reel.
 - Checks, glow y rellenos de progreso en el ámbar de Gabriel (≈#F5A800), nunca en verde.
+- Texto de los sólidos: en su escala máxima (zoom 108 % + deriva) tiene que caber en 960 px, con 60 px de margen a cada lado (027 v3, DISCIPLINA cortada).
+- Testimonio con subtítulos quemados: nuestro subtítulo va centrado sobre la franja que los tapa, y la franja es un desenfoque suave con degradado, sin borde duro (027 v3).

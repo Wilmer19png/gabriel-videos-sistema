@@ -115,3 +115,18 @@
   - Render de 4 min 43 s, sin errores. Antes del limitador la mezcla daba −18,7 LUFS (música ≈19 dB por debajo de la voz).
   - Final: **−13,9 LUFS / −2,3 dBTP**, 62,12 s, 1553 frames.
   - Frames del export: `CONTROL/027_v2_EXPORT_8frames.png`. Intermedio borrado.
+
+## v3 · Motion (04) · 2026-12-11 · montada, esperando el visto bueno de frames para exportar
+- Proyecto `027_CASO-NELSON_v3.aep`, con `plan_027.jsx` y `testimonio_027.jsx`. Copias de la v2: `*_v2.jsx`.
+- Planos cortos (11.68, 18.68, 43.32, 57.36): el plano anterior se alarga hasta que el sólido tapa del todo. Ya no queda ninguno.
+- B-roll v3 del 03 (su tabla va en tiempos v1; pasada a la v2):
+  - B05 y B09: Rocky IV, sin franjas, con relleno normal. B09 es el LED «1850» al 76 %, de 40.76 a 43.60.
+  - B08: Gabriel en el remo.
+  - B10: culturista en el escenario.
+- Cierre: causa → efecto (`GFW.causaEfecto`, nuevo en la librería): testosterona → metabolismo, en ámbar.
+- Iconos con su palabra: CARDIO 25.07, COMIDA 26.25, VIDA 27.85, presión 30.01.
+- Zona segura:
+  - rejilla de Nelson compactada, con sus subtítulos a 1370;
+  - subtítulos del testimonio encima de la franja, a 1372.
+- La pastilla «NORMAL» pasa a ámbar.
+- Música SLAY! a −27.4 dB (`musica_027.json`; copia `musica_027_v2.json`).
