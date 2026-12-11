@@ -112,3 +112,15 @@
 - Plano corto en 12.60 arreglado.
 - Checks de `plan_008` en ámbar.
 - Música a −23.1 dB (regla de 14/12 dB).
+
+## v4 · Motion (04) · 2026-12-11 · exportada
+- Proyecto `008_EL-LUNES-EMPIEZO_v4.aep`. La v3 no se exportó: el render se paró.
+- **Oscurecimiento:** venía del grado «legibilidad toma» de la v1 (`legibilidad_008.jsx`).
+  - Ese grado: altas luces −30, blancos al 88 % y viñeta 35.
+  - Queda APAGADO (no borrado) en 36 capas.
+  - Proyecto a 16 bpc y MP4 etiquetado bt709.
+- **Sólidos:** restaurados y ajustados al encaje; 6/6 dentro.
+- **Checklist:** la primera ficha entra en el corte del sólido «AL REVÉS» (t0 38.16).
+- **Curva «MÚSCULO»:** en blanco con brillo y flecha en ámbar.
+- **Export:** `008_…_v4.mp4`, −14,0 LUFS / −2,9 dBTP, 1654 frames, sin negro. Frames en `CONTROL/008_v4_EXPORT_8frames.png`.
+- **Música:** voz −17,7 LUFS; margen mediano 14 dB, mínimo 13,5 dB.

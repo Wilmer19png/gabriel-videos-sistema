@@ -130,3 +130,16 @@
   - subtítulos del testimonio encima de la franja, a 1372.
 - La pastilla «NORMAL» pasa a ámbar.
 - Música SLAY! a −27.4 dB (`musica_027.json`; copia `musica_027_v2.json`).
+
+## v4 · Motion (04) · 2026-12-11 · exportada
+- Proyecto `027_CASO-NELSON_v4.aep`. La v3 se queda tal cual.
+- **Sólidos:** sus subtítulos acumulaban el zoom del null «empuje» en cada pasada del plan (DISCIPLINA llegó al 283 % en vez del 150 %).
+  - Restaurados con los valores de la v2.
+  - `GF_SOLTAR` (librería y planes) suelta los hijos antes de borrar un padre.
+  - `GFW.solido` centra el zoom en el bloque y ajusta cada línea a 960 px en su escala máxima.
+  - Resultado: 7/7 sólidos dentro (`solidos_encaje.jsx`).
+- **Testimonio de Nelson:** franja con degradado (calado 64, desenfoque 60, negro al 45 %) que tapa los quemados. El subtítulo va centrado sobre ella en vertical y en horizontal.
+- **Proyecto a 16 bpc.**
+- **Render:** sin MFR y con memoria limitada (`-mfr OFF 100 -mem_usage 30 60`). El primer intento se quedó sin memoria.
+- **Export:** `027_…_v4.mp4`, −13,9 LUFS / −2,1 dBTP, 1553 frames, bt709. Frames en `CONTROL/027_v4_EXPORT_8frames.png`.
+- **Música:** SLAY!; voz −18,7 LUFS; margen mediano 14 dB, mínimo 13,6 dB.

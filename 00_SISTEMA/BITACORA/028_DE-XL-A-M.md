@@ -99,3 +99,7 @@
   - B03: Truman Show, al 110 % y subido para no tapar la cara;
   - B09: retrato sin camiseta, hasta 68.72.
 - Planos de menos de 8 frames: 0 (`planos_cortos.jsx`). Uniones limpias. Música SLAY! a −27.1 dB (regla de 14/12 dB).
+
+## 2026-12-11 · v3 aprobada y publicada por el editor: no se toca
+- La v4 se descartó (`028_DE-XL-A-M_v4_descartado.aep`). No hay ningún mp4 v4.
+- **Comprobado:** los subtítulos de los sólidos de la v3 están limpios (las mismas escalas que en la v2) y `solidos_encaje.jsx` da 4/4 sólidos dentro. El fallo de escala acumulada no llegó a la v3 publicada.

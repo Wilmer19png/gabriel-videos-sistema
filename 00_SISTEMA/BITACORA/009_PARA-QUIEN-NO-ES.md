@@ -108,3 +108,13 @@
 - «Progreso» en ámbar.
 - B06 alargado hasta 48.24 (regla de ≥8 frames).
 - Música: sigue la de la v2 hasta que el Director confirme la canción.
+
+## v4 · Motion (04) · 2026-12-11 · exportada
+- Proyecto `009_PARA-QUIEN-NO-ES_v4.aep`. La v3 no se exportó.
+- **Oscurecimiento:** grado «legibilidad toma» de la v1 APAGADO en 26 capas.
+  - Prueba a 1,34 s frente al bruto 40,5 s: After +1,1 % y export −0,7 % frente a After. Antes era −36 %.
+  - Proyecto a 16 bpc, MP4 bt709.
+- **Sólidos:** restaurados y ajustados al encaje; 6/6 dentro.
+- **Roto B04 y cierre en bloques:** aprobados.
+- **Música:** Stargazing a −16 dB; voz −17,8 LUFS; margen mediano 14 dB, mínimo 13,6 dB.
+- **Export:** `009_…_v4.mp4`, −14,0 LUFS / −3,0 dBTP, 1383 frames, bt709. Frames en `CONTROL/009_v4_EXPORT_8frames.png`.
