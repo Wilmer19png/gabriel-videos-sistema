@@ -153,7 +153,21 @@ const CARDS=[
 {t:'Tarjeta de seguir',w:'«sígueme», «sigue mi página»',
  scr:[ph(T(540,1040,90,'sigue mi página')+G(170,1130,740,170,'<div class="a" style="left:'+u(36)+';top:'+u(35)+';width:'+u(100)+';height:'+u(100)+';border-radius:50%;background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)"></div><div class="a" style="left:'+u(160)+';top:'+u(50)+';font-size:'+u(46)+'">@gabrielfernandezreal</div><div class="a" style="left:'+u(560)+';top:'+u(48)+';padding:'+u(14)+' '+u(30)+';border-radius:14px;background:#3B82F6;font-size:'+u(40)+'">Seguir</div>','rgba(221,42,123,.35)'))],
  caps:['Una sola vez, junto al gesto, con clic y SFX.'],
- h:['UNA aparición por reel (052: salía dos veces).','El clic coincide con el gesto del índice.']}
+ h:['UNA aparición por reel (052: salía dos veces).','El clic coincide con el gesto del índice.']},
+{t:'Checklist animado · 3 variantes (rotarlas)',w:'requisitos o claves en positivo: «poco, bien hecho, adherencia, repetible»',
+ scr:[ph(T(540,960,90,'ADHERENCIA','500')+E(150,1120,170,'💧')+E(345,1120,170,'🎯')+E(540,1120,170,'📅')+E(735,1120,170,'🔁')+R(150,1300,34,'<span style="color:#F5A800">✓ ✓ ✓</span>')),
+  ph(T(540,900,90,'y que se pueda repetir')+G(330,1010,420,70,'<div class="a" style="left:'+u(60)+';top:'+u(12)+';font-size:'+u(36)+';color:#F5A800">🏆 RESULTADO</div>','rgba(245,168,0,.45)')+G(330,1090,420,70,'<div class="a" style="left:'+u(110)+';top:'+u(12)+';font-size:'+u(38)+'">Repetible</div>')+G(330,1170,420,70,'<div class="a" style="left:'+u(100)+';top:'+u(12)+';font-size:'+u(38)+'">Adherencia</div>')+G(330,1250,420,70,'<div class="a" style="left:'+u(100)+';top:'+u(12)+';font-size:'+u(38)+'">Bien hecho</div>')+G(330,1330,420,70,'<div class="a" style="left:'+u(150)+';top:'+u(12)+';font-size:'+u(38)+'">Poco</div>')),
+  ph(T(540,960,90,'Adherencia')+R(150,1110,70,'💧&nbsp;&nbsp;&nbsp;🎯&nbsp;&nbsp;&nbsp;📅&nbsp;&nbsp;&nbsp;🔁')+'<div class="a" style="left:'+u(150)+';top:'+u(1230)+';width:'+u(780)+';height:'+u(16)+';border-radius:9px;background:rgba(255,255,255,.25)"></div><div class="a" style="left:'+u(150)+';top:'+u(1230)+';width:'+u(560)+';height:'+u(16)+';border-radius:9px;background:#F5A800;box-shadow:0 0 18px #F5A800"></div>')],
+ caps:['A · Fichas que se encienden: borde ámbar, pulso y check al nombrarlas (008).','B · Bloques que caen y se apilan; al final «🏆 RESULTADO».','C · Barra de pasos que se rellena en ámbar hasta el 100 % con destello.'],
+ h:['Las tres le gustan al editor: ir variando entre reels (008 usa la A).','Iconos vectoriales en fichas glass de ≈184 px, entran con su palabra; SFX suave.','Nunca un cuadro glass con lista de texto y ✓ («muy soso»).','Plantillas: GFW.checklistFichas / Bloques / Barra · PL_CHECKLIST_*.']},
+{t:'Descartes con cifra que se tachan',w:'«esto no es para el que…», «+3 horas a la semana», «bajar X libras»',
+ scr:[ph(T(540,960,90,'a la semana')+E(330,1100,190,'⚖️')+E(560,1100,190,'+3')+'<div class="strike" style="left:'+u(330)+';top:'+u(1195)+';width:'+u(190)+'"></div>'+T(425,1320,30,'bajar libras en un mes')+T(655,1320,30,'horas a la semana'))],
+ caps:['Ficha con cifra o icono y etiqueta; se tachan uno a uno con ✕ roja (009).'],
+ h:['Entran con la voz y se tachan al rechazarse + SFX suave.','Al tacharse bajan al 55 %.','Nunca un cuadro de texto con ✕.']},
+{t:'Botón + cursor que hace clic',w:'«regístrate», «haz clic en el enlace» (anuncios)',
+ scr:[ph(T(540,960,90,'REGÍSTRATE','500')+'<div class="a" style="left:'+u(380)+';top:'+u(1120)+';padding:'+u(22)+' '+u(60)+';border-radius:60px;background:#fff;color:#111;font-size:'+u(44)+';font-weight:600">REGÍSTRATE</div><div class="a" style="left:'+u(640)+';top:'+u(1170)+';font-size:'+u(70)+'">➤</div>')],
+ caps:['El cursor entra, se posa y hace clic; el botón se hunde al 96 %.'],
+ h:['Sin flechas ↓ «sugerentes» (008/009).','Clic suave a −15 dB.']}
 ];
 document.getElementById('cards').innerHTML='<h2>Cuando dice… → gráfico</h2><p>Cada ficha: el disparador, la pantalla y cómo hacerlo.</p>'+CARDS.map(c=>`<article class="card${c.scr.length>1?" wide":""}"><div class="scr">${c.scr.length>1?'<div class="duo">'+c.scr.map((s,i)=>'<div>'+s+'<div class="cap">'+c.caps[i]+'</div></div>').join('')+'</div>':c.scr[0]+'<div class="cap">'+c.caps[0]+'</div>'}</div><div><h3>${c.t}</h3><div class="when">Cuando dice: ${c.w}</div><b>Cómo</b><ul>${c.h.map(x=>'<li>'+x+'</li>').join('')}</ul></div></article>`).join('');
 }

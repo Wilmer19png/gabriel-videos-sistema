@@ -81,3 +81,4 @@ Actualiza la ficha de BITACORA con lo hecho y las plantillas nuevas.
 - Los sólidos se alargan hasta el siguiente corte de Gabriel (028, 7–8 s).
 - Cada icono entra con su palabra; las marcas reconocibles llevan su icono (WhatsApp).
 - El gráfico de cierre cambia de forma en cada reel.
+- Checks, glow y rellenos de progreso en el ámbar de Gabriel (≈#F5A800), nunca en verde.

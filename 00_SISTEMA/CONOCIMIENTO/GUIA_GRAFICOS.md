@@ -39,6 +39,7 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 | Perfiles: «empresarios, ejecutivos…» | **Fila de perfiles con emoji** | 👨‍💼 💼 👔 ✈️ en baldosas glass de ≈100–110 px, en fila bajo el texto, que entran una a una con cada palabra. Nunca un icono suelto ni chips con la misma palabra del subtítulo (052). |
 | «sígueme», «sigue mi página» | **Tarjeta de perfil + Seguir** | UNA vez, junto al gesto, con clic y SFX. |
 | «esto no es para el que…», descartes con cifra («+3 horas a la semana», «bajar X libras») | **Iconos con cifra que se tachan** | Fila de baldosas glass (≈180 px): cifra grande dentro o encima («+3») y etiqueta pequeña debajo («horas a la semana»). Entran una a una con la voz y se tachan con ✕ o línea roja animada + SFX al rechazarse. Nunca un cuadro glass con líneas de texto (009, «muy soso»). |
+| Lista de requisitos o claves en positivo: «poco, bien hecho, adherencia, repetible», «lo que necesitas es…» | **Checklist animado (3 variantes, rotarlas entre reels)** | Las tres le gustan al editor (008); se van rotando. **A · Fichas que se encienden:** fila de fichas glass de ≈184 px con un icono vectorial y la palabra debajo; al nombrarla, borde ámbar de Gabriel (≈#F5A800) con brillo, pulso y check que salta, con clic −15 dB. **B · Bloques que se apilan:** cada palabra es un bloque glass que cae y se apila de abajo arriba con rebote y golpe suave; al final aparece encima una píldora ámbar «🏆 RESULTADO». **C · Barra de pasos:** barra glass con 4 puntos e icono y palabra encima de cada uno; se rellena en ámbar hasta cada punto con check y llega al 100 % con un destello. Maquetas: `008/05_EXPORTS/CONTROL/PROPUESTAS_CHECKLIST/`, script `maquetas_checklist_008.jsx`. Nunca un cuadro glass con lista de texto. |
 | «haz clic en el enlace», «regístrate» (anuncios) | **Botón + cursor que hace clic** | Botón píldora blanco «REGÍSTRATE». Entra un cursor de ratón (puntero triangular negro con borde blanco), se posa, el botón se hunde (escala 96 %) y suena un clic suave. Sin flechas ↓ (009/008). |
 
 ## 3. Errores que ya se corrigieron
@@ -53,6 +54,8 @@ Referencias internas del estilo: `ESTILO_GABRIEL.md` §5 (glass, plantillas), `R
 
 - Cuadro glass con lista de texto para los descartes (009): «muy soso»; van iconos con cifra que se tachan.
 - Flecha ↓ «sugerente» bajo el botón de registro (008/009): va un cursor que hace clic.
+
+- Checklist en un cuadro glass con ✓ y texto (008): «muy soso»; va con una de las 3 variantes animadas.
 
 ## 4. Cómo crece esta guía
 - Cada corrección del editor sobre un gráfico se apunta aquí (§3), y si es una forma nueva, como fila del catálogo (§2) y en la guía visual.
