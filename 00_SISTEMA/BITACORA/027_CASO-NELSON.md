@@ -33,6 +33,8 @@
   - ⚠ **El vídeo trae subtítulos quemados abajo**: el 04 tiene que taparlos o poner los suyos encima.
 - **Volumen:** ganancia por frase con el pico a −4,5 dB y limitador forzado a 0,97 (−3 dB) en A1. Audio del corte simulado: −18,5 LUFS. El −14 LUFS final se hace en After.
 
+- **v2 (2026-12-11, correcciones del editor):** dura **62,12 s** (antes 64,72). Fuera el arranque en falso «y qué es lo que tiene que hacer» (138,56–139,56) y fuera «Entonces, ¿por qué digo eso?» (119,10–120,02). El centrado no hace falta (−28 px). El testimonio sigue igual. La v1 queda en Premiere como `027_CASO-NELSON_CORTES_v1`. Detalle en `04_PROYECTOS/PR/cambios_v2.md`.
+
 ## B-roll
 ## Montaje y motion
 ### 04 · MOTION · base v1 (2026-12-11)
@@ -99,3 +101,17 @@
   - Vídeo: 1080×1920, 25 fps, 64,72 s.
   - Queda el intermedio `_render_AE_027_v1_sin_limitador.mp4` (292 MB), sin borrar.
 - **Frames del export:** `05_EXPORTS/CONTROL/027_v1_EXPORT_4frames.png`.
+
+### 04 · MOTION · v2 (2026-12-11)
+- **Proyecto:** `04_PROYECTOS/AE/027_CASO-NELSON_v2.aep`, guardado desde el v1 (que queda intacto). Montado desde `027_CORTES.json` v2 (62,12 s, 30 planos) con base → GFSubs → diagramar → testimonio → cámara → plan.
+- **Subtítulos:** fuera «Entonces, ¿por qué digo eso?» y el arranque en falso. «y qué es lo que tienes que hacer» queda en un solo bloque, al 75 %.
+- **Tiempos corridos** −1,16 s desde 40,86 y −2,60 s desde 55,52: sólidos 4–7, diagrama 5, B09, B10, CTA TESTO y cámara. El empuje Z4 desaparece con la frase. Copias del v1: `plan_027_v1.jsx`, `camara_027_v1.jsx`, `subs_027_v1.json`.
+- **Tramos v2 del 03:** B01 desde 1.16, B05 desde 7.90 y B09 desde 18.54 al 97,5 % (el plano va de 18.38 a 21.08).
+- **Uniones:** `GFW.uniones` lleva al corte los bordes a ≤3 frames, y `uniones_escenas.py` busca cambios de plano con umbral 0,12. No hay ninguno en el 027.
+- **Música:** Stargazing (`musica_027.json`, generado con `musica_nivel.py`) a −22,1 dB, 41 claves, fade in 0,2 s y fade out 1,2 s.
+- **Sólidos:** el texto se acerca de 100 a 108 % en 0,6 s y luego deriva.
+- **Frames de control:** `05_EXPORTS/CONTROL/027_v2_AE_14frames.png`.
+- **Export v2:** `05_EXPORTS/027_GABRIEL-FERNANDEZ_REEL_SEMANA-04_CASO-NELSON_v2.mp4`.
+  - Render de 4 min 43 s, sin errores. Antes del limitador la mezcla daba −18,7 LUFS (música ≈19 dB por debajo de la voz).
+  - Final: **−13,9 LUFS / −2,3 dBTP**, 62,12 s, 1553 frames.
+  - Frames del export: `CONTROL/027_v2_EXPORT_8frames.png`. Intermedio borrado.

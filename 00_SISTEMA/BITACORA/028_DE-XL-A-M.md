@@ -28,6 +28,8 @@
 - **Para el Director, ADN:** queda la v2 de la garantía, «te devolvemos tu dinero» (la v1 decía «no pagas nada»), y el cupo «para las primeras 200 personas» (117,8–120,8). El audio se deja tal cual. Falta confirmar que las dos frases están aprobadas antes de rotularlas.
 - **Volumen:** ganancia por frase con el pico a −4,5 dB. Audio simulado: −18,3 LUFS. El −14 LUFS final se hace en After.
 
+- **v2 (2026-12-11):** revisado con Whisper sobre el v1: sin arranques en falso y centrado (−15 px). Sin cambios: **74,12 s**. Ver `04_PROYECTOS/PR/cambios_v2.md`.
+
 ## B-roll
 ## Montaje y motion
 ## Correcciones del editor
@@ -68,3 +70,15 @@
   - En el .aep quedó un solo marcador. En `subs_028.py` las tres palabras llevan la misma marca.
   - Re-render limpio: 1853 frames, −14,0 LUFS, pico −3,1 dBTP.
   - El mismo arreglo va en `subs_008.py` (los dos «hora de Miami») y en `subs_009.py`.
+
+### 04 · MOTION · v2 (2026-12-11)
+- **Proyecto:** `028_DE-XL-A-M_v2.aep`, guardado desde el v1 (que queda intacto). El corte no cambia, así que solo se rehizo `plan_028.jsx` (copia del v1: `plan_028_v1.jsx`).
+- **Tramos v2 del 03:** B06 desde 7.87 al 97 % (plano 7.71–10.79) y B08 desde 18.54 al 85 % (plano 18.38–21.08).
+- **Uniones:** el B05 pasa de 27.93 a 27.88 y el B07 de 49.52 a 49.44, los dos a la entrada en el corte de Gabriel. La cifra «+50 / XL → M» termina en 49.44. Sin cambios de plano en ningún B-roll (umbral 0,12).
+- **Música:** SLAY! (`musica_028.json`) a −32,1 dB, 51 claves, fade in 0,2 s y fade out 1,2 s.
+- **Sólidos:** el texto se acerca de 100 a 108 % y luego deriva.
+- **Frames de control:** `05_EXPORTS/CONTROL/028_v2_AE_14frames.png`.
+- **Export v2:** `05_EXPORTS/028_GABRIEL-FERNANDEZ_REEL_SEMANA-04_DE-XL-A-M_v2.mp4`.
+  - Render de 7 min 54 s, sin errores. Antes del limitador la mezcla daba −18,3 LUFS.
+  - Final: **−14,0 LUFS / −2,8 dBTP**, 74,12 s, 1853 frames.
+  - Frames del export: `CONTROL/028_v2_EXPORT_8frames.png`. Intermedio borrado.

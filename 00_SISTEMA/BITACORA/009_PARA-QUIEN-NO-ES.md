@@ -28,6 +28,8 @@
 - **«30 libras» (46–52,6):** se corta tal cual; el 01 lo está revisando con la voz limpia y avisará si cambia algo.
 - **Audio de exterior:** el ruido de fondo está en −25/−31 dB. Ganancia por frase con el pico a −4,5 dB (unos −6 dB sobre el original) y limitador a 0,97 en A1. Audio simulado: −16,6 LUFS.
 
+- **v2 (2026-12-11, correcciones del editor):** dura **55,32 s** (sin cambios de corte; sin arranques en falso). Centrado: A escala 71 y B 79,5, con posición recalculada (la cara estaba a −154 px). ⚠ El plano queda mucho más cerrado. A1 sigue con la voz provisional. La v1 queda en Premiere como `…_CORTES_v1`. Ver `04_PROYECTOS/PR/cambios_v2.md`.
+
 ## B-roll
 ## Montaje y motion
 ## Correcciones del editor
@@ -68,3 +70,27 @@
 - **EXPORT v1:** `05_EXPORTS/009_GABRIEL-FERNANDEZ_REEL_SEMANA-04_PARA-QUIEN-NO-ES_v1.mp4`.
   - 1383 frames, 55,32 s. Audio a −14,0 LUFS, pico −3,6 dBTP.
   - Frames: `05_EXPORTS/CONTROL/009_v1_EXPORT_frames.png`.
+
+### 04 · MOTION · v2 (2026-12-11)
+- **Proyecto:** `009_PARA-QUIEN-NO-ES_v2.aep`, guardado desde el v1 (que queda intacto). Montado desde `009_CORTES.json` v2 (55,32 s, 26 planos).
+- **Centrado:** A al 71 % y B al 79,5 %, en los dos encuadres.
+- **Voz:** provisional, con su ganancia `gan_db_a1` y −25 ms. Ese desfase ya lo aplica la base desde el JSON; no se vuelve a desplazar.
+- **Orden del montaje:** legibilidad «toma», GFSubs, legibilidad «subs», diagramar, cámara y plan.
+- **Descartes:** `GFW.descartes` en fichas glass, sin cuadro de texto.
+  - «bajar libras en un mes» con báscula vectorial: entra a 6,89 y se tacha a 8,19. Desaparece durante el B01 y vuelve ya tachada (`ya: true`).
+  - «+3 / horas a la semana»: entra a 13,95 y se tacha a 14,79.
+  - ✕ roja animada con SFX de error y clic de entrada.
+- **CTA:** `GFW.ctaClic` ×2, sin flecha. Clics a 24,95 («registrarte») y a 50,02 («REGÍSTRATE»).
+- **B-roll v2 del 03:**
+  - B01 Click desde 2.16 al 66 % (solo el plano 2.00–4.25);
+  - B04 desde 4.16, en el corte de 36.44 (corrige los frames sueltos de los 35 s);
+  - B05 desde 18.56, en el corte de 43.92;
+  - B03 en el corte de 31.88;
+  - B02 sale en 18.88 y B04 en 38.60, con el flash corrido a 18.88.
+- **Uniones:** sin cambios de plano en ningún B-roll (umbral 0,12).
+- **Música:** Stargazing (`musica_009.json`) a −21,8 dB, 36 claves.
+- **Frames de control:** `05_EXPORTS/CONTROL/009_v2_AE_14frames.png`.
+- **Export v2:** `05_EXPORTS/009_GABRIEL-FERNANDEZ_REEL_SEMANA-04_PARA-QUIEN-NO-ES_v2.mp4`. Los frames de control los aprobó el Director.
+  - Render de 18 min 28 s, sin errores. Antes del limitador la mezcla daba −17,8 LUFS, con la música ≈19,8 dB por debajo.
+  - Final: **−14,0 LUFS / −3,2 dBTP**, 55,32 s, 1383 frames.
+  - Frames del export: `CONTROL/009_v2_EXPORT_8frames.png`. Intermedio borrado.

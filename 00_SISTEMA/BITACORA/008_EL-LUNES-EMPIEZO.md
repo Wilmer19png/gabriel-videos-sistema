@@ -29,6 +29,8 @@
 - **Audio de exterior:** los silencios están entre −28 y −33 dB, así que los cortes van en los valles de ese nivel. Ganancia por frase con el pico a −4,5 dB (el original es fuerte, se baja unos −6 dB) y limitador a 0,97 en A1. Audio simulado: −16,4 LUFS.
 - **Pantalla:** el CTA empieza en «en la masterclass…»; en el subtítulo, «En» con mayúscula. Es anuncio: no hay palabra para comentar.
 
+- **v2 (2026-12-11, correcciones del editor):** dura **66,16 s** (antes 66,96). Fuera el arranque en falso «para que aprendas,» (62,60–63,20). Centrado: A escala 60,5 y B 68, con posición recalculada (la cara estaba a −86 px). A1 sigue con la voz provisional (+25 ms compensados). La v1 queda en Premiere como `…_CORTES_v1`. Ver `04_PROYECTOS/PR/cambios_v2.md`.
+
 ## B-roll
 ## Montaje y motion
 ## Correcciones del editor
@@ -71,3 +73,25 @@
 - **Director 2026-12-11:** fuera los sólidos negros de «un poco más» (13) y «también tiene un» (31). Un negro solo lleva un dato clave, como «hora de Miami». Los subtítulos vuelven al plano de Gabriel.
   - Se re-exporta con el mismo nombre v1.
   - El intermedio anterior queda como `_render_AE_008_v1_sin_limitador_ANTERIOR.mp4`.
+
+### 04 · MOTION · v2 (2026-12-11)
+- **Proyecto:** `008_EL-LUNES-EMPIEZO_v2.aep`, guardado desde el v1 (que queda intacto). Montado desde `008_CORTES.json` v2 (66,16 s, 36 planos).
+- **Centrado** del 02: A al 60,5 % y B al 68 %, con la posición del JSON.
+- **Orden del montaje:**
+  1. base y voz provisional (`voz_008.jsx`, ganancia `gan_db_a1`);
+  2. 25 ms de adelanto en las 36 capas de voz;
+  3. legibilidad «toma»;
+  4. GFSubs y legibilidad «subs»;
+  5. diagramar, cámara y plan.
+- **Subtítulos:** fuera el arranque en falso «para que aprendas» (fuente 62,60–63,20). Todos los tiempos desde 16,40 corridos −0,80 s (copias del v1: `plan_008_v1.jsx`, `camara_008_v1.jsx`, `subs_008_v1.json`).
+- **B-roll:** el B03 cubre entero el plano 8 (16.40–18.84). El B09 va desde 18.60 (v2 del 03).
+- **Uniones** limpias y sin cambios de plano en ningún B-roll.
+- **CTA de anuncio:** `GFW.ctaClic`. Botón «REGÍSTRATE» sin flecha; el cursor entra y hace clic en 65.08 («REGÍSTRATE»), el botón baja al 96 % y suena «Click Mouse».
+- **Música:** A Good Man With A Broken Heart (`musica_008.json`) a −29 dB, 53 claves.
+- **Frames de control:** `05_EXPORTS/CONTROL/008_v2_AE_14frames.png`.
+- **Primer export v2 (descartado):** la voz quedó 50 ms adelantada en vez de 25. `base_008.jsx` ya aplica `a1.desfase_compensado_s` del JSON v2 y se le añadieron 25 ms más a mano, como en el v1. Ese archivo daba −17,7 LUFS antes del limitador, con la música ≈19,9 dB por debajo.
+- **Corrección:** las capas de voz vuelven a −25 ms en el .aep y el reel se vuelve a renderizar con el mismo nombre final. **Regla:** si el JSON trae `a1.desfase_compensado_s`, no se vuelve a desplazar la voz.
+- **Export v2 definitivo**, con la voz corregida: `05_EXPORTS/008_GABRIEL-FERNANDEZ_REEL_SEMANA-04_EL-LUNES-EMPIEZO_v2.mp4`.
+  - Antes del limitador la mezcla daba −17,7 LUFS, con la música ≈19,9 dB por debajo.
+  - Final: **−14,0 LUFS / −3,3 dBTP**, 66,16 s, 1654 frames.
+  - Frames del export: `CONTROL/008_v2_EXPORT_8frames.png`. Intermedio borrado.
