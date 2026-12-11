@@ -73,3 +73,4 @@ Actualiza la ficha de BITACORA con lo hecho y las plantillas nuevas.
 - Revisar cada unión entre Gabriel y el B-roll frame a frame: sin frames sueltos y sin cambios de escena al empezar o al terminar el B-roll.
 - Música de cama siempre (MUSICA_BIBLIOTECA.md), con las reglas de nivel de CORRECCIONES.
 - Gabriel centrado en el encuadre.
+- Si el JSON trae a1.desfase_compensado_s, no desplazar la voz otra vez (008 v2: quedó 50 ms adelantada).
